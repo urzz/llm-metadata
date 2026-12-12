@@ -31,6 +31,11 @@ test('self-hosted Qwen metadata survives native filtering and en/zh/ja New API o
       assert.ok(allOverrides.models[key], `missing override: ${key}`);
       return [key, allOverrides.models[key]];
     })),
+    additions: Object.fromEntries(ids.map((id) => {
+      const key = `alibaba/${id}`;
+      assert.ok(allOverrides.additions[key], `missing addition: ${key}`);
+      return [key, allOverrides.additions[key]];
+    })),
     i18n: allOverrides.i18n,
   };
   const processor = new DataProcessor(new I18nService(root));

@@ -11,7 +11,7 @@ Sources: [models.dev/api.json](https://models.dev/api.json) + basellm community 
 
 ## Quick Start
 
-Requirement: Node.js 20.19+ (API build works on 18+; the web UI toolchain requires 20.19+).
+Requirement: Node.js 22.12+.
 
 ```bash
 npm install
@@ -25,6 +25,8 @@ Scripts:
 - `npm run build` — Compile TypeScript and build API (no-op if nothing changes)
 - `npm run build:force` — Force rebuild all files
 - `npm run check` — Dry-run for change detection (CI use)
+- `npm test` — Compile TypeScript and run the unit tests
+- `npm run price-diff -- <base> <head>` — Compare two `dist/api/newapi` directories and list the NewAPI prices and vendor attributions that changed (pull requests post it in the PR check summary)
 - `npm run translate` — Fill the model-description translation memory for non-English locales (see [Internationalization](#internationalization-api))
 - `npm run clean` — Remove `.cache` and `dist`
 - `npm run compile` — Compile TypeScript only
@@ -45,7 +47,7 @@ Catalog: `data/native-providers.json`
   "providers": {
     "openai": { "lobeIcon": "OpenAI", "cacheWrite12h": 2.5 },
     "anthropic": { "lobeIcon": "Claude.Color", "cacheWrite1h": 2 },
-    "zai": { "priority": 20, "lobeIcon": "ZAI" },
+    "zai": { "priority": 20, "owner": "zhipuai", "lobeIcon": "ZAI" },
     "zai-coding-plan": { "priority": 5, "lobeIcon": "ZAI", "subscription": true },
     "zhipuai": { "priority": 10, "lobeIcon": "Zhipu.Color", "currency": "CNY" },
     "alibaba": {
@@ -59,10 +61,12 @@ Catalog: `data/native-providers.json`
 
 - `providers` — allowlist. Providers not listed here are dropped from every output (JSON API, NewAPI, VoAPI, web UI), and their previously generated files are pruned from `dist/api/`.
 - `excludeModels` — case-insensitive regexes that drop third-party models hosted on a native provider (e.g., DeepSeek models resold on Alibaba's platform), keeping only the provider's own models.
+- `hfOrgs` — HuggingFace organizations where the vendor publishes open weights (case-insensitive, e.g. `deepseek-ai`). The NewAPI metadata sync (`/api/newapi/models.json`) also lists the vendor's open-weight models that only third-party hosts serve, under the vendor's name and icon. A model ID qualifies when at least two upstream providers list it under one of these organizations (which rules out third-party fine-tunes), at least three list that exact ID, and most of them mark it open weights. These entries carry capability tags and a default description but no price, because a host's price isn't the vendor's. No other output includes them, they never replace an ID a native provider publishes, and `manifest.json` counts them in `stats.hostedModels`.
 - `priority` — resolves model-ID conflicts across regional/plan endpoints of the same vendor (e.g., `zai` vs `zhipuai`) in the aggregated NewAPI outputs; the highest value wins, ties break by provider ID. Per-provider files under `/api/newapi/providers/<id>/` always keep that provider's own prices.
+- `owner` — the vendor prefix of the endpoint's own models in models.dev `canonical_model_id` (default: the provider ID), e.g. `zhipuai` for `zai`, `bytedance-seed` for `volcengine`. In the aggregated NewAPI outputs a model ID always goes to its owner's pay-as-you-go endpoints first, and `priority` only orders the remaining candidates, so a higher-priority platform hosting a third-party model (e.g., DeepSeek on Tencent TokenHub) can never override the vendor's official price. When a hosting provider still ends up pricing a contested model ID, the build reports it in the manifest warnings.
 - `currency` — the endpoint's billing currency (default `USD`); emitted as `currency` on the provider JSON and in `providers.json`. See [Billing currencies](#billing-currencies) for how it interacts with model prices.
 - `subscription` — marks a prepaid-plan endpoint (Token Plan / Coding Plan): usage is drawn down from a subscription quota, so the upstream per-token prices are `0` and carry no information. Emitted as `subscription: true` on the provider JSON and in `providers.json`; the web UI does not list these endpoints, while the JSON API and the NewAPI/VoAPI outputs keep them.
-- `priority`, `thinkingToggle`, `cacheWrite1h`, `cacheWrite12h` are also emitted together as `billing` on the provider JSON and in `providers.json`, so clients (including the web UI) can regenerate new-api expressions themselves.
+- `priority`, `owner`, `thinkingToggle`, `cacheWrite1h`, `cacheWrite12h` are also emitted together as `billing` on the provider JSON and in `providers.json`, so clients (including the web UI) can regenerate new-api expressions themselves.
 - `exchangeRates` — currency units per 1 USD, used to normalize non-USD costs (e.g., CNY) into the USD coefficients of NewAPI billing expressions and VoAPI prices. Models with an unknown currency are skipped from pricing outputs with a build warning.
 - `thinkingToggle` — request-body field (gjson path) and value that switch the provider's hybrid models into thinking mode. When a model's `cost.reasoning` differs from `cost.output`, the expression bills completion tokens at the reasoning price behind `param("<param>") == <value>`. Without it the output price applies and the build warns.
 - `cacheWrite1h` / `cacheWrite12h` — long-lived prompt-cache write price as a multiple of the same tier's input price (Anthropic and Kimi 1-hour TTL: 2; OpenAI GPT-5.6+ 12-hour TTL: 2.5). On models with a `cache_write` price (the short-lived write: Anthropic and Kimi 5 minutes, OpenAI 30 minutes) a `cc1h` / `cc12h` term is emitted next to `cc`, so every TTL is priced explicitly instead of through new-api's built-in fallback multiple; the model page lists these prices next to the cache write price. `cc12h` needs a new-api build that supports it; new-api fills `cc1h` only from Anthropic-format usage, so Kimi 1-hour writes are split out only on its Anthropic-compatible endpoint.
@@ -233,6 +237,9 @@ data/
     i18n/
       providers/<providerId>.json  # optional: localized name/description for providers
       models/<providerId>/<modelId>.json  # optional: localized name/description for models
+  additions/
+    models/
+      <providerId>/<modelId>.json  # complete entries for models that models.dev doesn't list yet
 ```
 
 Examples
@@ -324,4 +331,7 @@ Notes
 
 - Deep-merge applies; unspecified fields are preserved. Pin every price you depend on inside the override (including `reasoning`) so upstream changes cannot make the window prices inconsistent with the base. The one exception is an override whose `cost` declares a `currency`: it replaces the upstream `cost` entirely.
 - Model override allowlist (sanitization): `id`, `name`, `description`, `family`, `status`, `reasoning`, `tool_call`, `structured_output`, `attachment`, `temperature`, `knowledge`, `release_date`, `last_updated`, `open_weights`, `modalities`, `limit`, `cost`. Keys such as `$comment` are dropped, so they are safe for maintainer notes.
-- Build reads overrides from `data/overrides/**`.
+- Overrides correct models that models.dev lists. An override for a model ID models.dev doesn't list is ignored and reported in the `manifest.json` warnings.
+- A model that models.dev doesn't list goes in `data/additions/models/<provider>/<model>.json` as a complete entry, with the same allowlist (for example `data/additions/models/minimax/MiniMax-H3.json`). It is published only while models.dev doesn't list that model ID. Once models.dev lists it, the models.dev entry wins, and the build warns that the addition can be deleted.
+- An addition with `"aliasOf": "<model ID>"` is a version or legacy name that the vendor's own pages give for a model models.dev lists on the same provider (for example `data/additions/models/deepseek/deepseek-v4-pro-0813.json`). It starts from that model's processed entry, price included, so its price follows models.dev and the overrides; the other fields in the file apply on top. If models.dev stops listing the target, the alias is ignored and reported.
+- Build reads overrides from `data/overrides/**` and additions from `data/additions/models/**`.

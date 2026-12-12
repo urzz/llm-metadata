@@ -11,7 +11,7 @@
 
 ## クイックスタート
 
-要件: Node.js 20.19+（API ビルドは 18+ で動作、web UI ツールチェーンは 20.19+ が必要）
+要件: Node.js 22.12+
 
 ```bash
 npm install
@@ -25,6 +25,8 @@ npm run build
 - `npm run build` — TypeScript をコンパイルし、API を構築（変更がなければ無変更）
 - `npm run build:force` — すべてのファイルを強制再生成
 - `npm run check` — 変更検出のみ（CI 用）
+- `npm test` — TypeScript をコンパイルし、単体テストを実行
+- `npm run price-diff -- <base> <head>` — 2 つの `dist/api/newapi` ディレクトリを比較し、変化した NewAPI 価格とベンダー帰属を一覧表示（プルリクエストでは PR チェックのサマリーに出力）
 - `npm run translate` — 非英語ロケール向けにモデル説明の翻訳メモリを補完（[国際化](#国際化api) を参照）
 - `npm run clean` — `.cache` と `dist` を削除
 - `npm run compile` — TypeScript のみコンパイル
@@ -45,7 +47,7 @@ npm run build
   "providers": {
     "openai": { "lobeIcon": "OpenAI", "cacheWrite12h": 2.5 },
     "anthropic": { "lobeIcon": "Claude.Color", "cacheWrite1h": 2 },
-    "zai": { "priority": 20, "lobeIcon": "ZAI" },
+    "zai": { "priority": 20, "owner": "zhipuai", "lobeIcon": "ZAI" },
     "zai-coding-plan": { "priority": 5, "lobeIcon": "ZAI", "subscription": true },
     "zhipuai": { "priority": 10, "lobeIcon": "Zhipu.Color", "currency": "CNY" },
     "alibaba": {
@@ -59,10 +61,12 @@ npm run build
 
 - `providers` — 許可リスト。未記載のプロバイダーはすべての出力（JSON API、NewAPI、VoAPI、Web UI）から除外され、過去の生成物もビルド時に `dist/api/` から削除されます。
 - `excludeModels` — 大文字小文字を区別しない正規表現。ネイティブプロバイダーのプラットフォームでホストされるサードパーティモデル（例: Alibaba 上で再販される DeepSeek モデル）を除外し、自社モデルのみを保持します。
+- `hfOrgs` — ベンダーがオープンウェイトを公開している HuggingFace 組織（大文字小文字を区別しない。例: `deepseek-ai`）。NewAPI メタデータ同期（`/api/newapi/models.json`）には、サードパーティのホストだけが提供するベンダーのオープンウェイトモデルも、ベンダーの名前とアイコンで掲載されます。対象となるモデル ID は、少なくとも 2 つの上流プロバイダーがこれらの組織の名前空間で掲載し（サードパーティのファインチューンを除外するため）、少なくとも 3 つがその ID をそのまま掲載し、その多くがオープンウェイトとしているものです。これらのエントリには機能タグと既定の説明が付きますが、価格は付きません。ホストの価格はベンダーの公式価格ではないためです。他の出力には含まれず、ネイティブプロバイダーが公開する ID を置き換えることもありません。件数は `manifest.json` の `stats.hostedModels` に記録されます。
 - `priority` — 同一ベンダーの複数エンドポイント（例: `zai` と `zhipuai`）間で同名モデルが競合した場合の解決に使用。集約 NewAPI 出力では値が大きい方が優先され、同値の場合はプロバイダー ID 順になります。`/api/newapi/providers/<id>/` 配下のプロバイダー別ファイルには常にそのプロバイダー自身の価格が保持されます。
+- `owner` — models.dev の `canonical_model_id` におけるそのエンドポイント自社モデルのベンダー接頭辞（既定はプロバイダー ID）。例: `zai` は `zhipuai`、`volcengine` は `bytedance-seed`。集約 NewAPI 出力では同名モデルは常にまずベンダー自身の従量課金エンドポイントに帰属し、`priority` は残りの候補の並び順にのみ使われます。そのため、サードパーティモデルをホストする高優先度のプラットフォーム（例: Tencent TokenHub 上の DeepSeek）がベンダーの公式価格を上書きすることはありません。競合するモデル ID をホスティング側が価格付けした場合は、ビルドがマニフェストの警告として報告します。
 - `currency` — エンドポイントの請求通貨（既定 `USD`）。プロバイダー JSON と `providers.json` に `currency` として出力されます。モデル価格との関係は [請求通貨](#請求通貨) を参照。
 - `subscription` — 前払いプラン型エンドポイント（Token Plan / Coding Plan）を示します。利用量はサブスクリプションのクォータから差し引かれるため、上流のトークン単価は `0` で情報を持ちません。プロバイダー JSON と `providers.json` に `subscription: true` として出力され、Web UI はこれらのエンドポイントを一覧に表示しません（JSON API と NewAPI/VoAPI の出力には残ります）。
-- `priority`、`thinkingToggle`、`cacheWrite1h`、`cacheWrite12h` はまとめて `billing` としてプロバイダー JSON と `providers.json` にも出力され、クライアント（Web UI を含む）が new-api の式を自ら再生成できます。
+- `priority`、`owner`、`thinkingToggle`、`cacheWrite1h`、`cacheWrite12h` はまとめて `billing` としてプロバイダー JSON と `providers.json` にも出力され、クライアント（Web UI を含む）が new-api の式を自ら再生成できます。
 - `exchangeRates` — 1 USD あたりの通貨単位。非 USD 価格（例: 人民元）を NewAPI 課金式の USD 係数および VoAPI 価格へ正規化するために使用します。レート未設定の通貨は価格出力からスキップされ、ビルド警告が出ます。
 - `thinkingToggle` — そのプロバイダーのハイブリッド推論モデルを思考モードに切り替えるリクエストボディのフィールド（gjson パス）と値。モデルの `cost.reasoning` が `cost.output` と異なる場合、式は `param("<param>") == <value>` を条件に出力トークンを reasoning 価格で課金します。未設定なら output 価格が適用され、ビルド警告が出ます。
 - `cacheWrite1h` / `cacheWrite12h` — 長期プロンプトキャッシュ書き込み価格を同じ段階の入力価格の倍率で指定（Anthropic と Kimi の 1 時間 TTL は 2、OpenAI GPT-5.6+ の 12 時間 TTL は 2.5）。`cache_write` 価格（短期書き込み価格：Anthropic と Kimi は 5 分、OpenAI は 30 分）を持つモデルでは `cc` の隣に `cc1h` / `cc12h` 項を出力し、new-api 組み込みのフォールバック倍率に頼らずすべての TTL を明示的に課金します。モデルページではキャッシュ書込価格の横にこれらの価格を表示します。`cc12h` には対応する new-api バージョンが必要です。new-api は Anthropic 形式の使用量からのみ `cc1h` を取り出すため、Kimi の 1 時間書き込みは Anthropic 互換エンドポイントでのみ個別に課金されます。
@@ -234,6 +238,9 @@ data/
     i18n/
       providers/<providerId>.json  # 任意: プロバイダーの名前/説明のローカライズ
       models/<providerId>/<modelId>.json  # 任意: モデルの名前/説明のローカライズ
+  additions/
+    models/
+      <providerId>/<modelId>.json  # models.dev が未収録のモデル（完全なエントリ）
 ```
 
 例:
@@ -323,4 +330,7 @@ data/
 
 - 深いマージを適用。未指定のフィールドは保持されます。上書きでは依存するすべての価格（`reasoning` を含む）を固定し、上流の変更でウィンドウ価格と基本価格が食い違わないようにしてください。唯一の例外は `cost` に `currency` を宣言したオーバーライドで、上流の `cost` を丸ごと置き換えます。
 - モデル上書きの許可キー（サニタイズ対象）: `id`, `name`, `description`, `family`, `status`, `reasoning`, `tool_call`, `structured_output`, `attachment`, `temperature`, `knowledge`, `release_date`, `last_updated`, `open_weights`, `modalities`, `limit`, `cost`。`$comment` などのキーは破棄されるため、メンテナー用メモとして安全に使えます。
-- 参照元は `data/overrides/**` のみ。
+- オーバーライドは models.dev が収録しているモデルを修正するものです。models.dev が収録していないモデル ID へのオーバーライドは無視され、`manifest.json` の警告に記録されます。
+- models.dev が収録していないモデルは、`data/additions/models/<provider>/<model>.json` に完全なエントリとして記述します。許可キーは同じです（例: `data/additions/models/minimax/MiniMax-H3.json`）。models.dev がそのモデル ID を収録していない間だけ公開され、収録後は models.dev のエントリが優先されます。その際、ビルドはこの追加ファイルを削除できると警告します。
+- `"aliasOf": "<モデル ID>"` を持つ追加モデルは、同じプロバイダーで models.dev が収録しているモデルについて、ベンダー自身のページが示すバージョン名または旧名です（例: `data/additions/models/deepseek/deepseek-v4-pro-0813.json`）。そのモデルの処理済みエントリ（価格を含む）を土台とするため、価格は models.dev とオーバーライドに追従します。ファイル内の他のフィールドはその上に適用されます。models.dev が対象モデルを収録しなくなると、このエイリアスは無視され、警告が出ます。
+- オーバーライドは `data/overrides/**`、追加モデルは `data/additions/models/**` から読み込みます。

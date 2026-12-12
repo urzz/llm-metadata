@@ -13,7 +13,7 @@ V1 同供应商、同模型键的数据优先保留；V2 仅补入缺失模型�
 
 ## 快速开始
 
-要求：Node.js 20.19+（API 构建兼容 18+；web UI 工具链需要 20.19+）
+要求：Node.js 22.12+
 
 ```bash
 npm install
@@ -27,6 +27,8 @@ npm run build
 - `npm run build`：编译 TypeScript 并构建 API（如无变化则不改写文件）
 - `npm run build:force`：强制重建所有文件
 - `npm run check`：仅检查是否会产生输出变更（CI 可用）
+- `npm test`：编译 TypeScript 并运行单元测试
+- `npm run price-diff -- <base> <head>`：对比两个 `dist/api/newapi` 目录，列出 NewAPI 价格与厂商归属的变化（PR 检查会把结果写进检查摘要）
 - `npm run translate`：为非英文语言补齐模型简介的翻译记忆（见[国际化](#国际化api)）
 - `npm run clean`：清理 `.cache` 与 `dist`
 - `npm run compile`：仅编译 TypeScript
@@ -47,7 +49,7 @@ npm run build
   "providers": {
     "openai": { "lobeIcon": "OpenAI", "cacheWrite12h": 2.5 },
     "anthropic": { "lobeIcon": "Claude.Color", "cacheWrite1h": 2 },
-    "zai": { "priority": 20, "lobeIcon": "ZAI" },
+    "zai": { "priority": 20, "owner": "zhipuai", "lobeIcon": "ZAI" },
     "zai-coding-plan": { "priority": 5, "lobeIcon": "ZAI", "subscription": true },
     "zhipuai": { "priority": 10, "lobeIcon": "Zhipu.Color", "currency": "CNY" },
     "alibaba": {
@@ -61,10 +63,12 @@ npm run build
 
 - `providers`——白名单。未列出的供应商会从所有输出（JSON API、NewAPI、VoAPI、Web UI）中移除，其历史产物也会在构建时从 `dist/api/` 清理。
 - `excludeModels`——不区分大小写的正则，用于剔除原生供应商平台上托管的第三方模型（例如阿里平台上转售的 DeepSeek 模型），只保留自研模型。
+- `hfOrgs`——厂商发布开放权重的 HuggingFace 组织（不区分大小写，如 `deepseek-ai`）。NewAPI 元数据同步（`/api/newapi/models.json`）会额外列出该厂商只由第三方托管的开放权重模型，归属该厂商的名称和图标。一个模型 ID 需同时满足：至少两家上游供应商以这些组织的命名空间列出它（以此排除第三方微调），至少三家列出这个确切 ID，且其中多数标记为开放权重。这些条目带能力标签和默认描述，但不带价格，因为托管商的价格不是厂商的官方价。其他输出都不包含它们，它们也不会替换原生供应商已发布的 ID；`manifest.json` 的 `stats.hostedModels` 记录其数量。
 - `priority`——解决同一厂商多端点（如 `zai` 与 `zhipuai`）在聚合 NewAPI 输出中的同名模型冲突；数值大者胜出，相同时按供应商 ID 排序。`/api/newapi/providers/<id>/` 下的按供应商文件始终保留该供应商自己的价格。
+- `owner`——该端点自研模型在 models.dev `canonical_model_id` 中的厂商前缀（缺省为供应商 ID），例如 `zai` 为 `zhipuai`、`volcengine` 为 `bytedance-seed`。聚合 NewAPI 输出中同名模型始终先归属原厂的按量付费端点，`priority` 只对其余候选排序，因此托管第三方模型的高优先级平台（如腾讯 TokenHub 上的 DeepSeek）不会再覆盖原厂官方价格。若托管方仍为有冲突的模型 ID 定价，构建会在清单警告中报告。
 - `currency`——端点的结算货币（默认 `USD`），会作为 `currency` 字段输出到供应商 JSON 与 `providers.json`。与模型价格的关系见[结算货币](#结算货币)。
 - `subscription`——标记预付套餐端点（Token Plan / Coding Plan）：用量从订阅额度中抵扣，上游逐 token 价格均为 `0`、不具信息量。会作为 `subscription: true` 输出到供应商 JSON 与 `providers.json`；Web UI 不列出这些端点，JSON API 与 NewAPI/VoAPI 输出仍保留。
-- `priority`、`thinkingToggle`、`cacheWrite1h`、`cacheWrite12h` 还会合并为 `billing` 字段输出到供应商 JSON 与 `providers.json`，使客户端（包括 Web UI）能自行重新生成 new-api 表达式。
+- `priority`、`owner`、`thinkingToggle`、`cacheWrite1h`、`cacheWrite12h` 还会合并为 `billing` 字段输出到供应商 JSON 与 `providers.json`，使客户端（包括 Web UI）能自行重新生成 new-api 表达式。
 - `exchangeRates`——每 1 USD 对应的货币数量，用于将非美元价格（如人民币）换算为 NewAPI 计费表达式中的美元系数与 VoAPI 价格。缺少汇率的货币会跳过价格输出并给出构建警告。
 - `thinkingToggle`——该供应商混合推理模型切换到思考模式的请求体字段（gjson 路径）与取值。当模型 `cost.reasoning` 与 `cost.output` 不同时，表达式以 `param("<param>") == <value>` 为条件按 reasoning 价计输出 tokens；未配置时按 output 价计费并给出构建警告。
 - `cacheWrite1h` / `cacheWrite12h`——长效提示缓存写入价相对同档输入价的倍数（Anthropic 与 Kimi 1 小时 TTL 为 2；OpenAI GPT-5.6+ 12 小时 TTL 为 2.5）。对含 `cache_write` 价（短效写入价：Anthropic 与 Kimi 5 分钟、OpenAI 30 分钟）的模型，在 `cc` 旁额外输出 `cc1h` / `cc12h` 项，使每种 TTL 都显式计价、不依赖 new-api 内置的兜底倍数；模型页在缓存写价旁列出这些价格。`cc12h` 需要支持该变量的 new-api 版本；new-api 仅从 Anthropic 格式的用量中拆出 `cc1h`，故 Kimi 的 1 小时写入只在其 Anthropic 兼容端点上单独计价。
@@ -235,6 +239,9 @@ data/
     i18n/
       providers/<providerId>.json  # 可选：提供商名称/描述本地化
       models/<providerId>/<modelId>.json  # 可选：模型名称/描述本地化
+  additions/
+    models/
+      <providerId>/<modelId>.json  # models.dev 尚未收录的模型（完整条目）
 ```
 
 示例：
@@ -324,4 +331,7 @@ data/
 
 - 使用深度合并；未声明字段会保持原值。覆写中请固定所有依赖的价格（含 `reasoning`），避免上游变动导致窗口价与基础价不一致。唯一例外：`cost` 声明了 `currency` 的覆写会整体替换上游 `cost`。
 - 模型覆写字段白名单（会进行清洗）：`id`、`name`、`description`、`family`、`status`、`reasoning`、`tool_call`、`structured_output`、`attachment`、`temperature`、`knowledge`、`release_date`、`last_updated`、`open_weights`、`modalities`、`limit`、`cost`。`$comment` 等键会被丢弃，可安全用作维护备注。
-- 仅从 `data/overrides/**` 读取。
+- 覆写只修正 models.dev 已收录的模型。指向 models.dev 未收录模型 ID 的覆写会被忽略，并列入 `manifest.json` 的警告。
+- models.dev 未收录的模型写入 `data/additions/models/<provider>/<model>.json`，作为完整条目，字段白名单相同（例如 `data/additions/models/minimax/MiniMax-H3.json`）。它只在 models.dev 未收录该模型 ID 时发布；models.dev 一旦收录，以 models.dev 的条目为准，构建会提示该新增文件可以删除。
+- 带 `"aliasOf": "<模型 ID>"` 的新增模型，是厂商官方页面为同一供应商下 models.dev 已收录模型给出的版本号或旧名（例如 `data/additions/models/deepseek/deepseek-v4-pro-0813.json`）。它以该模型处理后的条目为底（含价格），价格随 models.dev 与覆写变化；文件中的其他字段在其上覆写。models.dev 不再收录目标模型时，该别名被忽略并提示。
+- 覆写从 `data/overrides/**` 读取，新增模型从 `data/additions/models/**` 读取。

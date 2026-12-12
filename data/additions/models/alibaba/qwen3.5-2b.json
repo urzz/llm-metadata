@@ -1,0 +1,22 @@
+{
+  "$comment": "Homelab model metadata. Base model: alibaba/qwen3.5-2b. Exact unquantized-name metadata for the existing New API ID; no routing equivalence or runtime limits are assumed.",
+  "name": "Qwen3.5 2B",
+  "description": "Self-hosted Qwen3.5 2B for text conversations.",
+  "family": "qwen",
+  "cost": {
+    "currency": "USD",
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+  },
+  "open_weights": true,
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  }
+}
