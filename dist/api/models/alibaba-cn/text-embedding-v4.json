@@ -1,7 +1,7 @@
 {
   "attachment": false,
   "description": "Multilingual Qwen3-based text embedding model with 64 to 2,048 dimensions",
-  "family": "qwen",
+  "family": "qwen-embedding",
   "id": "text-embedding-v4",
   "last_updated": "2025-06-05",
   "limit": {

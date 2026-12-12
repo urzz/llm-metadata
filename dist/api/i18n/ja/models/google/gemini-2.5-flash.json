@@ -4,7 +4,7 @@
   "cost": {
     "cache_read": 0.03,
     "input": 0.3,
-    "input_audio": 1,
+    "input_audio": 0.3,
     "output": 2.5
   },
   "description": "遅延と価格が重視されるマルチモーダルアプリ向けの高速 Gemini 主力モデル",
@@ -42,6 +42,7 @@
     }
   ],
   "release_date": "2025-06-17",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

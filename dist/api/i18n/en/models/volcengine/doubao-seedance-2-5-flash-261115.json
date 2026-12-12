@@ -1,0 +1,29 @@
+{
+  "attachment": true,
+  "description": "Faster, lower-cost Seedance 2.5 variant for up to 30-second video generation, editing and extension from text, image, video and audio references.",
+  "family": "seedance-flash",
+  "id": "doubao-seedance-2-5-flash-261115",
+  "last_updated": "2026-11-12",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "name": "Seedance 2.5 Flash",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-11-12",
+  "temperature": false,
+  "tool_call": false
+}

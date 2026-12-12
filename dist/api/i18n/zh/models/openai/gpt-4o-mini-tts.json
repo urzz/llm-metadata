@@ -1,7 +1,7 @@
 {
   "attachment": false,
   "description": "Text-to-speech model powered by GPT-4o Mini with steerable voice delivery",
-  "family": "gpt-mini",
+  "family": "gpt-tts-mini",
   "id": "gpt-4o-mini-tts",
   "last_updated": "2025-03-20",
   "limit": {

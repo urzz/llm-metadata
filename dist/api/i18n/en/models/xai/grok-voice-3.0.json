@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech-to-speech model for real-time voice agents with tool use and optional reasoning",
-  "family": "grok",
+  "family": "grok-voice",
   "id": "grok-voice-3.0",
   "last_updated": "2026-10-14",
   "limit": {

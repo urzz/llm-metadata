@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Google's decision model that returns calibrated probabilities for typed yes/no, choice and score questions about text, images, audio, video and PDFs",
-  "family": "gemini",
+  "family": "gemini-decision",
   "id": "gemini-decision-1",
   "last_updated": "2026-11-11",
   "limit": {

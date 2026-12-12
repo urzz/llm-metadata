@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Morph's AI text detection model that scores the probability a text was written by AI and which provider's model wrote it",
+  "family": "morph-prism",
+  "id": "prism-text",
+  "last_updated": "2026-12-09",
+  "limit": {
+    "context": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "decision"
+    ]
+  },
+  "name": "Prism",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-09",
+  "status": "beta",
+  "temperature": false,
+  "tool_call": false
+}

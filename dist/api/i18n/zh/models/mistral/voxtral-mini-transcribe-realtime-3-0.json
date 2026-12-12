@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "Low-latency streaming speech-to-text model with turn detection for voice agents",
+  "family": "voxtral-transcribe",
+  "id": "voxtral-mini-transcribe-realtime-3-0",
+  "last_updated": "2026-10-20",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Voxtral Mini Transcribe Realtime 3",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-10-20",
+  "status": "beta",
+  "temperature": false,
+  "tool_call": false
+}

@@ -139,7 +139,7 @@
     "mercury-decide": {
       "attachment": true,
       "description": "Inception's diffusion decision model that returns probabilities for typed yes/no, choice and score questions about text or images",
-      "family": "mercury",
+      "family": "mercury-decide",
       "id": "mercury-decide",
       "last_updated": "2026-09-30",
       "limit": {
@@ -171,7 +171,7 @@
         "output": 0.75
       },
       "description": "自動補完（FIM）と次の編集提案向けのコード編集用拡散 LLM（dLLM）",
-      "family": "mercury",
+      "family": "mercury-edit",
       "id": "mercury-edit-2",
       "last_updated": "2026-03-30",
       "limit": {

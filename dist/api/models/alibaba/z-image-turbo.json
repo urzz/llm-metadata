@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Distilled 6B text-to-image model with 8-step generation and bilingual English and Chinese text rendering",
+  "family": "z-image-turbo",
+  "id": "z-image-turbo",
+  "last_updated": "2025-11-26",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "name": "Z-Image-Turbo",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2025-11-26",
+  "temperature": false,
+  "tool_call": false
+}

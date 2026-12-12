@@ -8,12 +8,12 @@
     "output": 0
   },
   "description": "前沿多模态编码模型，支持 1M 上下文窗口和可调节的思考深度",
-  "family": "minimax",
+  "family": "minimax-m-flash",
   "id": "MiniMax-M3.1-Flash-Preview",
   "last_updated": "2026-09-27",
   "limit": {
     "context": 1000000,
-    "output": 512000
+    "output": 524288
   },
   "modalities": {
     "input": [

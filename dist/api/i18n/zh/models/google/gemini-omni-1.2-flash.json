@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Video generation and editing model with native audio, up to 15-second clips, extension, frame interpolation, and reference-guided multimodal control",
-  "family": "gemini",
+  "family": "gemini-omni-flash",
   "id": "gemini-omni-1.2-flash",
   "last_updated": "2026-11-05",
   "limit": {
@@ -15,7 +15,8 @@
       "video"
     ],
     "output": [
-      "video"
+      "video",
+      "text"
     ]
   },
   "name": "Gemini Omni 1.2 Flash",

@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Image model that decomposes a design into separate transparent layers for editing workflows",
+  "family": "ming-image",
   "id": "Ming-Image-0.1-Design-Layer",
   "last_updated": "2026-10-27",
   "limit": {

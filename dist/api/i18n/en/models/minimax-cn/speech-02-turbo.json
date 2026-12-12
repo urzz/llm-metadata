@@ -1,12 +1,13 @@
 {
   "attachment": false,
-  "cost": {
-    "currency": "CNY",
-    "per_10k_chars": 2
-  },
-  "description": "Earlier MiniMax Turbo text-to-speech model with stable rhythm, low latency, and enhanced multilingual support",
-  "family": "minimax",
+  "description": "Low-latency text-to-speech model with voice cloning",
+  "family": "minimax-speech",
   "id": "speech-02-turbo",
+  "last_updated": "2025-04-02",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
   "modalities": {
     "input": [
       "text"
@@ -15,9 +16,10 @@
       "audio"
     ]
   },
-  "name": "speech-02-turbo",
+  "name": "Speech 02 Turbo",
   "open_weights": false,
   "reasoning": false,
+  "release_date": "2025-04-02",
   "temperature": false,
   "tool_call": false
 }

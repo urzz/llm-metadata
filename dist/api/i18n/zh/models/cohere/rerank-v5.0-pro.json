@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Highest-quality multilingual reranker for reasoning-heavy queries and long documents",
+  "family": "cohere-rerank-pro",
+  "id": "rerank-v5.0-pro",
+  "last_updated": "2026-10-21",
+  "limit": {
+    "context": 32768,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "reranking"
+    ]
+  },
+  "name": "Rerank 5 Pro",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-10-21",
+  "temperature": false,
+  "tool_call": false
+}

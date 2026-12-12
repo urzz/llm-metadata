@@ -40,6 +40,7 @@
         }
       ],
       "release_date": "2025-04-29",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -71,11 +72,12 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2026-02-24",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": false
     },
     "Qwen/Qwen3.5-397B-A17B": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-397b-a17b",
       "cost": {
         "cache_read": 0.33,
@@ -92,8 +94,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -112,7 +113,7 @@
       "tool_call": true
     },
     "Qwen/Qwen3.5-397B-A17B:peft:262144": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-397b-a17b",
       "cost": {
         "cache_read": 0.33,
@@ -129,8 +130,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -149,12 +149,12 @@
       "tool_call": true
     },
     "Qwen/Qwen3.5-4B": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-4b",
       "cost": {
-        "cache_read": 0.066,
-        "input": 0.33,
-        "output": 1.005
+        "cache_read": 0.02,
+        "input": 0.1,
+        "output": 0.5
       },
       "description": "用于低成本聊天、推理和工具调用的小型 Qwen3.5 多模态模型",
       "family": "qwen",
@@ -166,8 +166,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -186,12 +185,12 @@
       "tool_call": true
     },
     "Qwen/Qwen3.5-4B:peft:262144": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-4b",
       "cost": {
-        "cache_read": 0.066,
-        "input": 0.33,
-        "output": 1.005
+        "cache_read": 0.02,
+        "input": 0.1,
+        "output": 0.5
       },
       "description": "用于低成本聊天、推理和工具调用的小型 Qwen3.5 多模态模型",
       "family": "qwen",
@@ -203,8 +202,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -223,7 +221,7 @@
       "tool_call": true
     },
     "Qwen/Qwen3.5-9B": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
         "cache_read": 0.06,
@@ -240,8 +238,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -287,48 +284,12 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2026-02-26",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": false
     },
-    "Qwen/Qwen3.6-27B": {
-      "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.6-27b",
-      "cost": {
-        "cache_read": 0.372,
-        "input": 1.86,
-        "output": 5.595
-      },
-      "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
-      "family": "qwen",
-      "id": "Qwen/Qwen3.6-27B",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 65536,
-        "output": 65536
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen3.6 27B",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-04-22",
-      "temperature": true,
-      "tool_call": true
-    },
     "Qwen/Qwen3.6-35B-A3B": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
       "cost": {
         "cache_read": 0.09,
@@ -345,8 +306,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -365,7 +325,7 @@
       "tool_call": true
     },
     "Qwen/Qwen3.6-35B-A3B:peft:262144": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
       "cost": {
         "cache_read": 0.09,
@@ -382,8 +342,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -402,12 +361,12 @@
       "tool_call": true
     },
     "Qwen/Qwen3.8-27B": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.1395,
-        "input": 0.6975,
-        "output": 5.595
+        "cache_read": 0.1,
+        "input": 0.5,
+        "output": 3.5
       },
       "description": "用于编程、智能体任务以及图像和视频理解的稠密 27B 视觉语言模型",
       "family": "qwen",
@@ -419,8 +378,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -432,6 +390,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
         }
       ],
       "release_date": "2026-08-14",
@@ -439,12 +405,12 @@
       "tool_call": true
     },
     "Qwen/Qwen3.8-27B:peft:262144": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.1395,
-        "input": 0.6975,
-        "output": 5.595
+        "cache_read": 0.1,
+        "input": 0.5,
+        "output": 3.5
       },
       "description": "用于编程、智能体任务以及图像和视频理解的稠密 27B 视觉语言模型",
       "family": "qwen",
@@ -456,8 +422,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -469,27 +434,35 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
         }
       ],
       "release_date": "2026-08-14",
       "temperature": true,
       "tool_call": true
     },
-    "deepseek-ai/DeepSeek-V3.1": {
+    "Qwen/Qwen4-35B-A3B": {
       "attachment": false,
-      "canonical_model_id": "deepseek/deepseek-v3.1",
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.339,
-        "input": 1.695,
-        "output": 4.215
+        "cache_read": 0.012,
+        "input": 0.12,
+        "output": 0.96
       },
-      "description": "支持思考和非思考模式的混合推理 DeepSeek 模型",
-      "family": "deepseek",
-      "id": "deepseek-ai/DeepSeek-V3.1",
-      "last_updated": "2025-08-21",
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "Qwen/Qwen4-35B-A3B",
+      "last_updated": "2026-12-04",
       "limit": {
-        "context": 32768,
-        "output": 32768
+        "context": 65536,
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -499,15 +472,67 @@
           "text"
         ]
       },
-      "name": "DeepSeek-V3.1",
+      "name": "Qwen4 35B-A3B",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ]
         }
       ],
-      "release_date": "2025-08-21",
+      "release_date": "2026-12-04",
+      "temperature": true,
+      "tool_call": true
+    },
+    "Qwen/Qwen4-35B-A3B:peft:262144": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.012,
+        "input": 0.12,
+        "output": 0.96
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "Qwen/Qwen4-35B-A3B:peft:262144",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B-A3B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
       "temperature": true,
       "tool_call": true
     },
@@ -515,9 +540,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
       "cost": {
-        "cache_read": 0.12,
-        "input": 0.6,
-        "output": 3.6
+        "cache_read": 0.035,
+        "input": 0.35,
+        "output": 1.4
       },
       "description": "10月17日更新的 DeepSeek V4.1 Flash，在推理、编程、agentic 任务和视觉理解方面有所改进",
       "family": "deepseek-flash",
@@ -542,6 +567,14 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
         }
       ],
       "release_date": "2026-10-17",
@@ -586,7 +619,7 @@
       "tool_call": true
     },
     "moonshotai/Kimi-K2.6": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "moonshotai/kimi-k2.6",
       "cost": {
         "cache_read": 0.441,
@@ -594,7 +627,7 @@
         "output": 5.49
       },
       "description": "多模态 Kimi 主力模型，面向智能体循环、编程任务与视觉上下文",
-      "family": "kimi-k2",
+      "family": "kimi",
       "id": "moonshotai/Kimi-K2.6",
       "knowledge": "2025-01",
       "last_updated": "2026-04-20",
@@ -604,8 +637,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -624,7 +656,7 @@
       "tool_call": true
     },
     "moonshotai/Kimi-K2.6:peft:131072": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "moonshotai/kimi-k2.6",
       "cost": {
         "cache_read": 0.441,
@@ -632,7 +664,7 @@
         "output": 5.49
       },
       "description": "多模态 Kimi 主力模型，面向智能体循环、编程任务与视觉上下文",
-      "family": "kimi-k2",
+      "family": "kimi",
       "id": "moonshotai/Kimi-K2.6:peft:131072",
       "knowledge": "2025-01",
       "last_updated": "2026-04-20",
@@ -642,8 +674,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -661,22 +692,21 @@
       "temperature": true,
       "tool_call": true
     },
-    "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": {
+    "moonshotai/Kimi-K3.1-Pro:peft:262144": {
       "attachment": false,
-      "canonical_model_id": "nvidia/nemotron-3-nano-30b-a3b",
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
       "cost": {
-        "cache_read": 0.039,
-        "input": 0.195,
-        "output": 0.495
+        "cache_read": 0.8,
+        "input": 4,
+        "output": 15
       },
-      "description": "用于高效编程、数学和长上下文智能体的小型 Nemotron 3 MoE",
-      "family": "nemotron",
-      "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-      "knowledge": "2025-06-25",
-      "last_updated": "2025-12-15",
+      "description": "具备 1M-token 上下文窗口和始终开启推理能力的多模态 Kimi 模型，适用于编程、3D 创作和金融研究",
+      "family": "kimi-pro",
+      "id": "moonshotai/Kimi-K3.1-Pro:peft:262144",
+      "last_updated": "2026-10-23",
       "limit": {
-        "context": 65536,
-        "output": 65536
+        "context": 262144,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -686,7 +716,7 @@
           "text"
         ]
       },
-      "name": "Nemotron 3 Nano 30B A3B",
+      "name": "Kimi K3.1 Pro",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -694,8 +724,8 @@
           "type": "toggle"
         }
       ],
-      "release_date": "2025-12-15",
-      "temperature": true,
+      "release_date": "2026-10-23",
+      "temperature": false,
       "tool_call": true
     },
     "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16": {
@@ -707,7 +737,7 @@
         "output": 1.44
       },
       "description": "Nemotron 中端模型，用于协作式智能体和高吞吐推理工作负载",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
       "knowledge": "2025-06",
       "last_updated": "2026-03-11",
@@ -744,7 +774,7 @@
         "output": 1.44
       },
       "description": "Nemotron 中端模型，用于协作式智能体和高吞吐推理工作负载",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16:peft:262144",
       "knowledge": "2025-06",
       "last_updated": "2026-03-11",
@@ -781,7 +811,7 @@
         "output": 6.225
       },
       "description": "最大的 Nemotron 3 模型，提供最高水平的开放权重推理能力和智能体准确率",
-      "family": "nemotron",
+      "family": "nemotron-ultra",
       "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
       "knowledge": "2025-09",
       "last_updated": "2026-06-04",
@@ -806,6 +836,7 @@
         }
       ],
       "release_date": "2026-06-04",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -818,7 +849,7 @@
         "output": 6.225
       },
       "description": "最大的 Nemotron 3 模型，提供最高水平的开放权重推理能力和智能体准确率",
-      "family": "nemotron",
+      "family": "nemotron-ultra",
       "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:peft:262144",
       "knowledge": "2025-09",
       "last_updated": "2026-06-04",
@@ -843,6 +874,7 @@
         }
       ],
       "release_date": "2026-06-04",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -855,7 +887,7 @@
         "output": 0.495
       },
       "description": "面向企业级工作负载中可靠智能体任务的快速 NVIDIA Nemotron MoE",
-      "family": "nemotron",
+      "family": "nemotron-lightning",
       "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
       "knowledge": "2025-09",
       "last_updated": "2026-08-11",
@@ -892,7 +924,7 @@
         "output": 0.495
       },
       "description": "面向企业级工作负载中可靠智能体任务的快速 NVIDIA Nemotron MoE",
-      "family": "nemotron",
+      "family": "nemotron-lightning",
       "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:peft:262144",
       "knowledge": "2025-09",
       "last_updated": "2026-08-11",
@@ -921,7 +953,7 @@
       "tool_call": true
     },
     "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "cost": {
         "cache_read": 0.114,
@@ -929,7 +961,7 @@
         "output": 1.44
       },
       "description": "NVIDIA 视觉语言推理模型，用于文本、图像和视频理解以及智能体工具调用",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
       "last_updated": "2026-10-15",
       "limit": {
@@ -938,8 +970,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -958,7 +989,7 @@
       "tool_call": true
     },
     "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16:peft:262144": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "cost": {
         "cache_read": 0.114,
@@ -966,7 +997,7 @@
         "output": 1.44
       },
       "description": "NVIDIA 视觉语言推理模型，用于文本、图像和视频理解以及智能体工具调用",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16:peft:262144",
       "last_updated": "2026-10-15",
       "limit": {
@@ -975,8 +1006,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -1102,6 +1132,7 @@
         }
       ],
       "release_date": "2025-08-05",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -1114,8 +1145,9 @@
         "output": 4.68
       },
       "description": "多模态 MoE 推理模型（总参数 975B，激活 41B），支持文本、图像与音频",
-      "family": "ling",
+      "family": "inkling",
       "id": "thinkingmachines/Inkling",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-15",
       "limit": {
         "context": 65536,
@@ -1149,6 +1181,253 @@
         }
       ],
       "release_date": "2026-07-15",
+      "status": "deprecated",
+      "temperature": true,
+      "tool_call": true
+    },
+    "thinkingmachines/Inkling-2-Mini": {
+      "attachment": true,
+      "canonical_model_id": "thinkingmachines/inkling-2-mini",
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+      "family": "inkling-mini",
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "knowledge": "2026-09",
+      "last_updated": "2026-11-20",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-20",
+      "temperature": true,
+      "tool_call": true
+    },
+    "thinkingmachines/Inkling-2-Mini-Base": {
+      "attachment": false,
+      "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+      "family": "inkling-mini-base",
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 524288,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini Base",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-12-11",
+      "temperature": true,
+      "tool_call": false
+    },
+    "thinkingmachines/Inkling-2-Mini-Base:peft:262144": {
+      "attachment": false,
+      "canonical_model_id": "thinkingmachines/inkling-2-mini-base",
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "description": "Pretrained Inkling 2 Mini base checkpoint for fine-tuning and research, without post-training",
+      "family": "inkling-mini-base",
+      "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 524288,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini Base",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-12-11",
+      "temperature": true,
+      "tool_call": false
+    },
+    "thinkingmachines/Inkling-2-Mini:peft:262144": {
+      "attachment": true,
+      "canonical_model_id": "thinkingmachines/inkling-2-mini",
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+      "family": "inkling-mini",
+      "id": "thinkingmachines/Inkling-2-Mini:peft:262144",
+      "knowledge": "2026-09",
+      "last_updated": "2026-11-20",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-20",
+      "temperature": true,
+      "tool_call": true
+    },
+    "thinkingmachines/Inkling-2-Small": {
+      "attachment": true,
+      "canonical_model_id": "thinkingmachines/inkling-2-small",
+      "cost": {
+        "cache_read": 0.03,
+        "input": 0.3,
+        "output": 1
+      },
+      "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
+      "family": "inkling-small",
+      "id": "thinkingmachines/Inkling-2-Small",
+      "knowledge": "2026-09",
+      "last_updated": "2026-11-12",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Small",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-05",
+      "temperature": true,
+      "tool_call": true
+    },
+    "thinkingmachines/Inkling-2-Small:peft:262144": {
+      "attachment": true,
+      "canonical_model_id": "thinkingmachines/inkling-2-small",
+      "cost": {
+        "cache_read": 0.03,
+        "input": 0.3,
+        "output": 1
+      },
+      "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
+      "family": "inkling-small",
+      "id": "thinkingmachines/Inkling-2-Small:peft:262144",
+      "knowledge": "2026-09",
+      "last_updated": "2026-11-12",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Small",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-05",
       "temperature": true,
       "tool_call": true
     },
@@ -1161,8 +1440,9 @@
         "output": 1.44
       },
       "description": "用于文本、图像和音频的多模态 MoE 推理模型（总计 276B，激活 12B）",
-      "family": "ling",
+      "family": "inkling-small",
       "id": "thinkingmachines/Inkling-Small",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 65536,
@@ -1208,8 +1488,9 @@
         "output": 1.44
       },
       "description": "用于文本、图像和音频的多模态 MoE 推理模型（总计 276B，激活 12B）",
-      "family": "ling",
+      "family": "inkling-small",
       "id": "thinkingmachines/Inkling-Small:peft:262144",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 262144,
@@ -1255,8 +1536,9 @@
         "output": 1.2
       },
       "description": "用于文本、图像和音频的多模态 MoE 推理模型（总计 276B，激活 12B）",
-      "family": "ling",
+      "family": "inkling-small",
       "id": "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 262144,
@@ -1290,6 +1572,7 @@
         }
       ],
       "release_date": "2026-07-30",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -1302,8 +1585,9 @@
         "output": 4.68
       },
       "description": "多模态 MoE 推理模型（总参数 975B，激活 41B），支持文本、图像与音频",
-      "family": "ling",
+      "family": "inkling",
       "id": "thinkingmachines/Inkling:peft:262144",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-15",
       "limit": {
         "context": 262144,
@@ -1337,6 +1621,7 @@
         }
       ],
       "release_date": "2026-07-15",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -1349,8 +1634,9 @@
         "output": 4.05
       },
       "description": "多模态 MoE 推理模型（总参数 975B，激活 41B），支持文本、图像与音频",
-      "family": "ling",
+      "family": "inkling",
       "id": "thinkingmachines/Inkling:peft:262144:sampling-nvfp4",
+      "knowledge": "2026-04",
       "last_updated": "2026-07-15",
       "limit": {
         "context": 262144,
@@ -1384,6 +1670,7 @@
         }
       ],
       "release_date": "2026-07-15",
+      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -1391,9 +1678,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3-flash",
       "cost": {
-        "cache_read": 0.168,
-        "input": 0.84,
-        "output": 2.11
+        "cache_read": 0.12,
+        "input": 0.6,
+        "output": 1.4
       },
       "description": "原生多模态 GLM 模型，面向高效编程与长程智能体任务",
       "family": "glm-flash",
@@ -1416,7 +1703,12 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
         }
       ],
       "release_date": "2026-08-26",
@@ -1452,7 +1744,12 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
         }
       ],
       "release_date": "2026-08-14",

@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "紧凑型 GPT 模型，适合低延迟辅助与高吞吐负载",
+  "family": "gpt",
   "id": "chat-latest",
   "knowledge": "2026-04-20",
   "last_updated": "2026-05-28",

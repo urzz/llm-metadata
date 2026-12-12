@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Cohere Transcribe fine-tune for Arabic dialects and Arabic-English code-switching",
+  "family": "cohere-transcribe",
   "id": "cohere-transcribe-arabic-07-2026",
   "last_updated": "2026-07-07",
   "limit": {

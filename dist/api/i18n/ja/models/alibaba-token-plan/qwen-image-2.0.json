@@ -1,11 +1,11 @@
 {
-  "attachment": false,
+  "attachment": true,
   "cost": {
     "input": 0,
     "output": 0
   },
   "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-  "family": "qwen",
+  "family": "qwen-image",
   "id": "qwen-image-2.0",
   "last_updated": "2026-03-03",
   "limit": {
@@ -14,7 +14,8 @@
   },
   "modalities": {
     "input": [
-      "text"
+      "text",
+      "image"
     ],
     "output": [
       "image"
@@ -23,7 +24,7 @@
   "name": "Qwen Image 2.0",
   "open_weights": false,
   "provider": {
-    "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+    "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
   },
   "reasoning": false,
   "release_date": "2026-03-03",

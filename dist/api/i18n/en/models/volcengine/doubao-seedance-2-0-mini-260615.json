@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Lower-cost, faster Seedance 2.0 audio-video model at 480p and 720p",
-  "family": "seed",
+  "family": "seedance-mini",
   "id": "doubao-seedance-2-0-mini-260615",
   "last_updated": "2026-06-15",
   "limit": {

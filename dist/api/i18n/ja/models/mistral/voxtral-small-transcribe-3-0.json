@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "Mistral's flagship speech-to-text model for transcription, diarization and timestamps",
+  "family": "voxtral-transcribe",
+  "id": "voxtral-small-transcribe-3-0",
+  "last_updated": "2026-10-20",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Voxtral Small Transcribe 3",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-10-20",
+  "status": "beta",
+  "temperature": false,
+  "tool_call": false
+}

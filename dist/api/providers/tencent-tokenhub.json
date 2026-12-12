@@ -1,6 +1,7 @@
 {
   "api": "https://tokenhub.tencentmaas.com/v1",
   "billing": {
+    "owner": "tencent",
     "priority": 20
   },
   "currency": "CNY",
@@ -12,18 +13,113 @@
   "id": "tencent-tokenhub",
   "lobeIcon": "Hunyuan.Color",
   "models": {
+    "hy-mt3-lite": {
+      "attachment": false,
+      "canonical_model_id": "tencent/hy-mt3-1.8b",
+      "cost": {
+        "input": 0.044,
+        "output": 0.177
+      },
+      "description": "Tencent Hy third-generation 1.8B dense translation model covering 102 languages",
+      "family": "hy-mt",
+      "id": "hy-mt3-lite",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 8192,
+        "input": 4096,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3 Lite",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-24",
+      "temperature": true,
+      "tool_call": false
+    },
+    "hy-mt3-plus": {
+      "attachment": false,
+      "canonical_model_id": "tencent/hy-mt3-7b",
+      "cost": {
+        "input": 0.074,
+        "output": 0.295
+      },
+      "description": "Tencent Hy third-generation 7B dense translation model covering 102 languages",
+      "family": "hy-mt",
+      "id": "hy-mt3-plus",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 8192,
+        "input": 4096,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3 Plus",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-24",
+      "temperature": true,
+      "tool_call": false
+    },
+    "hy-mt3-pro": {
+      "attachment": false,
+      "canonical_model_id": "tencent/hy-mt3-30b-a3b",
+      "cost": {
+        "input": 0.074,
+        "output": 0.295
+      },
+      "description": "Tencent Hy third-generation 30B-total, 3B-active mixture-of-experts translation model covering 102 languages",
+      "family": "hy-mt",
+      "id": "hy-mt3-pro",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 8192,
+        "input": 4096,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3 Pro",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-24",
+      "temperature": true,
+      "tool_call": false
+    },
     "hy3": {
       "attachment": false,
       "canonical_model_id": "tencent/hy3",
       "cost": {
-        "cache_read": 0,
-        "cache_write": 0,
-        "input": 0,
-        "output": 0
+        "cache_read": 0.033,
+        "input": 0.132,
+        "output": 0.528
       },
       "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-      "family": "Hy",
+      "family": "hy",
       "id": "hy3",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "last_updated": "2026-07-06",
       "limit": {
         "context": 256000,
@@ -43,62 +139,17 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
             "none",
+            "low",
             "high"
           ]
         }
       ],
       "release_date": "2026-07-06",
-      "temperature": true,
-      "tool_call": true
-    },
-    "hy3-preview": {
-      "attachment": false,
-      "canonical_model_id": "tencent/hy3-preview",
-      "cost": {
-        "cache_read": 0,
-        "cache_write": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-      "family": "Hy",
-      "id": "hy3-preview",
-      "last_updated": "2026-04-20",
-      "limit": {
-        "context": 256000,
-        "output": 64000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Hy3 preview",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-04-20",
+      "status": "deprecated",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -111,12 +162,15 @@
         "output": 2.501
       },
       "description": "A next-generation multimodal productivity model with significantly enhanced Agent and complex task execution capabilities.",
-      "family": "Hy",
+      "family": "hy",
       "id": "hy4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "last_updated": "2026-11-04",
       "limit": {
         "context": 1048576,
-        "input": 983010,
+        "input": 983040,
         "output": 65536
       },
       "modalities": {
@@ -129,7 +183,7 @@
         ]
       },
       "name": "Hy4",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -141,6 +195,53 @@
         }
       ],
       "release_date": "2026-11-04",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "hy4-flash": {
+      "attachment": true,
+      "canonical_model_id": "tencent/hy4-flash",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.07,
+        "output": 0.281
+      },
+      "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
+      "family": "hy-flash",
+      "id": "hy4-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-11-16",
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy4 flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-11-16",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -153,12 +254,16 @@
         "output": 2.501
       },
       "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-      "family": "Hy",
+      "family": "hy",
       "id": "hy4-preview",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "last_updated": "2026-08-28",
       "limit": {
-        "context": 1024000,
-        "output": 64000
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -173,9 +278,6 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
             "none",
@@ -184,12 +286,15 @@
         }
       ],
       "release_date": "2026-08-28",
+      "status": "deprecated",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
     "kinfra-text-embedding-0.6b": {
       "attachment": false,
       "description": "Lightweight Tencent text embedding model producing 1,024-dimensional vectors for large-scale retrieval",
+      "family": "kinfra-embedding",
       "id": "kinfra-text-embedding-0.6b",
       "last_updated": "2026-07",
       "limit": {
@@ -214,6 +319,7 @@
     "kinfra-text-embedding-4b": {
       "attachment": false,
       "description": "Tencent text embedding model producing 2,560-dimensional vectors for high-quality retrieval",
+      "family": "kinfra-embedding",
       "id": "kinfra-text-embedding-4b",
       "last_updated": "2026-07",
       "limit": {
@@ -229,6 +335,60 @@
         ]
       },
       "name": "Kinfra Text Embedding 4B",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-07",
+      "temperature": false,
+      "tool_call": false
+    },
+    "kinfra-vl-embedding-2b": {
+      "attachment": true,
+      "description": "Lightweight Tencent multimodal embedding model for text, image, and video input, producing 2,048-dimensional vectors for fast multimodal and video retrieval",
+      "family": "kinfra-embedding",
+      "id": "kinfra-vl-embedding-2b",
+      "last_updated": "2026-07",
+      "limit": {
+        "context": 32768,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "embedding"
+        ]
+      },
+      "name": "Kinfra VL Embedding 2B",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-07",
+      "temperature": false,
+      "tool_call": false
+    },
+    "kinfra-vl-embedding-8b": {
+      "attachment": true,
+      "description": "High-accuracy Tencent multimodal embedding model for text, image, and video input, producing 4,096-dimensional vectors for precision multimodal retrieval",
+      "family": "kinfra-embedding",
+      "id": "kinfra-vl-embedding-8b",
+      "last_updated": "2026-07",
+      "limit": {
+        "context": 32768,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "embedding"
+        ]
+      },
+      "name": "Kinfra VL Embedding 8B",
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-07",

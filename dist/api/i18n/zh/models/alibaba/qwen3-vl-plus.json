@@ -29,9 +29,8 @@
     ]
   },
   "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
-  "family": "qwen",
+  "family": "qwen-vl-plus",
   "id": "qwen3-vl-plus",
-  "knowledge": "2025-04",
   "last_updated": "2025-09-23",
   "limit": {
     "context": 262144,
@@ -59,6 +58,7 @@
     }
   ],
   "release_date": "2025-09-23",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech-to-text model with built-in speaker diarization",
-  "family": "gpt",
+  "family": "gpt-transcribe",
   "id": "gpt-4o-transcribe-diarize",
   "knowledge": "2024-06-01",
   "last_updated": "2025-10-17",

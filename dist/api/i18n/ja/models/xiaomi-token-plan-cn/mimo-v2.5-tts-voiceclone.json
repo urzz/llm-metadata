@@ -1,12 +1,7 @@
 {
   "attachment": false,
-  "canonical_model_id": "xiaomi/mimo-v2.5-tts-voiceclone",
-  "cost": {
-    "input": 0,
-    "output": 0
-  },
   "description": "制御可能な音声、ナレーション、音声配信向けの音声生成モデル",
-  "family": "mimo",
+  "family": "mimo-tts",
   "id": "mimo-v2.5-tts-voiceclone",
   "last_updated": "2026-04-22",
   "limit": {
@@ -26,6 +21,5 @@
   "reasoning": false,
   "release_date": "2026-04-22",
   "temperature": false,
-  "tool_call": false,
-  "type": "speech"
+  "tool_call": false
 }

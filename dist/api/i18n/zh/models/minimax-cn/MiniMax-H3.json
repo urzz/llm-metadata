@@ -1,12 +1,7 @@
 {
   "attachment": true,
-  "cost": {
-    "currency": "CNY",
-    "per_second_2k": 0.8,
-    "per_second_768p": 0.5
-  },
-  "description": "开放通用 MiniMax 视频模型，支持文生视频、图生视频与多模态参考生视频，最高 2K",
-  "family": "minimax",
+  "description": "MiniMax general-purpose video model with multimodal references and synchronized stereo audio. Open H3-Base checkpoints; Context-IR and 2K regeneration are not included in the initial weights release.",
+  "family": "minimax-h",
   "id": "MiniMax-H3",
   "last_updated": "2026-10-04",
   "limit": {
@@ -21,10 +16,11 @@
       "audio"
     ],
     "output": [
-      "video"
+      "video",
+      "audio"
     ]
   },
-  "name": "MiniMax-H3",
+  "name": "MiniMax H3",
   "open_weights": true,
   "reasoning": false,
   "release_date": "2026-07-31",

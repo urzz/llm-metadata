@@ -1,0 +1,24 @@
+{
+  "attachment": false,
+  "description": "System-1 decision model built on Sarvam 105B that returns calibrated probabilities for yes/no, choice, and score questions",
+  "family": "sarvam-prism",
+  "id": "sarvam-prism",
+  "last_updated": "2026-11-03",
+  "limit": {
+    "context": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "decision"
+    ]
+  },
+  "name": "Sarvam Prism",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-11-03",
+  "temperature": false,
+  "tool_call": false
+}

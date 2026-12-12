@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
+  "family": "step-tts",
+  "id": "stepaudio-3-tts",
+  "last_updated": "2026-09-15",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "StepAudio 3 TTS",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-09-15",
+  "temperature": false,
+  "tool_call": false
+}

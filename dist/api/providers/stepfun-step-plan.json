@@ -1,6 +1,7 @@
 {
   "api": "https://api.stepfun.com/step_plan/v1",
   "billing": {
+    "owner": "stepfun",
     "priority": 4
   },
   "currency": "CNY",
@@ -15,8 +16,8 @@
     "step-3.5-flash": {
       "attachment": false,
       "canonical_model_id": "stepfun/step-3.5-flash",
-      "description": "StepFun flash lane for quick multimodal reasoning and coding assistance",
-      "family": "step",
+      "description": "StepFun flash lane for quick reasoning and coding assistance",
+      "family": "step-flash",
       "id": "step-3.5-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -56,8 +57,8 @@
     "step-3.5-flash-2603": {
       "attachment": false,
       "canonical_model_id": "stepfun/step-3.5-flash-2603",
-      "description": "StepFun flash model for efficient multimodal reasoning, coding, and tool use",
-      "family": "step",
+      "description": "StepFun flash model for efficient reasoning, coding, and tool use",
+      "family": "step-flash",
       "id": "step-3.5-flash-2603",
       "interleaved": {
         "field": "reasoning_content"
@@ -78,7 +79,7 @@
         ]
       },
       "name": "Step 3.5 Flash 2603",
-      "open_weights": true,
+      "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -98,6 +99,7 @@
       "attachment": true,
       "canonical_model_id": "stepfun/step-3.7-flash",
       "description": "Newer StepFun flash model for faster agents, coding, and multimodal prompts",
+      "family": "step-flash",
       "id": "step-3.7-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -137,10 +139,56 @@
       "temperature": true,
       "tool_call": true
     },
+    "step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "family": "step",
+      "id": "step-5",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "step-5-preview": {
       "attachment": true,
       "canonical_model_id": "stepfun/step-5-preview",
       "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
+      "family": "step",
       "id": "step-5-preview",
       "interleaved": {
         "field": "reasoning_content"
@@ -183,12 +231,15 @@
       "attachment": false,
       "description": "StepFun routing model that dispatches requests to the appropriate Step model.",
       "id": "step-router-v1",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "knowledge": "2025-01",
       "last_updated": "2026-05-29",
       "limit": {
         "context": 256000,
         "input": 256000,
-        "output": 256000
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -200,10 +251,88 @@
       },
       "name": "Step Router v1",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [],
       "release_date": "2026-05-29",
       "temperature": true,
       "tool_call": true
+    },
+    "stepaudio-2.5-asr": {
+      "attachment": true,
+      "description": "Speech transcription model for accurate audio-to-text and captioning workflows",
+      "family": "step-asr",
+      "id": "stepaudio-2.5-asr",
+      "last_updated": "2026-07-02",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 2.5 ASR",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-04-24",
+      "temperature": false,
+      "tool_call": false
+    },
+    "stepaudio-2.5-chat": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/stepaudio-2.5-chat",
+      "description": "Speech-understanding chat model that reads tone, hesitation and laughter in audio input and replies in text",
+      "family": "step-audio",
+      "id": "stepaudio-2.5-chat",
+      "last_updated": "2026-05-09",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 2.5 Chat",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-05-09",
+      "temperature": true,
+      "tool_call": false
+    },
+    "stepaudio-2.5-tts": {
+      "attachment": false,
+      "description": "Speech generation model for controllable voice, narration, and audio delivery",
+      "family": "step-tts",
+      "id": "stepaudio-2.5-tts",
+      "last_updated": "2026-07-02",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "StepAudio 2.5 TTS",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-04-16",
+      "temperature": false,
+      "tool_call": false
     }
   },
   "name": "StepFun Step Plan (China)",

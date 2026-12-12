@@ -1,5 +1,8 @@
 {
   "api": "https://token-plan-sgp.xiaomimimo.com/v1",
+  "billing": {
+    "owner": "xiaomi"
+  },
   "doc": "https://platform.xiaomimimo.com/#/docs",
   "env": [
     "XIAOMI_API_KEY"
@@ -8,54 +11,10 @@
   "id": "xiaomi-token-plan-sgp",
   "lobeIcon": "XiaomiMiMo",
   "models": {
-    "mimo-v2.5": {
-      "attachment": true,
-      "canonical_model_id": "xiaomi/mimo-v2.5",
-      "cost": {
-        "cache_read": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "Open MiMo model for multimodal coding agents and long-context automation",
-      "family": "mimo",
-      "id": "mimo-v2.5",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "knowledge": "2024-12",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo-V2.5",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-04-22",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "mimo-v2.5-asr": {
       "attachment": true,
       "description": "Speech recognition model for Chinese, English, dialects, and noisy multi-speaker audio",
-      "family": "mimo",
+      "family": "mimo-asr",
       "id": "mimo-v2.5-asr",
       "last_updated": "2026-04-23",
       "limit": {
@@ -77,56 +36,10 @@
       "temperature": false,
       "tool_call": false
     },
-    "mimo-v2.5-pro": {
-      "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-pro",
-      "cost": {
-        "cache_read": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-      "family": "mimo",
-      "id": "mimo-v2.5-pro",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "knowledge": "2024-12",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo-V2.5-Pro",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-04-22",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "mimo-v2.5-tts": {
       "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-tts",
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
       "description": "Speech generation model for controllable voice, narration, and audio delivery",
-      "family": "mimo",
+      "family": "mimo-tts",
       "id": "mimo-v2.5-tts",
       "last_updated": "2026-04-22",
       "limit": {
@@ -146,18 +59,12 @@
       "reasoning": false,
       "release_date": "2026-04-22",
       "temperature": false,
-      "tool_call": false,
-      "type": "speech"
+      "tool_call": false
     },
     "mimo-v2.5-tts-voiceclone": {
       "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-tts-voiceclone",
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
       "description": "Speech generation model for controllable voice, narration, and audio delivery",
-      "family": "mimo",
+      "family": "mimo-tts",
       "id": "mimo-v2.5-tts-voiceclone",
       "last_updated": "2026-04-22",
       "limit": {
@@ -177,18 +84,12 @@
       "reasoning": false,
       "release_date": "2026-04-22",
       "temperature": false,
-      "tool_call": false,
-      "type": "speech"
+      "tool_call": false
     },
     "mimo-v2.5-tts-voicedesign": {
       "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-tts-voicedesign",
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
       "description": "Speech generation model for controllable voice, narration, and audio delivery",
-      "family": "mimo",
+      "family": "mimo-tts",
       "id": "mimo-v2.5-tts-voicedesign",
       "last_updated": "2026-04-22",
       "limit": {
@@ -208,8 +109,7 @@
       "reasoning": false,
       "release_date": "2026-04-22",
       "temperature": false,
-      "tool_call": false,
-      "type": "speech"
+      "tool_call": false
     },
     "mimo-v2.6-flash": {
       "attachment": true,
@@ -220,7 +120,7 @@
         "output": 0
       },
       "description": "MiMo Flash model for multimodal coding agents and long-context automation",
-      "family": "mimo",
+      "family": "mimo-flash",
       "id": "mimo-v2.6-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -263,7 +163,7 @@
         "output": 0
       },
       "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-      "family": "mimo",
+      "family": "mimo-pro",
       "id": "mimo-v2.6-pro",
       "interleaved": {
         "field": "reasoning_content"
@@ -285,6 +185,49 @@
         ]
       },
       "name": "MiMo-V2.6-Pro",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-09-22",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mimo-v2.6-pro-ultraspeed": {
+      "attachment": true,
+      "canonical_model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "cost": {
+        "cache_read": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "MiMo pro model for strong multimodal reasoning and agent execution",
+      "family": "mimo-pro",
+      "id": "mimo-v2.6-pro-ultraspeed",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-09-22",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiMo-V2.6-Pro-UltraSpeed",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [

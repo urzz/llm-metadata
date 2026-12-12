@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Quality-first hosted text-to-speech model",
+  "family": "qwen-tts-plus",
+  "id": "qwen-audio-3.0-tts-plus",
+  "last_updated": "2026-07",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "Qwen-Audio-3.0-TTS Plus",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-07",
+  "temperature": false,
+  "tool_call": false
+}

@@ -8,21 +8,23 @@
     "output": 30
   },
   "description": "複雑なマルチモーダル推論、コーディング、エージェント向けの ByteDance Seed 2.1 フラッグシップモデル",
-  "family": "seed",
+  "family": "seed-pro",
   "id": "doubao-seed-2-1-pro-260628",
   "interleaved": {
     "field": "reasoning_content"
   },
   "last_updated": "2026-06-23",
   "limit": {
-    "context": 1024000,
-    "output": 256000
+    "context": 262144,
+    "input": 262144,
+    "output": 262144
   },
   "modalities": {
     "input": [
       "text",
       "image",
-      "video"
+      "video",
+      "pdf"
     ],
     "output": [
       "text"
@@ -36,12 +38,9 @@
       "type": "effort",
       "values": [
         "none",
-        "minimal",
         "low",
         "medium",
-        "high",
-        "xhigh",
-        "max"
+        "high"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Inception's diffusion decision model that returns probabilities for typed yes/no, choice and score questions about text or images",
-  "family": "mercury",
+  "family": "mercury-decide",
   "id": "mercury-decide",
   "last_updated": "2026-09-30",
   "limit": {

@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Compact GPT model for low-latency assistance and high-volume workloads",
+  "family": "gpt",
   "id": "chat-latest",
   "knowledge": "2026-04-20",
   "last_updated": "2026-05-28",

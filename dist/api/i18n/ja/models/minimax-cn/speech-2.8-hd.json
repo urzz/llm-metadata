@@ -1,11 +1,7 @@
 {
   "attachment": false,
-  "cost": {
-    "currency": "CNY",
-    "per_10k_chars": 3.5
-  },
-  "description": "超リアルな音質と自然なサウンドタグを備えた MiniMax HD テキスト読み上げモデル",
-  "family": "minimax",
+  "description": "High-fidelity text-to-speech model with sound tags and voice cloning",
+  "family": "minimax-speech",
   "id": "speech-2.8-hd",
   "last_updated": "2026-01-23",
   "limit": {
@@ -20,7 +16,7 @@
       "audio"
     ]
   },
-  "name": "speech-2.8-hd",
+  "name": "Speech 2.8 HD",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2026-01-23",

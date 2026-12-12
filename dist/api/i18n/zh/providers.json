@@ -13,12 +13,13 @@
       "iconURL": "https://models.dev/logos/alibaba.svg",
       "id": "alibaba",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 88,
+      "modelCount": 97,
       "name": "Alibaba"
     },
     {
       "api": "https://dashscope.aliyuncs.com/compatible-mode/v1",
       "billing": {
+        "owner": "alibaba",
         "priority": 20,
         "thinkingToggle": {
           "param": "enable_thinking",
@@ -30,12 +31,13 @@
       "iconURL": "https://models.dev/logos/alibaba-cn.svg",
       "id": "alibaba-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 83,
+      "modelCount": 73,
       "name": "Alibaba (China)"
     },
     {
       "api": "https://coding-intl.dashscope.aliyuncs.com/v1",
       "billing": {
+        "owner": "alibaba",
         "priority": 5,
         "thinkingToggle": {
           "param": "enable_thinking",
@@ -46,13 +48,14 @@
       "iconURL": "https://models.dev/logos/alibaba-coding-plan.svg",
       "id": "alibaba-coding-plan",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 6,
+      "modelCount": 3,
       "name": "Alibaba Coding Plan",
       "subscription": true
     },
     {
       "api": "https://coding.dashscope.aliyuncs.com/v1",
       "billing": {
+        "owner": "alibaba",
         "priority": 4,
         "thinkingToggle": {
           "param": "enable_thinking",
@@ -64,13 +67,14 @@
       "iconURL": "https://models.dev/logos/alibaba-coding-plan-cn.svg",
       "id": "alibaba-coding-plan-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 6,
+      "modelCount": 3,
       "name": "Alibaba Coding Plan (China)",
       "subscription": true
     },
     {
-      "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "api": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1",
       "billing": {
+        "owner": "alibaba",
         "priority": 3,
         "thinkingToggle": {
           "param": "enable_thinking",
@@ -81,13 +85,14 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan.svg",
       "id": "alibaba-token-plan",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 17,
+      "modelCount": 21,
       "name": "Alibaba Token Plan",
       "subscription": true
     },
     {
-      "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "api": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
       "billing": {
+        "owner": "alibaba",
         "priority": 2,
         "thinkingToggle": {
           "param": "enable_thinking",
@@ -99,7 +104,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan-cn.svg",
       "id": "alibaba-token-plan-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 17,
+      "modelCount": 21,
       "name": "Alibaba Token Plan (China)",
       "subscription": true
     },
@@ -111,11 +116,14 @@
       "iconURL": "https://models.dev/logos/anthropic.svg",
       "id": "anthropic",
       "lobeIcon": "Claude.Color",
-      "modelCount": 18,
+      "modelCount": 16,
       "name": "Anthropic"
     },
     {
       "api": "https://api.arcee.ai/api/v1",
+      "billing": {
+        "owner": "arcee-ai"
+      },
       "doc": "https://docs.arcee.ai",
       "iconURL": "https://models.dev/logos/arcee.svg",
       "id": "arcee",
@@ -125,6 +133,9 @@
     },
     {
       "api": "https://api.ant-ling.com/v1",
+      "billing": {
+        "owner": "inclusionai"
+      },
       "currency": "CNY",
       "doc": "https://developer.ant-ling.com/zh-CN/docs",
       "iconURL": "https://models.dev/logos/bailing.svg",
@@ -138,7 +149,7 @@
       "iconURL": "https://models.dev/logos/cohere.svg",
       "id": "cohere",
       "lobeIcon": "Cohere.Color",
-      "modelCount": 31,
+      "modelCount": 37,
       "name": "Cohere"
     },
     {
@@ -147,7 +158,7 @@
       "iconURL": "https://models.dev/logos/deepseek.svg",
       "id": "deepseek",
       "lobeIcon": "DeepSeek.Color",
-      "modelCount": 4,
+      "modelCount": 6,
       "name": "DeepSeek"
     },
     {
@@ -155,7 +166,7 @@
       "iconURL": "https://models.dev/logos/google.svg",
       "id": "google",
       "lobeIcon": "Gemini.Color",
-      "modelCount": 54,
+      "modelCount": 57,
       "name": "Google"
     },
     {
@@ -168,7 +179,38 @@
       "name": "Inception"
     },
     {
+      "api": "https://api.kimi.com/coding/v1",
+      "billing": {
+        "owner": "moonshotai",
+        "priority": 4
+      },
+      "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+      "iconURL": "https://models.dev/logos/kimi-code-plan-cn.svg",
+      "id": "kimi-code-plan-cn",
+      "lobeIcon": "Kimi.Color",
+      "modelCount": 6,
+      "name": "Kimi For Coding (kimi.com)",
+      "subscription": true
+    },
+    {
+      "api": "https://api.kimi.ai/coding/v1",
+      "billing": {
+        "owner": "moonshotai",
+        "priority": 5
+      },
+      "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+      "iconURL": "https://models.dev/logos/kimi-code-plan-global.svg",
+      "id": "kimi-code-plan-global",
+      "lobeIcon": "Kimi.Color",
+      "modelCount": 6,
+      "name": "Kimi For Coding (kimi.ai)",
+      "subscription": true
+    },
+    {
       "api": "https://api.longcat.chat/openai",
+      "billing": {
+        "owner": "meituan"
+      },
       "doc": "https://longcat.chat/platform/docs/",
       "iconURL": "https://models.dev/logos/longcat.svg",
       "id": "longcat",
@@ -182,7 +224,7 @@
       "iconURL": "https://models.dev/logos/meta.svg",
       "id": "meta",
       "lobeIcon": "Meta.Color",
-      "modelCount": 8,
+      "modelCount": 9,
       "name": "Meta"
     },
     {
@@ -194,25 +236,27 @@
       "iconURL": "https://models.dev/logos/minimax.svg",
       "id": "minimax",
       "lobeIcon": "Minimax.Color",
-      "modelCount": 26,
+      "modelCount": 30,
       "name": "MiniMax (minimax.io)"
     },
     {
       "api": "https://api.minimax.cn/anthropic/v1",
       "billing": {
+        "owner": "minimax",
         "priority": 10
       },
       "currency": "CNY",
-      "doc": "https://platform.minimaxi.com/docs/guides/quickstart",
+      "doc": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
       "iconURL": "https://models.dev/logos/minimax-cn.svg",
       "id": "minimax-cn",
       "lobeIcon": "Minimax.Color",
-      "modelCount": 26,
+      "modelCount": 27,
       "name": "MiniMax (minimax.cn)"
     },
     {
       "api": "https://api.minimax.cn/anthropic/v1",
       "billing": {
+        "owner": "minimax",
         "priority": 4
       },
       "currency": "CNY",
@@ -220,20 +264,21 @@
       "iconURL": "https://models.dev/logos/minimax-cn-coding-plan.svg",
       "id": "minimax-cn-coding-plan",
       "lobeIcon": "Minimax.Color",
-      "modelCount": 9,
+      "modelCount": 14,
       "name": "MiniMax Token Plan (minimax.cn)",
       "subscription": true
     },
     {
       "api": "https://api.minimax.io/anthropic/v1",
       "billing": {
+        "owner": "minimax",
         "priority": 5
       },
       "doc": "https://platform.minimax.io/docs/token-plan/intro",
       "iconURL": "https://models.dev/logos/minimax-coding-plan.svg",
       "id": "minimax-coding-plan",
       "lobeIcon": "Minimax.Color",
-      "modelCount": 9,
+      "modelCount": 14,
       "name": "MiniMax Token Plan (minimax.io)",
       "subscription": true
     },
@@ -242,7 +287,7 @@
       "iconURL": "https://models.dev/logos/mistral.svg",
       "id": "mistral",
       "lobeIcon": "Mistral.Color",
-      "modelCount": 41,
+      "modelCount": 33,
       "name": "Mistral"
     },
     {
@@ -251,7 +296,7 @@
         "cacheWrite1h": 2,
         "priority": 20
       },
-      "doc": "https://platform.moonshot.ai/docs/api/chat",
+      "doc": "https://platform.kimi.ai/docs/api/chat",
       "iconURL": "https://models.dev/logos/moonshotai.svg",
       "id": "moonshotai",
       "lobeIcon": "Moonshot",
@@ -262,10 +307,11 @@
       "api": "https://api.moonshot.cn/v1",
       "billing": {
         "cacheWrite1h": 2,
+        "owner": "moonshotai",
         "priority": 10
       },
       "currency": "CNY",
-      "doc": "https://platform.moonshot.cn/docs/api/chat",
+      "doc": "https://platform.kimi.com/docs/api/chat",
       "iconURL": "https://models.dev/logos/moonshotai-cn.svg",
       "id": "moonshotai-cn",
       "lobeIcon": "Moonshot",
@@ -274,15 +320,18 @@
     },
     {
       "api": "https://api.morphllm.com/v1",
-      "doc": "https://docs.morphllm.com/api-reference/introduction",
+      "doc": "https://docs.morphllm.com/introduction",
       "iconURL": "https://models.dev/logos/morph.svg",
       "id": "morph",
       "lobeIcon": "Morph.Color",
-      "modelCount": 13,
+      "modelCount": 18,
       "name": "Morph"
     },
     {
       "api": "https://api.nova.amazon.com/v1",
+      "billing": {
+        "owner": "amazon"
+      },
       "doc": "https://nova.amazon.com/dev/documentation",
       "iconURL": "https://models.dev/logos/nova.svg",
       "id": "nova",
@@ -298,7 +347,7 @@
       "iconURL": "https://models.dev/logos/openai.svg",
       "id": "openai",
       "lobeIcon": "OpenAI",
-      "modelCount": 82,
+      "modelCount": 75,
       "name": "OpenAI"
     },
     {
@@ -327,11 +376,11 @@
       "name": "Sakana AI"
     },
     {
-      "api": "https://api.sarvam.ai/v1",
-      "doc": "https://docs.sarvam.ai/api-reference-docs/getting-started/models",
+      "api": "https://api.sarvam.ai/v2",
+      "doc": "https://docs.sarvam.ai/api/token-factory/models",
       "iconURL": "https://models.dev/logos/sarvam.svg",
       "id": "sarvam",
-      "modelCount": 2,
+      "modelCount": 6,
       "name": "Sarvam AI"
     },
     {
@@ -354,37 +403,40 @@
       "iconURL": "https://models.dev/logos/stepfun.svg",
       "id": "stepfun",
       "lobeIcon": "Stepfun",
-      "modelCount": 7,
+      "modelCount": 13,
       "name": "StepFun (China)"
     },
     {
       "api": "https://api.stepfun.ai/v1",
       "billing": {
+        "owner": "stepfun",
         "priority": 20
       },
       "doc": "https://platform.stepfun.ai/docs/en/overview/concept",
       "iconURL": "https://models.dev/logos/stepfun-ai.svg",
       "id": "stepfun-ai",
       "lobeIcon": "Stepfun",
-      "modelCount": 7,
+      "modelCount": 11,
       "name": "StepFun (Global)"
     },
     {
       "api": "https://api.stepfun.ai/step_plan/v1",
       "billing": {
+        "owner": "stepfun",
         "priority": 5
       },
       "doc": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
       "iconURL": "https://models.dev/logos/stepfun-ai-step-plan.svg",
       "id": "stepfun-ai-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 4,
+      "modelCount": 7,
       "name": "StepFun Step Plan (Global)",
       "subscription": true
     },
     {
       "api": "https://api.stepfun.com/step_plan/v1",
       "billing": {
+        "owner": "stepfun",
         "priority": 4
       },
       "currency": "CNY",
@@ -392,24 +444,28 @@
       "iconURL": "https://models.dev/logos/stepfun-step-plan.svg",
       "id": "stepfun-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 5,
+      "modelCount": 9,
       "name": "StepFun Step Plan (China)",
       "subscription": true
     },
     {
       "api": "https://api.lkeap.cloud.tencent.com/coding/v3",
+      "billing": {
+        "owner": "tencent"
+      },
       "currency": "CNY",
       "doc": "https://cloud.tencent.com/document/product/1772/128947",
       "iconURL": "https://models.dev/logos/tencent-coding-plan.svg",
       "id": "tencent-coding-plan",
       "lobeIcon": "Hunyuan.Color",
-      "modelCount": 5,
+      "modelCount": 1,
       "name": "Tencent Coding Plan (China)",
       "subscription": true
     },
     {
       "api": "https://tokenhub.tencentmaas.com/plan/v3",
       "billing": {
+        "owner": "tencent",
         "priority": 10
       },
       "currency": "CNY",
@@ -417,13 +473,14 @@
       "iconURL": "https://models.dev/logos/tencent-token-plan.svg",
       "id": "tencent-token-plan",
       "lobeIcon": "Hunyuan.Color",
-      "modelCount": 15,
+      "modelCount": 5,
       "name": "Tencent Token Plan",
       "subscription": true
     },
     {
       "api": "https://tokenhub.tencentmaas.com/v1",
       "billing": {
+        "owner": "tencent",
         "priority": 20
       },
       "currency": "CNY",
@@ -431,7 +488,7 @@
       "iconURL": "https://models.dev/logos/tencent-tokenhub.svg",
       "id": "tencent-tokenhub",
       "lobeIcon": "Hunyuan.Color",
-      "modelCount": 6,
+      "modelCount": 11,
       "name": "Tencent TokenHub"
     },
     {
@@ -439,7 +496,7 @@
       "doc": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
       "iconURL": "https://models.dev/logos/thinkingmachines.svg",
       "id": "thinkingmachines",
-      "modelCount": 38,
+      "modelCount": 44,
       "name": "Thinking Machines"
     },
     {
@@ -448,12 +505,13 @@
       "iconURL": "https://models.dev/logos/upstage.svg",
       "id": "upstage",
       "lobeIcon": "Upstage.Color",
-      "modelCount": 5,
+      "modelCount": 3,
       "name": "Upstage"
     },
     {
       "api": "https://ark.cn-beijing.volces.com/api/v3",
       "billing": {
+        "owner": "bytedance-seed",
         "priority": 20
       },
       "currency": "CNY",
@@ -467,6 +525,7 @@
     {
       "api": "https://ark.cn-beijing.volces.com/api/coding/v3",
       "billing": {
+        "owner": "bytedance-seed",
         "priority": 5
       },
       "currency": "CNY",
@@ -474,7 +533,7 @@
       "iconURL": "https://models.dev/logos/volcengine-coding-plan.svg",
       "id": "volcengine-coding-plan",
       "lobeIcon": "Doubao.Color",
-      "modelCount": 6,
+      "modelCount": 4,
       "name": "Volcengine Ark Coding Plan",
       "subscription": true
     },
@@ -483,8 +542,8 @@
       "iconURL": "https://models.dev/logos/xai.svg",
       "id": "xai",
       "lobeIcon": "XAI",
-      "modelCount": 17,
-      "name": "xAI"
+      "modelCount": 16,
+      "name": "SpaceXSI"
     },
     {
       "api": "https://api.xiaomimimo.com/v1",
@@ -495,62 +554,73 @@
       "iconURL": "https://models.dev/logos/xiaomi.svg",
       "id": "xiaomi",
       "lobeIcon": "XiaomiMiMo",
-      "modelCount": 10,
+      "modelCount": 7,
       "name": "Xiaomi"
     },
     {
       "api": "https://token-plan-ams.xiaomimimo.com/v1",
+      "billing": {
+        "owner": "xiaomi"
+      },
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "iconURL": "https://models.dev/logos/xiaomi-token-plan-ams.svg",
       "id": "xiaomi-token-plan-ams",
       "lobeIcon": "XiaomiMiMo",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Xiaomi Token Plan (Europe)",
       "subscription": true
     },
     {
       "api": "https://token-plan-cn.xiaomimimo.com/v1",
+      "billing": {
+        "owner": "xiaomi"
+      },
       "currency": "CNY",
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "iconURL": "https://models.dev/logos/xiaomi-token-plan-cn.svg",
       "id": "xiaomi-token-plan-cn",
       "lobeIcon": "XiaomiMiMo",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Xiaomi Token Plan (China)",
       "subscription": true
     },
     {
       "api": "https://token-plan-sgp.xiaomimimo.com/v1",
+      "billing": {
+        "owner": "xiaomi"
+      },
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "iconURL": "https://models.dev/logos/xiaomi-token-plan-sgp.svg",
       "id": "xiaomi-token-plan-sgp",
       "lobeIcon": "XiaomiMiMo",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Xiaomi Token Plan (Singapore)",
       "subscription": true
     },
     {
       "api": "https://api.z.ai/api/paas/v4",
       "billing": {
+        "owner": "zhipuai",
         "priority": 20
       },
       "doc": "https://docs.z.ai/guides/overview/pricing",
       "iconURL": "https://models.dev/logos/zai.svg",
       "id": "zai",
       "lobeIcon": "ZAI",
-      "modelCount": 24,
+      "modelCount": 29,
       "name": "Z.AI"
     },
     {
       "api": "https://api.z.ai/api/coding/paas/v4",
       "billing": {
+        "owner": "zhipuai",
         "priority": 5
       },
       "doc": "https://docs.z.ai/devpack/overview",
       "iconURL": "https://models.dev/logos/zai-coding-plan.svg",
       "id": "zai-coding-plan",
       "lobeIcon": "ZAI",
-      "modelCount": 7,
+      "modelCount": 8,
       "name": "Z.AI Coding Plan",
       "subscription": true
     },
@@ -564,12 +634,13 @@
       "iconURL": "https://models.dev/logos/zhipuai.svg",
       "id": "zhipuai",
       "lobeIcon": "Zhipu.Color",
-      "modelCount": 24,
+      "modelCount": 29,
       "name": "Zhipu AI"
     },
     {
       "api": "https://open.bigmodel.cn/api/coding/paas/v4",
       "billing": {
+        "owner": "zhipuai",
         "priority": 4
       },
       "currency": "CNY",
@@ -577,7 +648,7 @@
       "iconURL": "https://models.dev/logos/zhipuai-coding-plan.svg",
       "id": "zhipuai-coding-plan",
       "lobeIcon": "Zhipu.Color",
-      "modelCount": 4,
+      "modelCount": 3,
       "name": "Zhipu AI Coding Plan",
       "subscription": true
     }

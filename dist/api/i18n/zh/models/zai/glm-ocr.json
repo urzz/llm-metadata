@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "Lightweight OCR model for parsing document and image layouts into text and Markdown",
+  "family": "glm-ocr",
+  "id": "glm-ocr",
+  "last_updated": "2026-02-03",
+  "limit": {
+    "context": 32768,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "pdf",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "GLM-OCR",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-02-03",
+  "temperature": false,
+  "tool_call": false
+}

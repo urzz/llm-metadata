@@ -26,21 +26,24 @@
     ]
   },
   "description": "本番環境のチャット、分析、構造化生成向けのコスト効率に優れた ByteDance Seed 2.0 モデル",
-  "family": "seed",
+  "family": "seed-lite",
   "id": "doubao-seed-2-0-lite-260428",
   "interleaved": {
     "field": "reasoning_content"
   },
   "last_updated": "2026-02-14",
   "limit": {
-    "context": 256000,
+    "context": 262144,
+    "input": 229376,
     "output": 131072
   },
   "modalities": {
     "input": [
       "text",
       "image",
-      "video"
+      "audio",
+      "video",
+      "pdf"
     ],
     "output": [
       "text"
@@ -54,12 +57,9 @@
       "type": "effort",
       "values": [
         "none",
-        "minimal",
         "low",
         "medium",
-        "high",
-        "xhigh",
-        "max"
+        "high"
       ]
     }
   ],

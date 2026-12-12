@@ -21,6 +21,7 @@
       "description": "Claude model for creative writing, analysis, and controlled agent workflows",
       "family": "claude-fable",
       "id": "claude-fable-5",
+      "knowledge": "2026-01-31",
       "last_updated": "2026-06-09",
       "limit": {
         "context": 1000000,
@@ -202,6 +203,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "min": 1024,
           "type": "budget_tokens"
         }
@@ -242,6 +246,9 @@
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "min": 1024,
           "type": "budget_tokens"
@@ -348,6 +355,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
             "low",
@@ -361,6 +371,7 @@
         }
       ],
       "release_date": "2025-11-24",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -377,7 +388,7 @@
       "family": "claude-opus",
       "id": "claude-opus-4-5-20251101",
       "knowledge": "2025-05",
-      "last_updated": "2025-11-01",
+      "last_updated": "2025-11-24",
       "limit": {
         "context": 200000,
         "output": 64000
@@ -397,6 +408,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
             "low",
@@ -410,6 +424,7 @@
         }
       ],
       "release_date": "2025-11-24",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -445,6 +460,9 @@
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -496,6 +514,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
             "low",
@@ -520,26 +541,6 @@
         "output": 25
       },
       "description": "Top Claude Opus tier for the hardest reasoning, coding, and long-horizon agents",
-      "experimental": {
-        "modes": {
-          "fast": {
-            "cost": {
-              "cache_read": 1,
-              "cache_write": 12.5,
-              "input": 10,
-              "output": 50
-            },
-            "provider": {
-              "body": {
-                "speed": "fast"
-              },
-              "headers": {
-                "anthropic-beta": "fast-mode-2026-02-01"
-              }
-            }
-          }
-        }
-      },
       "family": "claude-opus",
       "id": "claude-opus-4-8",
       "knowledge": "2026-01",
@@ -562,6 +563,9 @@
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -631,6 +635,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
             "low",
@@ -668,9 +675,6 @@
             "provider": {
               "body": {
                 "speed": "fast"
-              },
-              "headers": {
-                "anthropic-beta": "fast-mode-2026-02-01"
               }
             }
           }
@@ -714,91 +718,6 @@
       "temperature": false,
       "tool_call": true
     },
-    "claude-sonnet-4-5": {
-      "attachment": true,
-      "canonical_model_id": "anthropic/claude-sonnet-4-5",
-      "cost": {
-        "cache_read": 0.3,
-        "cache_write": 3.75,
-        "input": 3,
-        "output": 15
-      },
-      "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
-      "family": "claude-sonnet",
-      "id": "claude-sonnet-4-5",
-      "knowledge": "2025-07-31",
-      "last_updated": "2025-09-29",
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Claude Sonnet 4.5 (latest)",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "min": 1024,
-          "type": "budget_tokens"
-        }
-      ],
-      "release_date": "2025-09-29",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "claude-sonnet-4-5-20250929": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.3,
-        "cache_write": 3.75,
-        "input": 3,
-        "output": 15
-      },
-      "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
-      "family": "claude-sonnet",
-      "id": "claude-sonnet-4-5-20250929",
-      "knowledge": "2025-07-31",
-      "last_updated": "2025-09-29",
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Claude Sonnet 4.5",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "min": 1024,
-          "type": "budget_tokens"
-        }
-      ],
-      "release_date": "2025-09-29",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "claude-sonnet-4-6": {
       "attachment": true,
       "cost": {
@@ -830,6 +749,9 @@
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [

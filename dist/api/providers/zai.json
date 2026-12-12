@@ -1,6 +1,7 @@
 {
   "api": "https://api.z.ai/api/paas/v4",
   "billing": {
+    "owner": "zhipuai",
     "priority": 20
   },
   "doc": "https://docs.z.ai/guides/overview/pricing",
@@ -14,6 +15,7 @@
     "cogvideox-3": {
       "attachment": true,
       "description": "Video generation model for text-to-video, image-to-video, and first/last-frame clips with optional sound effects",
+      "family": "cogvideox",
       "id": "cogvideox-3",
       "last_updated": "2025-07-15",
       "limit": {
@@ -35,6 +37,62 @@
       "release_date": "2025-07-15",
       "temperature": false,
       "tool_call": false
+    },
+    "cogview-4-250304": {
+      "attachment": false,
+      "description": "Open text-to-image model with bilingual Chinese and English prompts, in-image Chinese text rendering and any resolution from 512 to 2048 px",
+      "family": "cogview",
+      "id": "cogview-4-250304",
+      "last_updated": "2025-03-04",
+      "limit": {
+        "context": 1024,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "CogView-4",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-03-04",
+      "temperature": false,
+      "tool_call": false
+    },
+    "glm-4-32b-0414-128k": {
+      "attachment": false,
+      "canonical_model_id": "zhipuai/glm-4-32b-0414-128k",
+      "cost": {
+        "input": 0.1,
+        "output": 0.1
+      },
+      "description": "32B GLM-4 foundation model tuned for instruction following, code generation, function calling and search-based Q&A",
+      "family": "glm",
+      "id": "glm-4-32b-0414-128k",
+      "last_updated": "2025-04-14",
+      "limit": {
+        "context": 128000,
+        "output": 16384
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-4-32B-0414-128K",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-04-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
     },
     "glm-4.5": {
       "attachment": false,
@@ -221,7 +279,7 @@
         "output": 1.8
       },
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-      "family": "glm",
+      "family": "glmv",
       "id": "glm-4.5v",
       "interleaved": {
         "field": "reasoning_content"
@@ -272,7 +330,7 @@
       "knowledge": "2025-04",
       "last_updated": "2025-09-30",
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -305,7 +363,7 @@
         "output": 0.9
       },
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-      "family": "glm",
+      "family": "glmv",
       "id": "glm-4.6v",
       "interleaved": {
         "field": "reasoning_content"
@@ -313,7 +371,7 @@
       "knowledge": "2025-04",
       "last_updated": "2025-12-08",
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "modalities": {
@@ -348,14 +406,14 @@
         "output": 0
       },
       "description": "Lightweight GLM vision model for visual reasoning, documents, and multimodal agents",
-      "family": "glm-flash",
+      "family": "glmv-flash",
       "id": "glm-4.6v-flash",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2025-12-08",
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "modalities": {
@@ -383,11 +441,11 @@
     "glm-4.6v-flashx": {
       "attachment": true,
       "description": "Paid high-speed GLM-4.6V-Flash serving option for affordable visual reasoning and multimodal agents",
-      "family": "glm-flash",
+      "family": "glmv-flash",
       "id": "glm-4.6v-flashx",
       "last_updated": "2025-12-08",
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "modalities": {
@@ -425,7 +483,7 @@
       "knowledge": "2025-04",
       "last_updated": "2025-12-22",
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -466,7 +524,7 @@
       "knowledge": "2025-04",
       "last_updated": "2026-01-19",
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -507,7 +565,7 @@
       "knowledge": "2025-04",
       "last_updated": "2026-01-19",
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -547,7 +605,7 @@
       },
       "last_updated": "2026-02-12",
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -580,14 +638,14 @@
         "output": 4
       },
       "description": "Faster GLM-5 lane for coding agents that need lower latency",
-      "family": "glm",
+      "family": "glm-turbo",
       "id": "glm-5-turbo",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-03-16",
+      "last_updated": "2026-03-15",
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -606,7 +664,7 @@
           "type": "toggle"
         }
       ],
-      "release_date": "2026-03-16",
+      "release_date": "2026-03-15",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -628,7 +686,7 @@
       },
       "last_updated": "2026-04-07",
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -667,7 +725,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1000000,
         "output": 131072
@@ -695,7 +753,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -797,7 +855,7 @@
     },
     "glm-5.3-flashx": {
       "attachment": true,
-      "canonical_model_id": "zhipuai/glm-5.3-flash",
+      "canonical_model_id": "zhipuai/glm-5.3-flashx",
       "cost": {
         "cache_read": 0.075,
         "cache_write": 0,
@@ -844,6 +902,104 @@
       "temperature": true,
       "tool_call": true
     },
+    "glm-5.3-flashx-legal": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.3-flashx-legal",
+      "cost": {
+        "cache_read": 0.075,
+        "cache_write": 0,
+        "input": 0.37,
+        "output": 1.25
+      },
+      "description": "GLM-5.3-FlashX tuned for legal workflows: legal research, contract review and document drafting",
+      "family": "glm-flash-legal",
+      "id": "glm-5.3-flashx-legal",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-11-02",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3-FlashX-Legal",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "glm-5.4": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.4",
+      "cost": {
+        "cache_read": 0.26,
+        "cache_write": 0,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "family": "glm",
+      "id": "glm-5.4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-11-23",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "glm-5v-turbo": {
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5v-turbo",
@@ -854,14 +1010,14 @@
         "output": 4
       },
       "description": "Fast GLM vision model for screenshots, documents, and multimodal agent tasks",
-      "family": "glm",
+      "family": "glmv-turbo",
       "id": "glm-5v-turbo",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-04-01",
+      "last_updated": "2026-04-02",
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "modalities": {
@@ -883,14 +1039,14 @@
           "type": "toggle"
         }
       ],
-      "release_date": "2026-04-01",
+      "release_date": "2026-04-02",
       "temperature": true,
       "tool_call": true
     },
     "glm-asr-2512": {
       "attachment": true,
       "description": "Speech recognition model for multilingual and dialect transcription with custom hotwords",
-      "family": "glm",
+      "family": "glm-asr",
       "id": "glm-asr-2512",
       "last_updated": "2025-12-10",
       "limit": {
@@ -915,6 +1071,7 @@
     "glm-image": {
       "attachment": false,
       "description": "GLM-Image is an image generation model adopts a hybrid autoregressive + diffusion decoder architecture. In general image generation quality, GLM‑Image aligns with mainstream latent diffusion approaches, but it shows significant advantages in text-rendering and knowledge‑intensive generation scenarios. It performs especially well in tasks requiring precise semantic understanding and complex information expression, while maintaining strong capabilities in high‑fidelity and fine‑grained detail generation. In addition to text‑to‑image generation, GLM‑Image also supports a rich set of image‑to‑image tasks including image editing, style transfer, identity‑preserving generation, and multi‑subject consistency.",
+      "family": "glm-image",
       "id": "glm-image",
       "last_updated": "2026-01-14",
       "limit": {
@@ -933,6 +1090,32 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2026-01-14",
+      "temperature": false,
+      "tool_call": false
+    },
+    "glm-ocr": {
+      "attachment": true,
+      "description": "Lightweight OCR model for parsing document and image layouts into text and Markdown",
+      "family": "glm-ocr",
+      "id": "glm-ocr",
+      "last_updated": "2026-02-03",
+      "limit": {
+        "context": 32768,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "pdf",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-OCR",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-02-03",
       "temperature": false,
       "tool_call": false
     }

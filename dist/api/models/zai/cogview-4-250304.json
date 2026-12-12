@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Open text-to-image model with bilingual Chinese and English prompts, in-image Chinese text rendering and any resolution from 512 to 2048 px",
+  "family": "cogview",
+  "id": "cogview-4-250304",
+  "last_updated": "2025-03-04",
+  "limit": {
+    "context": 1024,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "name": "CogView-4",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2025-03-04",
+  "temperature": false,
+  "tool_call": false
+}

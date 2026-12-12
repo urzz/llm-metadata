@@ -15,6 +15,7 @@
         "output": 1.5
       },
       "description": "23 言語での生成に最適化されたオープン多言語モデル",
+      "family": "aya",
       "id": "c4ai-aya-expanse-32b",
       "last_updated": "2024-10-24",
       "limit": {
@@ -41,6 +42,7 @@
       "attachment": true,
       "canonical_model_id": "cohere/c4ai-aya-vision-32b",
       "description": "OCR、視覚推論、画像質問応答向けのオープン多言語ビジョンモデル",
+      "family": "aya-vision",
       "id": "c4ai-aya-vision-32b",
       "last_updated": "2025-05-14",
       "limit": {
@@ -67,6 +69,7 @@
     "cohere-transcribe-03-2026": {
       "attachment": true,
       "description": "Open 2B speech recognition model for accurate transcription across 14 languages",
+      "family": "cohere-transcribe",
       "id": "cohere-transcribe-03-2026",
       "last_updated": "2026-03-26",
       "limit": {
@@ -88,9 +91,60 @@
       "temperature": true,
       "tool_call": false
     },
+    "cohere-transcribe-2.0": {
+      "attachment": true,
+      "description": "Open 2B speech recognition model with word timestamps and language detection across 14 languages",
+      "family": "cohere-transcribe",
+      "id": "cohere-transcribe-2.0",
+      "last_updated": "2026-12-07",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Cohere Transcribe 2",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-12-07",
+      "temperature": true,
+      "tool_call": false
+    },
+    "cohere-transcribe-2.0-nano": {
+      "attachment": true,
+      "description": "Small 450M Transcribe 2 model with word timestamps for edge devices and high-volume transcription",
+      "family": "cohere-transcribe-nano",
+      "id": "cohere-transcribe-2.0-nano",
+      "last_updated": "2026-12-07",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Cohere Transcribe 2 Nano",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-12-07",
+      "temperature": true,
+      "tool_call": false
+    },
     "cohere-transcribe-arabic-07-2026": {
       "attachment": true,
       "description": "Cohere Transcribe fine-tune for Arabic dialects and Arabic-English code-switching",
+      "family": "cohere-transcribe",
       "id": "cohere-transcribe-arabic-07-2026",
       "last_updated": "2026-07-07",
       "limit": {
@@ -148,11 +202,11 @@
       "attachment": true,
       "canonical_model_id": "cohere/command-a-plus-05-2026",
       "cost": {
-        "input": 2.5,
-        "output": 10
+        "input": 0,
+        "output": 0
       },
       "description": "多言語エージェントとエンタープライズワークフロー向けの、より強力な Cohere Command モデル",
-      "family": "command-a",
+      "family": "command-a-plus",
       "id": "command-a-plus-05-2026",
       "knowledge": "2025-04-01",
       "last_updated": "2026-06-09",
@@ -332,7 +386,7 @@
         "output": 10
       },
       "description": "長文コンテキストのエンタープライズ検索とツール利用向けの Cohere RAG 主力モデル",
-      "family": "command-r",
+      "family": "command-r-plus",
       "id": "command-r-plus-08-2024",
       "knowledge": "2024-06-01",
       "last_updated": "2024-08-30",
@@ -423,7 +477,7 @@
     "embed-english-light-v3.0": {
       "attachment": true,
       "description": "Smaller, faster English embedding model",
-      "family": "cohere-embed",
+      "family": "cohere-embed-light",
       "id": "embed-english-light-v3.0",
       "last_updated": "2023-11-02",
       "limit": {
@@ -475,7 +529,7 @@
     "embed-multilingual-light-v3.0": {
       "attachment": true,
       "description": "Smaller, faster multilingual embedding model",
-      "family": "cohere-embed",
+      "family": "cohere-embed-light",
       "id": "embed-multilingual-light-v3.0",
       "last_updated": "2023-11-02",
       "limit": {
@@ -553,7 +607,7 @@
     "embed-v5.0-fast": {
       "attachment": true,
       "description": "Faster, lighter Embed 5 model sharing Embed 5 Pro's embedding space",
-      "family": "cohere-embed",
+      "family": "cohere-embed-fast",
       "id": "embed-v5.0-fast",
       "last_updated": "2026-09-30",
       "limit": {
@@ -579,7 +633,7 @@
     "embed-v5.0-pro": {
       "attachment": true,
       "description": "Cohere's most capable multimodal embedding model for text, images, and mixed documents",
-      "family": "cohere-embed",
+      "family": "cohere-embed-pro",
       "id": "embed-v5.0-pro",
       "last_updated": "2026-09-30",
       "limit": {
@@ -610,8 +664,56 @@
         "output": 0
       },
       "description": "実践的なソフトウェアエンジニアリングとエージェント型編集向けの Cohere コーディングモデル",
-      "family": "north",
+      "family": "north-mini",
       "id": "north-mini-code-1-0",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-09-23",
+      "last_updated": "2026-06-09",
+      "limit": {
+        "context": 256000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "North Mini Code",
+      "open_weights": true,
+      "provider": {
+        "api": "https://api.cohere.ai/compatibility/v1",
+        "npm": "@ai-sdk/openai-compatible"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-06-09",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "north-mini-code-1.0": {
+      "attachment": false,
+      "canonical_model_id": "cohere/north-mini-code-1-0",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "実践的なソフトウェアエンジニアリングとエージェント型編集向けの Cohere コーディングモデル",
+      "family": "north-mini",
+      "id": "north-mini-code-1.0",
       "interleaved": {
         "field": "reasoning_content"
       },
@@ -658,8 +760,39 @@
         "output": 0
       },
       "description": "50以上の言語とロケールバリアントに対応するオープンウェイト翻訳モデル",
-      "family": "north",
+      "family": "north-small",
       "id": "north-small-translate-09-2026",
+      "last_updated": "2026-09-09",
+      "limit": {
+        "context": 32768,
+        "output": 16000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "North Small Translate",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-09-09",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": false
+    },
+    "north-small-translate-1.0": {
+      "attachment": false,
+      "canonical_model_id": "cohere/north-small-translate-1-0",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "50以上の言語とロケールバリアントに対応するオープンウェイト翻訳モデル",
+      "family": "north-small",
+      "id": "north-small-translate-1.0",
       "last_updated": "2026-09-09",
       "limit": {
         "context": 32768,
@@ -684,6 +817,7 @@
     "rerank-english-v3.0": {
       "attachment": false,
       "description": "English reranker for documents and semi-structured data",
+      "family": "cohere-rerank",
       "id": "rerank-english-v3.0",
       "last_updated": "2024-04-11",
       "limit": {
@@ -708,6 +842,7 @@
     "rerank-multilingual-v3.0": {
       "attachment": false,
       "description": "Reranker for non-English documents and semi-structured data",
+      "family": "cohere-rerank",
       "id": "rerank-multilingual-v3.0",
       "last_updated": "2024-04-11",
       "limit": {
@@ -732,6 +867,7 @@
     "rerank-v3.5": {
       "attachment": false,
       "description": "Multilingual reranker for documents and semi-structured data",
+      "family": "cohere-rerank",
       "id": "rerank-v3.5",
       "last_updated": "2024-12-02",
       "limit": {
@@ -756,6 +892,7 @@
     "rerank-v4.0-fast": {
       "attachment": false,
       "description": "Low-latency multilingual reranker for high-throughput retrieval",
+      "family": "cohere-rerank-fast",
       "id": "rerank-v4.0-fast",
       "last_updated": "2025-12-11",
       "limit": {
@@ -780,6 +917,7 @@
     "rerank-v4.0-pro": {
       "attachment": false,
       "description": "Multilingual reranker for maximum relevance on documents and semi-structured data",
+      "family": "cohere-rerank-pro",
       "id": "rerank-v4.0-pro",
       "last_updated": "2025-12-11",
       "limit": {
@@ -801,10 +939,61 @@
       "temperature": false,
       "tool_call": false
     },
+    "rerank-v5.0-fast": {
+      "attachment": false,
+      "description": "Low-latency multilingual reranker for high-volume search and agent loops",
+      "family": "cohere-rerank-fast",
+      "id": "rerank-v5.0-fast",
+      "last_updated": "2026-10-21",
+      "limit": {
+        "context": 32768,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "reranking"
+        ]
+      },
+      "name": "Rerank 5 Fast",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-10-21",
+      "temperature": false,
+      "tool_call": false
+    },
+    "rerank-v5.0-pro": {
+      "attachment": false,
+      "description": "Highest-quality multilingual reranker for reasoning-heavy queries and long documents",
+      "family": "cohere-rerank-pro",
+      "id": "rerank-v5.0-pro",
+      "last_updated": "2026-10-21",
+      "limit": {
+        "context": 32768,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "reranking"
+        ]
+      },
+      "name": "Rerank 5 Pro",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-10-21",
+      "temperature": false,
+      "tool_call": false
+    },
     "tiny-aya-earth": {
       "attachment": false,
       "canonical_model_id": "cohere/tiny-aya-earth",
       "description": "西アジアおよびアフリカの言語に特化したコンパクトな多言語モデル",
+      "family": "aya-tiny",
       "id": "tiny-aya-earth",
       "last_updated": "2026-02-17",
       "limit": {
@@ -831,6 +1020,7 @@
       "attachment": false,
       "canonical_model_id": "cohere/tiny-aya-fire",
       "description": "南アジアの言語に特化したコンパクトな多言語モデル",
+      "family": "aya-tiny",
       "id": "tiny-aya-fire",
       "last_updated": "2026-02-17",
       "limit": {
@@ -857,6 +1047,7 @@
       "attachment": false,
       "canonical_model_id": "cohere/tiny-aya-global",
       "description": "70の言語と地域に対応した、バランスの取れたコンパクトな多言語モデル",
+      "family": "aya-tiny",
       "id": "tiny-aya-global",
       "last_updated": "2026-02-17",
       "limit": {
@@ -883,6 +1074,7 @@
       "attachment": false,
       "canonical_model_id": "cohere/tiny-aya-water",
       "description": "欧州およびアジア太平洋地域の言語に特化したコンパクトな多言語モデル",
+      "family": "aya-tiny",
       "id": "tiny-aya-water",
       "last_updated": "2026-02-17",
       "limit": {

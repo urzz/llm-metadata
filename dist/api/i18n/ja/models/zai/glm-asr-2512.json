@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech recognition model for multilingual and dialect transcription with custom hotwords",
-  "family": "glm",
+  "family": "glm-asr",
   "id": "glm-asr-2512",
   "last_updated": "2025-12-10",
   "limit": {

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Gemini 2.5 Flash Live API model with native audio for real-time conversational agents",
-  "family": "gemini-flash",
+  "family": "gemini-live",
   "id": "gemini-2.5-flash-native-audio-preview-12-2025",
   "knowledge": "2025-01",
   "last_updated": "2025-12-12",
@@ -25,6 +25,7 @@
   "open_weights": false,
   "reasoning": true,
   "release_date": "2025-12-12",
+  "status": "deprecated",
   "structured_output": false,
   "temperature": true,
   "tool_call": true

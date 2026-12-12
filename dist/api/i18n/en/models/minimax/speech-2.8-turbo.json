@@ -1,10 +1,7 @@
 {
   "attachment": false,
-  "cost": {
-    "per_10k_chars": 0.6
-  },
-  "description": "MiniMax Turbo text-to-speech model for fast, natural-sounding speech",
-  "family": "minimax",
+  "description": "Fast text-to-speech model with sound tags and voice cloning",
+  "family": "minimax-speech",
   "id": "speech-2.8-turbo",
   "last_updated": "2026-01-23",
   "limit": {
@@ -19,7 +16,7 @@
       "audio"
     ]
   },
-  "name": "speech-2.8-turbo",
+  "name": "Speech 2.8 Turbo",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2026-01-23",

@@ -71,20 +71,25 @@ export interface BillingExprOptions {
  * 价格 = 同档 input × 倍数，仅对定义了 cache_write（短效写入价）的模型生效。
  */
 export declare const LONG_CACHE_WRITES: readonly [{
-    readonly option: "cacheWrite1h";
-    readonly variable: "cc1h";
-    readonly ttl: "1h";
+    readonly option: 'cacheWrite1h';
+    readonly variable: 'cc1h';
+    readonly ttl: '1h';
 }, {
-    readonly option: "cacheWrite12h";
-    readonly variable: "cc12h";
-    readonly ttl: "12h";
+    readonly option: 'cacheWrite12h';
+    readonly variable: 'cc12h';
+    readonly ttl: '12h';
 }];
 /**
  * 供应商级计费规则（native-providers.json），随供应商数据以 provider.billing 输出，
  * 使浏览器端能按任意 new-api 部署重新生成表达式与聚合价格配置。
  */
 export interface ProviderBillingRule extends BillingExprOptions {
-    /** 聚合价格输出中同名模型冲突时的优先级（数值大者胜出，默认 0） */
+    /** 聚合价格输出中同名模型冲突时的优先级（数值大者胜出，默认 0）；原厂按量付费端点始终先于其他来源 */
     priority?: number;
+    /**
+     * 端点自研模型在 models.dev canonical_model_id 中的原厂前缀（缺省为供应商 ID），
+     * 如 zai → "zhipuai"、volcengine → "bytedance-seed"；用于识别同名模型的原厂端点。
+     */
+    owner?: string;
 }
 //# sourceMappingURL=cost.d.ts.map

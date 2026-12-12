@@ -1,5 +1,6 @@
 {
   "attachment": true,
+  "canonical_model_id": "alibaba/qwen3.5-flash",
   "cost": {
     "input": 0.029,
     "output": 0.287,
@@ -26,12 +27,11 @@
     ]
   },
   "description": "Qwen 视觉语言模型，面向视觉推理、文档理解与智能体任务",
-  "family": "qwen",
+  "family": "qwen-flash",
   "id": "qwen3.5-flash",
   "interleaved": {
     "field": "reasoning_content"
   },
-  "knowledge": "2025-04",
   "last_updated": "2026-09-22",
   "limit": {
     "context": 1000000,
@@ -60,6 +60,7 @@
     }
   ],
   "release_date": "2026-02-23",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

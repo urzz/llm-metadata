@@ -2,6 +2,7 @@
   "attachment": true,
   "canonical_model_id": "stepfun/step-3.7-flash",
   "description": "より高速なエージェント、コーディング、マルチモーダルプロンプト向けの StepFun 新世代 Flash モデル",
+  "family": "step-flash",
   "id": "step-3.7-flash",
   "interleaved": {
     "field": "reasoning_content"
@@ -37,6 +38,7 @@
     }
   ],
   "release_date": "2026-05-29",
+  "structured_output": true,
   "temperature": true,
   "tool_call": true
 }

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Distilled realtime reasoning model for faster, lower-cost voice interactions",
-  "family": "gpt-mini",
+  "family": "gpt-realtime-mini",
   "id": "gpt-realtime-2.1-mini",
   "knowledge": "2024-09-30",
   "last_updated": "2026-07-06",

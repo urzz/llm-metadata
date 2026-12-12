@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech recognition model for Chinese, English, dialects, and noisy multi-speaker audio",
-  "family": "mimo",
+  "family": "mimo-asr",
   "id": "mimo-v2.5-asr",
   "last_updated": "2026-04-23",
   "limit": {

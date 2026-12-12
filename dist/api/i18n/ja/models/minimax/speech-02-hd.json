@@ -1,11 +1,13 @@
 {
   "attachment": false,
-  "cost": {
-    "per_10k_chars": 1
-  },
-  "description": "安定した韻律と高い音声クローン再現度を備えた旧世代 MiniMax HD テキスト読み上げモデル",
-  "family": "minimax",
+  "description": "High-fidelity text-to-speech model with voice cloning",
+  "family": "minimax-speech",
   "id": "speech-02-hd",
+  "last_updated": "2025-04-02",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
   "modalities": {
     "input": [
       "text"
@@ -14,7 +16,7 @@
       "audio"
     ]
   },
-  "name": "speech-02-hd",
+  "name": "Speech 02 HD",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2025-04-02",

@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Expressive Chinese and English text-to-speech model with emotion-aware prosody and streaming output",
+  "family": "glm-tts",
+  "id": "glm-tts",
+  "last_updated": "2025-12-10",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "GLM-TTS",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2025-12-10",
+  "temperature": false,
+  "tool_call": false
+}

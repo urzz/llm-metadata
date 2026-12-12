@@ -1,0 +1,27 @@
+{
+  "attachment": true,
+  "description": "Real-time interactive world generation model that streams steerable 720p video with stereo audio from a text or image seed",
+  "family": "genie",
+  "id": "genie-4",
+  "last_updated": "2026-11-19",
+  "limit": {
+    "context": 1048576,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "name": "Genie 4",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-11-19",
+  "temperature": false,
+  "tool_call": false
+}

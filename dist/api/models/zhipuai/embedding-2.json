@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Zhipu second-generation text embedding model producing 1,024-dimensional vectors",
+  "family": "glm-embedding",
   "id": "embedding-2",
   "last_updated": "2023-12",
   "limit": {

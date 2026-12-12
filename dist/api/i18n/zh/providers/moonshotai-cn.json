@@ -2,10 +2,11 @@
   "api": "https://api.moonshot.cn/v1",
   "billing": {
     "cacheWrite1h": 2,
+    "owner": "moonshotai",
     "priority": 10
   },
   "currency": "CNY",
-  "doc": "https://platform.moonshot.cn/docs/api/chat",
+  "doc": "https://platform.kimi.com/docs/api/chat",
   "env": [
     "MOONSHOT_API_KEY"
   ],
@@ -23,7 +24,7 @@
         "output": 27
       },
       "description": "多模态 Kimi 主力模型，面向智能体循环、编程任务与视觉上下文",
-      "family": "kimi-k2",
+      "family": "kimi",
       "id": "kimi-k2.6",
       "interleaved": {
         "field": "reasoning_content"
@@ -53,6 +54,7 @@
         }
       ],
       "release_date": "2026-04-20",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -67,7 +69,7 @@
         "output": 27
       },
       "description": "专注编程的 Kimi 模型，更擅长长程代码仓库任务，且减少过度思考",
-      "family": "kimi-k2",
+      "family": "kimi-code",
       "id": "kimi-k2.7-code",
       "interleaved": {
         "field": "reasoning_content"
@@ -93,21 +95,22 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2026-06-12",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
     },
     "kimi-k2.7-code-highspeed": {
       "attachment": true,
-      "canonical_model_id": "moonshotai/kimi-k2.7-code",
+      "canonical_model_id": "moonshotai/kimi-k2.7-code-highspeed",
       "cost": {
         "cache_read": 2.6,
         "currency": "CNY",
         "input": 13,
         "output": 54
       },
-      "description": "专注编程的 Kimi 模型，更擅长长程代码仓库任务，且减少过度思考",
-      "family": "kimi-k2",
+      "description": "Lower-latency Kimi Code variant for interactive edits and coding-agent loops",
+      "family": "kimi-code",
       "id": "kimi-k2.7-code-highspeed",
       "interleaved": {
         "field": "reasoning_content"
@@ -133,6 +136,7 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2026-06-12",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -147,8 +151,8 @@
         "input": 20,
         "output": 100
       },
-      "description": "多模态 Kimi 模型，具备 100 万 token 上下文与可切换的最高强度思考模式，面向长程智能体任务",
-      "family": "kimi-k3",
+      "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
+      "family": "kimi",
       "id": "kimi-k3",
       "interleaved": {
         "field": "reasoning_content"
@@ -196,7 +200,7 @@
         "output": 10.1671
       },
       "description": "具备 1M-token 上下文窗口和始终开启推理能力的多模态 Kimi 模型，适用于编程、3D 创作和金融研究",
-      "family": "kimi-k3",
+      "family": "kimi-pro",
       "id": "kimi-k3.1-pro",
       "interleaved": {
         "field": "reasoning_content"
@@ -236,15 +240,15 @@
     },
     "kimi-k3.1-pro-highspeed": {
       "attachment": true,
-      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro-highspeed",
       "cost": {
         "cache_read": 0.1944,
         "cache_write": 3.8874,
         "input": 3.8874,
         "output": 20.3342
       },
-      "description": "具备 1M-token 上下文窗口和始终开启推理能力的多模态 Kimi 模型，适用于编程、3D 创作和金融研究",
-      "family": "kimi-k3",
+      "description": "Faster-serving Kimi K3.1 Pro with a 1M-token context window and always-on reasoning",
+      "family": "kimi-pro",
       "id": "kimi-k3.1-pro-highspeed",
       "interleaved": {
         "field": "reasoning_content"

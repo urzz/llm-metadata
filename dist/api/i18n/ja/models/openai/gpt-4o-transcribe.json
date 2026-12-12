@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech-to-text model powered by GPT-4o for accurate transcription",
-  "family": "gpt",
+  "family": "gpt-transcribe",
   "id": "gpt-4o-transcribe",
   "knowledge": "2024-06-01",
   "last_updated": "2025-03-20",

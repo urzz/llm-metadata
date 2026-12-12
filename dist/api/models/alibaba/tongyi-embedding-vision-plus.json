@@ -1,0 +1,27 @@
+{
+  "attachment": true,
+  "description": "Vision-centric multimodal embedding model for text, image and video retrieval, with 64 to 1,152 dimensions",
+  "family": "tongyi-embedding-vision",
+  "id": "tongyi-embedding-vision-plus",
+  "last_updated": "2025-10-31",
+  "limit": {
+    "context": 1024,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "name": "Tongyi Embedding-Vision-Plus",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2025-10-31",
+  "temperature": false,
+  "tool_call": false
+}

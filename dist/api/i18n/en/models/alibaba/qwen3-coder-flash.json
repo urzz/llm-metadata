@@ -39,9 +39,8 @@
     ]
   },
   "description": "Qwen coding model for software agents, repository edits, and code reasoning",
-  "family": "qwen",
+  "family": "qwen-coder-flash",
   "id": "qwen3-coder-flash",
-  "knowledge": "2025-04",
   "last_updated": "2025-07-28",
   "limit": {
     "context": 1000000,
@@ -59,6 +58,7 @@
   "open_weights": false,
   "reasoning": false,
   "release_date": "2025-07-28",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

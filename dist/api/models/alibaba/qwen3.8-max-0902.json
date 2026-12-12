@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "2026-09-02 upgraded snapshot of Qwen3.8 Max with stronger coding, collaborative agents, and multimodal document understanding",
-  "family": "qwen",
+  "family": "qwen-max",
   "id": "qwen3.8-max-0902",
   "last_updated": "2026-09-02",
   "limit": {

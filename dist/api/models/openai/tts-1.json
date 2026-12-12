@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Text-to-speech model optimized for low latency",
+  "family": "gpt-tts",
   "id": "tts-1",
   "last_updated": "2023-11-06",
   "limit": {

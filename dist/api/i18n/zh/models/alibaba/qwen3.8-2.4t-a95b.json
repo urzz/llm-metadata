@@ -5,7 +5,7 @@
   "id": "qwen3.8-2.4t-a95b",
   "last_updated": "2026-08-12",
   "limit": {
-    "context": 262144,
+    "context": 1000000,
     "output": 131072
   },
   "modalities": {

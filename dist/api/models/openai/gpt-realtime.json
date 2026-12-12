@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Realtime speech-to-speech model for low-latency voice agents over WebRTC, WebSocket, or SIP",
-  "family": "gpt",
+  "family": "gpt-realtime",
   "id": "gpt-realtime",
   "knowledge": "2023-10-01",
   "last_updated": "2025-08-28",

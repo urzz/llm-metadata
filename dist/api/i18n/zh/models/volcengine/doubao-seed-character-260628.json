@@ -25,14 +25,16 @@
   },
   "last_updated": "2026-06-23",
   "limit": {
-    "context": 256000,
-    "output": 256000
+    "context": 131072,
+    "input": 131072,
+    "output": 32768
   },
   "modalities": {
     "input": [
       "text",
       "image",
-      "video"
+      "video",
+      "pdf"
     ],
     "output": [
       "text"
@@ -43,13 +45,11 @@
   "reasoning": true,
   "reasoning_options": [
     {
-      "type": "toggle"
-    },
-    {
       "type": "effort",
       "values": [
-        "minimal",
+        "none",
         "low",
+        "medium",
         "high"
       ]
     }

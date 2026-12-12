@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Moderation classifier for text and conversations with jailbreak detection and multilingual coverage",
+  "family": "mistral-moderation",
   "id": "mistral-moderation-2603",
   "last_updated": "2026-03-01",
   "limit": {

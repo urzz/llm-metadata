@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Low-latency multilingual reranker for high-throughput retrieval",
+  "family": "cohere-rerank-fast",
   "id": "rerank-v4.0-fast",
   "last_updated": "2025-12-11",
   "limit": {

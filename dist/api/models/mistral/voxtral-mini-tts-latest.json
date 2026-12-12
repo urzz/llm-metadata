@@ -1,7 +1,7 @@
 {
   "attachment": false,
   "description": "Multilingual text-to-speech model with zero-shot voice cloning",
-  "family": "voxtral",
+  "family": "voxtral-tts",
   "id": "voxtral-mini-tts-latest",
   "last_updated": "2026-03-23",
   "limit": {
@@ -20,6 +20,7 @@
   "open_weights": true,
   "reasoning": false,
   "release_date": "2026-03-23",
+  "status": "deprecated",
   "temperature": false,
   "tool_call": false,
   "type": "speech"

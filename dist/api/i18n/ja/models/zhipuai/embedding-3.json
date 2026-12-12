@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Zhipu third-generation text embedding model with 256 to 2,048 dimensions",
+  "family": "glm-embedding",
   "id": "embedding-3",
   "last_updated": "2024-08",
   "limit": {

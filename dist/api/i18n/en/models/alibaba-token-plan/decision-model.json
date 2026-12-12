@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Alibaba Model Studio decision model that returns probabilities and confidence for typed classification, yes/no and score questions about text and images",
+  "family": "qwen-decision",
+  "id": "decision-model",
+  "last_updated": "2026-11-25",
+  "limit": {
+    "context": 268288
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "decision"
+    ]
+  },
+  "name": "Decision Model",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-11-25",
+  "temperature": false,
+  "tool_call": false
+}

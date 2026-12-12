@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "Open speech LLM for transcription, translation, speaker labels and audio Q&A in 40 languages",
+  "family": "nemotron-asr",
+  "id": "morph-transcribe",
+  "last_updated": "2026-10-28",
+  "limit": {
+    "context": 65536,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Nemotron 3.5 Transcribe",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-10-28",
+  "temperature": false,
+  "tool_call": false
+}

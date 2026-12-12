@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "8-step Qwen-Image-2.1 model for fast image generation and editing",
+  "family": "qwen-image-turbo",
+  "id": "qwen-image-2.1-turbo",
+  "last_updated": "2026-10-09",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "name": "Qwen-Image-2.1-Turbo",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-10-09",
+  "temperature": false,
+  "tool_call": false
+}

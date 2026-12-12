@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Faster, lower-cost Hailuo 2.3 variant that animates a first-frame image with a text prompt",
-  "family": "minimax",
+  "family": "hailuo",
   "id": "MiniMax-Hailuo-2.3-Fast",
   "last_updated": "2025-10-28",
   "limit": {

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Audio model for speech input and output with the Chat Completions API",
-  "family": "gpt",
+  "family": "gpt-audio",
   "id": "gpt-audio",
   "knowledge": "2023-10-01",
   "last_updated": "2025-08-28",

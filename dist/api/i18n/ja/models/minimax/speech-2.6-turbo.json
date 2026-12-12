@@ -1,11 +1,13 @@
 {
   "attachment": false,
-  "cost": {
-    "per_10k_chars": 0.6
-  },
-  "description": "低遅延でコスト効率に優れた前世代 MiniMax Turbo テキスト読み上げモデル",
-  "family": "minimax",
+  "description": "Low-latency text-to-speech model with voice cloning",
+  "family": "minimax-speech",
   "id": "speech-2.6-turbo",
+  "last_updated": "2025-10-29",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
   "modalities": {
     "input": [
       "text"
@@ -14,7 +16,7 @@
       "audio"
     ]
   },
-  "name": "speech-2.6-turbo",
+  "name": "Speech 2.6 Turbo",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2025-10-29",

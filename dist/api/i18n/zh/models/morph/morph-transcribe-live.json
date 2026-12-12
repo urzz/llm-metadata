@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Open streaming speech recognition model for 40 language-locales",
+  "family": "nemotron-asr",
+  "id": "morph-transcribe-live",
+  "last_updated": "2026-08",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Nemotron 3.5 ASR Streaming Multilingual 0.6B",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-08",
+  "temperature": false,
+  "tool_call": false
+}

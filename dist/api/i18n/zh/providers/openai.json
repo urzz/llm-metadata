@@ -13,6 +13,7 @@
     "chat-latest": {
       "attachment": true,
       "description": "紧凑型 GPT 模型，适合低延迟辅助与高吞吐负载",
+      "family": "gpt",
       "id": "chat-latest",
       "knowledge": "2026-04-20",
       "last_updated": "2026-05-28",
@@ -36,139 +37,6 @@
       "release_date": "2026-05-05",
       "structured_output": true,
       "temperature": false,
-      "tool_call": true
-    },
-    "chatgpt-image-latest": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 1.25,
-        "input": 5,
-        "output": 10
-      },
-      "description": "图像模型，面向提示词驱动的生成、编辑与视觉设计工作流",
-      "family": "gpt-image",
-      "id": "chatgpt-image-latest",
-      "last_updated": "2025-12-16",
-      "limit": {
-        "context": 0,
-        "input": 0,
-        "output": 0
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "name": "chatgpt-image-latest",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-12-16",
-      "status": "deprecated",
-      "temperature": false,
-      "tool_call": false,
-      "type": "image"
-    },
-    "gpt-3.5-turbo": {
-      "attachment": false,
-      "cost": {
-        "cache_read": 0,
-        "input": 0.5,
-        "output": 1.5
-      },
-      "description": "紧凑型 GPT 模型，适合低延迟辅助与高吞吐负载",
-      "family": "gpt",
-      "id": "gpt-3.5-turbo",
-      "knowledge": "2021-09-01",
-      "last_updated": "2023-11-06",
-      "limit": {
-        "context": 16385,
-        "output": 4096
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-3.5-turbo",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2023-03-01",
-      "status": "deprecated",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": false
-    },
-    "gpt-4": {
-      "attachment": false,
-      "cost": {
-        "input": 30,
-        "output": 60
-      },
-      "description": "GPT 模型，面向通用推理、写作、编程与工具辅助任务",
-      "family": "gpt",
-      "id": "gpt-4",
-      "knowledge": "2023-11",
-      "last_updated": "2024-04-09",
-      "limit": {
-        "context": 8192,
-        "output": 8192
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-4",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2023-11-06",
-      "status": "deprecated",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
-    "gpt-4-turbo": {
-      "attachment": true,
-      "cost": {
-        "input": 10,
-        "output": 30
-      },
-      "description": "紧凑型 GPT 模型，适合低延迟辅助与高吞吐负载",
-      "family": "gpt",
-      "id": "gpt-4-turbo",
-      "knowledge": "2023-12",
-      "last_updated": "2024-04-09",
-      "limit": {
-        "context": 128000,
-        "output": 4096
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-4 Turbo",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2023-11-06",
-      "status": "deprecated",
-      "structured_output": false,
-      "temperature": true,
       "tool_call": true
     },
     "gpt-4.1": {
@@ -197,7 +65,7 @@
       },
       "family": "gpt",
       "id": "gpt-4.1",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "last_updated": "2025-04-14",
       "limit": {
         "context": 1047576,
@@ -217,6 +85,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2025-04-14",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -247,7 +116,7 @@
       },
       "family": "gpt-mini",
       "id": "gpt-4.1-mini",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "last_updated": "2025-04-14",
       "limit": {
         "context": 1047576,
@@ -264,55 +133,6 @@
         ]
       },
       "name": "GPT-4.1 mini",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-04-14",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "gpt-4.1-nano": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.025,
-        "input": 0.1,
-        "output": 0.4
-      },
-      "description": "超小型 GPT-4.1，适合分类、路由分发与超高吞吐任务",
-      "experimental": {
-        "modes": {
-          "fast": {
-            "cost": {
-              "cache_read": 0.05,
-              "input": 0.2,
-              "output": 0.8
-            },
-            "provider": {
-              "body": {
-                "service_tier": "priority"
-              }
-            }
-          }
-        }
-      },
-      "family": "gpt-nano",
-      "id": "gpt-4.1-nano",
-      "knowledge": "2024-04",
-      "last_updated": "2025-04-14",
-      "limit": {
-        "context": 1047576,
-        "output": 32768
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-4.1 nano",
       "open_weights": false,
       "reasoning": false,
       "release_date": "2025-04-14",
@@ -347,7 +167,7 @@
       },
       "family": "gpt",
       "id": "gpt-4o",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "last_updated": "2024-08-06",
       "limit": {
         "context": 128000,
@@ -367,53 +187,6 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2024-05-13",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "gpt-4o-2024-05-13": {
-      "attachment": true,
-      "cost": {
-        "input": 5,
-        "output": 15
-      },
-      "description": "GPT 模型，面向通用推理、写作、编程与工具辅助任务",
-      "experimental": {
-        "modes": {
-          "fast": {
-            "cost": {
-              "input": 8.75,
-              "output": 26.25
-            },
-            "provider": {
-              "body": {
-                "service_tier": "priority"
-              }
-            }
-          }
-        }
-      },
-      "family": "gpt",
-      "id": "gpt-4o-2024-05-13",
-      "knowledge": "2023-09",
-      "last_updated": "2024-05-13",
-      "limit": {
-        "context": 128000,
-        "output": 4096
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-4o (2024-05-13)",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2024-05-13",
       "status": "deprecated",
       "structured_output": true,
       "temperature": true,
@@ -429,7 +202,7 @@
       "description": "GPT 模型，面向通用推理、写作、编程与工具辅助任务",
       "family": "gpt",
       "id": "gpt-4o-2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "last_updated": "2024-08-06",
       "limit": {
         "context": 128000,
@@ -448,6 +221,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2024-08-06",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -462,7 +236,7 @@
       "description": "GPT 模型，面向通用推理、写作、编程与工具辅助任务",
       "family": "gpt",
       "id": "gpt-4o-2024-11-20",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "last_updated": "2024-11-20",
       "limit": {
         "context": 128000,
@@ -481,6 +255,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2024-11-20",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -511,7 +286,7 @@
       },
       "family": "gpt-mini",
       "id": "gpt-4o-mini",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "last_updated": "2024-07-18",
       "limit": {
         "context": 128000,
@@ -531,6 +306,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2024-07-18",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -538,7 +314,7 @@
     "gpt-4o-mini-transcribe": {
       "attachment": true,
       "description": "Speech-to-text model powered by GPT-4o Mini for fast, accurate transcription",
-      "family": "gpt-mini",
+      "family": "gpt-transcribe-mini",
       "id": "gpt-4o-mini-transcribe",
       "knowledge": "2024-06-01",
       "last_updated": "2025-03-20",
@@ -566,7 +342,7 @@
     "gpt-4o-mini-tts": {
       "attachment": false,
       "description": "Text-to-speech model powered by GPT-4o Mini with steerable voice delivery",
-      "family": "gpt-mini",
+      "family": "gpt-tts-mini",
       "id": "gpt-4o-mini-tts",
       "last_updated": "2025-03-20",
       "limit": {
@@ -592,7 +368,7 @@
     "gpt-4o-transcribe": {
       "attachment": true,
       "description": "Speech-to-text model powered by GPT-4o for accurate transcription",
-      "family": "gpt",
+      "family": "gpt-transcribe",
       "id": "gpt-4o-transcribe",
       "knowledge": "2024-06-01",
       "last_updated": "2025-03-20",
@@ -620,7 +396,7 @@
     "gpt-4o-transcribe-diarize": {
       "attachment": true,
       "description": "Speech-to-text model with built-in speaker diarization",
-      "family": "gpt",
+      "family": "gpt-transcribe",
       "id": "gpt-4o-transcribe-diarize",
       "knowledge": "2024-06-01",
       "last_updated": "2025-10-17",
@@ -715,6 +491,7 @@
         }
       ],
       "release_date": "2025-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -757,7 +534,7 @@
       },
       "family": "gpt-mini",
       "id": "gpt-5-mini",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "last_updated": "2025-08-07",
       "limit": {
         "context": 400000,
@@ -788,6 +565,7 @@
         }
       ],
       "release_date": "2025-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -818,7 +596,7 @@
       },
       "family": "gpt-nano",
       "id": "gpt-5-nano",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "last_updated": "2025-08-07",
       "limit": {
         "context": 400000,
@@ -849,6 +627,7 @@
         }
       ],
       "release_date": "2025-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -890,6 +669,7 @@
         }
       ],
       "release_date": "2025-10-06",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -989,6 +769,7 @@
         }
       ],
       "release_date": "2025-11-13",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -1169,55 +950,9 @@
         }
       ],
       "release_date": "2026-02-05",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
-      "tool_call": true
-    },
-    "gpt-5.3-codex-spark": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.175,
-        "input": 1.75,
-        "output": 14
-      },
-      "description": "面向代码仓库编辑、代码评审与智能体软件开发的编程优化 GPT 模型",
-      "family": "gpt-codex-spark",
-      "id": "gpt-5.3-codex-spark",
-      "knowledge": "2025-08-31",
-      "last_updated": "2026-02-05",
-      "limit": {
-        "context": 128000,
-        "input": 100000,
-        "output": 32000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5.3 Codex Spark",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ]
-        }
-      ],
-      "release_date": "2026-02-05",
-      "structured_output": true,
-      "temperature": false,
       "tool_call": true
     },
     "gpt-5.4": {
@@ -1443,6 +1178,7 @@
         }
       ],
       "release_date": "2026-03-17",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -1657,22 +1393,22 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5.6-sol",
       "cost": {
-        "cache_read": 0.4,
-        "cache_write": 5,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "context_over_200k": {
-          "cache_read": 0.8,
-          "cache_write": 10,
-          "input": 8,
-          "output": 30
+          "cache_read": 1,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 45
         },
-        "input": 4,
-        "output": 20,
+        "input": 5,
+        "output": 30,
         "tiers": [
           {
-            "cache_read": 0.8,
-            "cache_write": 10,
-            "input": 8,
-            "output": 30,
+            "cache_read": 1,
+            "cache_write": 12.5,
+            "input": 10,
+            "output": 45,
             "tier": {
               "size": 272000,
               "type": "context"
@@ -1685,10 +1421,10 @@
         "modes": {
           "fast": {
             "cost": {
-              "cache_read": 0.8,
-              "cache_write": 10,
-              "input": 8,
-              "output": 40
+              "cache_read": 1,
+              "cache_write": 12.5,
+              "input": 10,
+              "output": 60
             },
             "provider": {
               "body": {
@@ -1886,22 +1622,22 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5.6-sol",
       "cost": {
-        "cache_read": 0.4,
-        "cache_write": 5,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "context_over_200k": {
-          "cache_read": 0.8,
-          "cache_write": 10,
-          "input": 8,
-          "output": 30
+          "cache_read": 1,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 45
         },
-        "input": 4,
-        "output": 20,
+        "input": 5,
+        "output": 30,
         "tiers": [
           {
-            "cache_read": 0.8,
-            "cache_write": 10,
-            "input": 8,
-            "output": 30,
+            "cache_read": 1,
+            "cache_write": 12.5,
+            "input": 10,
+            "output": 45,
             "tier": {
               "size": 272000,
               "type": "context"
@@ -1914,10 +1650,10 @@
         "modes": {
           "fast": {
             "cost": {
-              "cache_read": 0.8,
-              "cache_write": 10,
-              "input": 8,
-              "output": 40
+              "cache_read": 1,
+              "cache_write": 12.5,
+              "input": 10,
+              "output": 60
             },
             "provider": {
               "body": {
@@ -1927,10 +1663,10 @@
           },
           "flex": {
             "cost": {
-              "cache_read": 0.2,
-              "cache_write": 2.5,
-              "input": 2,
-              "output": 10
+              "cache_read": 0.25,
+              "cache_write": 3.125,
+              "input": 2.5,
+              "output": 15
             },
             "provider": {
               "body": {
@@ -2211,6 +1947,86 @@
         }
       ],
       "release_date": "2026-09-04",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "gpt-6-astra-healthcare": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6-astra-healthcare",
+      "cost": {
+        "cache_read": 1,
+        "context_over_200k": {
+          "cache_read": 2,
+          "input": 20,
+          "output": 75
+        },
+        "input": 10,
+        "output": 50,
+        "tiers": [
+          {
+            "cache_read": 2,
+            "input": 20,
+            "output": 75,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 2,
+              "input": 20,
+              "output": 100
+            },
+            "provider": {
+              "body": {
+                "service_tier": "priority"
+              }
+            }
+          }
+        }
+      },
+      "family": "gpt-astra",
+      "id": "gpt-6-astra-healthcare",
+      "knowledge": "2026-04-30",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6 Astra Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-24",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -2575,6 +2391,86 @@
       "temperature": false,
       "tool_call": true
     },
+    "gpt-6.1-sol-healthcare": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.1-sol-healthcare",
+      "cost": {
+        "cache_read": 0.1,
+        "context_over_200k": {
+          "cache_read": 0.2,
+          "input": 4,
+          "output": 15
+        },
+        "input": 2,
+        "output": 10,
+        "tiers": [
+          {
+            "cache_read": 0.2,
+            "input": 4,
+            "output": 15,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6.1 Sol paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.2,
+              "input": 4,
+              "output": 20
+            },
+            "provider": {
+              "body": {
+                "service_tier": "priority"
+              }
+            }
+          }
+        }
+      },
+      "family": "gpt-sol",
+      "id": "gpt-6.1-sol-healthcare",
+      "knowledge": "2026-04-30",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.1 Sol Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-24",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "gpt-6.1-terra": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-6.1-terra",
@@ -2782,6 +2678,90 @@
       "temperature": false,
       "tool_call": true
     },
+    "gpt-6.2-astra-healthcare": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.2-astra-healthcare",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "context_over_200k": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 60
+        },
+        "input": 8,
+        "output": 40,
+        "tiers": [
+          {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6.2 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 80
+            },
+            "provider": {
+              "body": {
+                "service_tier": "priority"
+              }
+            }
+          }
+        }
+      },
+      "family": "gpt-astra",
+      "id": "gpt-6.2-astra-healthcare",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.2 Astra Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-24",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "gpt-6.2-sol": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-6.2-sol",
@@ -2882,10 +2862,181 @@
       "temperature": false,
       "tool_call": true
     },
+    "gpt-6.2-sol-healthcare": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.2-sol-healthcare",
+      "cost": {
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "context_over_200k": {
+          "cache_read": 0.2,
+          "cache_write": 5,
+          "input": 4,
+          "output": 15
+        },
+        "input": 2,
+        "output": 10,
+        "tiers": [
+          {
+            "cache_read": 0.2,
+            "cache_write": 5,
+            "input": 4,
+            "output": 15,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6.2 Sol paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.2,
+              "cache_write": 5,
+              "input": 4,
+              "output": 20
+            },
+            "provider": {
+              "body": {
+                "service_tier": "priority"
+              }
+            }
+          }
+        }
+      },
+      "family": "gpt-sol",
+      "id": "gpt-6.2-sol-healthcare",
+      "knowledge": "2026-06-01",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.2 Sol Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-24",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "gpt-6.3-astra": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.3-astra",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "context_over_200k": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 60
+        },
+        "input": 8,
+        "input_audio": 8,
+        "output": 40,
+        "tiers": [
+          {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "input_audio": 16,
+              "output": 80
+            },
+            "provider": {
+              "body": {
+                "service_tier": "priority"
+              }
+            }
+          }
+        }
+      },
+      "family": "gpt-astra",
+      "id": "gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "gpt-audio": {
       "attachment": true,
       "description": "Audio model for speech input and output with the Chat Completions API",
-      "family": "gpt",
+      "family": "gpt-audio",
       "id": "gpt-audio",
       "knowledge": "2023-10-01",
       "last_updated": "2025-08-28",
@@ -2915,7 +3066,7 @@
     "gpt-audio-1.5": {
       "attachment": true,
       "description": "Audio model for speech input and output with the Chat Completions API",
-      "family": "gpt",
+      "family": "gpt-audio",
       "id": "gpt-audio-1.5",
       "knowledge": "2024-09-30",
       "last_updated": "2026-02-23",
@@ -2944,7 +3095,7 @@
     "gpt-audio-mini": {
       "attachment": true,
       "description": "Cost-efficient audio model for speech input and output with the Chat Completions API",
-      "family": "gpt-mini",
+      "family": "gpt-audio-mini",
       "id": "gpt-audio-mini",
       "knowledge": "2023-10-01",
       "last_updated": "2025-10-06",
@@ -2975,22 +3126,22 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5.6-sol",
       "cost": {
-        "cache_read": 0.4,
-        "cache_write": 5,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "context_over_200k": {
-          "cache_read": 0.8,
-          "cache_write": 10,
-          "input": 8,
-          "output": 30
+          "cache_read": 1,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 45
         },
-        "input": 4,
-        "output": 20,
+        "input": 5,
+        "output": 30,
         "tiers": [
           {
-            "cache_read": 0.8,
-            "cache_write": 10,
-            "input": 8,
-            "output": 30,
+            "cache_read": 1,
+            "cache_write": 12.5,
+            "input": 10,
+            "output": 45,
             "tier": {
               "size": 272000,
               "type": "context"
@@ -3035,6 +3186,7 @@
         }
       ],
       "release_date": "2026-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -3084,75 +3236,10 @@
         }
       ],
       "release_date": "2026-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
-    },
-    "gpt-image-1-mini": {
-      "attachment": true,
-      "description": "图像模型，面向提示词驱动的生成、编辑与视觉设计工作流",
-      "family": "gpt-image",
-      "id": "gpt-image-1-mini",
-      "last_updated": "2025-09-26",
-      "limit": {
-        "context": 0,
-        "input": 0,
-        "output": 0
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "name": "gpt-image-1-mini",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-09-26",
-      "status": "deprecated",
-      "temperature": false,
-      "tool_call": false,
-      "type": "image"
-    },
-    "gpt-image-1.5": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-image-1.5",
-      "cost": {
-        "cache_read": 1.25,
-        "input": 5,
-        "output": 10
-      },
-      "description": "图像模型，面向提示词驱动的生成、编辑与视觉设计工作流",
-      "family": "gpt-image",
-      "id": "gpt-image-1.5",
-      "last_updated": "2025-11-25",
-      "limit": {
-        "context": 0,
-        "input": 0,
-        "output": 0
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "name": "gpt-image-1.5",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-11-25",
-      "status": "deprecated",
-      "temperature": false,
-      "tool_call": false,
-      "type": "image"
     },
     "gpt-image-2": {
       "attachment": true,
@@ -3179,6 +3266,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-04-21",
+      "status": "deprecated",
       "temperature": false,
       "tool_call": false,
       "type": "image"
@@ -3290,7 +3378,7 @@
     "gpt-live-1": {
       "attachment": true,
       "description": "Full-duplex voice model for natural conversations that delegates reasoning and tools to a backend agent",
-      "family": "gpt",
+      "family": "gpt-live",
       "id": "gpt-live-1",
       "knowledge": "2025-07-31",
       "last_updated": "2026-09-10",
@@ -3312,13 +3400,41 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-09-10",
+      "status": "deprecated",
+      "temperature": false,
+      "tool_call": true
+    },
+    "gpt-live-1.1": {
+      "attachment": true,
+      "description": "Full-duplex voice model for multilingual conversations, with more accurate transcription and steadier accents than GPT-Live 1",
+      "family": "gpt-live",
+      "id": "gpt-live-1.1",
+      "last_updated": "2026-11-19",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "GPT-Live 1.1",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-11-19",
       "temperature": false,
       "tool_call": true
     },
     "gpt-live-transcribe": {
       "attachment": true,
       "description": "Low-latency streaming speech-to-text model with keyword and language hints",
-      "family": "gpt",
+      "family": "gpt-transcribe",
       "id": "gpt-live-transcribe",
       "last_updated": "2026-07-28",
       "limit": {
@@ -3344,7 +3460,7 @@
     "gpt-realtime": {
       "attachment": true,
       "description": "Realtime speech-to-speech model for low-latency voice agents over WebRTC, WebSocket, or SIP",
-      "family": "gpt",
+      "family": "gpt-realtime",
       "id": "gpt-realtime",
       "knowledge": "2023-10-01",
       "last_updated": "2025-08-28",
@@ -3375,7 +3491,7 @@
     "gpt-realtime-1.5": {
       "attachment": true,
       "description": "Realtime speech-to-speech model for voice agents and customer support",
-      "family": "gpt",
+      "family": "gpt-realtime",
       "id": "gpt-realtime-1.5",
       "knowledge": "2024-09-30",
       "last_updated": "2026-02-23",
@@ -3405,7 +3521,7 @@
     "gpt-realtime-2": {
       "attachment": true,
       "description": "Realtime speech-to-speech model with configurable reasoning and reliable tool use for voice agents",
-      "family": "gpt",
+      "family": "gpt-realtime",
       "id": "gpt-realtime-2",
       "knowledge": "2024-09-30",
       "last_updated": "2026-05-07",
@@ -3428,28 +3544,20 @@
       "open_weights": false,
       "reasoning": true,
       "release_date": "2026-05-07",
+      "status": "deprecated",
       "structured_output": false,
       "temperature": false,
       "tool_call": true
     },
     "gpt-realtime-2.1": {
       "attachment": true,
-      "canonical_model_id": "openai/gpt-realtime-2.1",
-      "cost": {
-        "cache_read": 0.4,
-        "input": 4,
-        "input_audio": 32,
-        "output": 24,
-        "output_audio": 64
-      },
       "description": "实时语音到语音模型，支持可配置的推理、工具调用与稳健的语音智能体行为",
-      "family": "gpt",
+      "family": "gpt-realtime",
       "id": "gpt-realtime-2.1",
       "knowledge": "2024-09-30",
       "last_updated": "2026-07-06",
       "limit": {
         "context": 128000,
-        "input": 96000,
         "output": 32000
       },
       "modalities": {
@@ -3466,28 +3574,15 @@
       "name": "GPT-Realtime-2.1",
       "open_weights": false,
       "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ]
-        }
-      ],
       "release_date": "2026-07-06",
       "structured_output": false,
       "temperature": false,
-      "tool_call": true,
-      "type": "realtime"
+      "tool_call": true
     },
     "gpt-realtime-2.1-mini": {
       "attachment": true,
       "description": "Distilled realtime reasoning model for faster, lower-cost voice interactions",
-      "family": "gpt-mini",
+      "family": "gpt-realtime-mini",
       "id": "gpt-realtime-2.1-mini",
       "knowledge": "2024-09-30",
       "last_updated": "2026-07-06",
@@ -3517,7 +3612,7 @@
     "gpt-realtime-mini": {
       "attachment": true,
       "description": "Cost-efficient realtime speech-to-speech model for voice agents",
-      "family": "gpt-mini",
+      "family": "gpt-realtime-mini",
       "id": "gpt-realtime-mini",
       "knowledge": "2023-10-01",
       "last_updated": "2025-10-06",
@@ -3548,7 +3643,7 @@
     "gpt-realtime-translate": {
       "attachment": true,
       "description": "Streaming speech-to-speech translation model for live multilingual audio",
-      "family": "gpt",
+      "family": "gpt-realtime-translate",
       "id": "gpt-realtime-translate",
       "knowledge": "2024-09-30",
       "last_updated": "2026-05-07",
@@ -3600,7 +3695,7 @@
     "gpt-transcribe": {
       "attachment": true,
       "description": "High-accuracy speech-to-text model for audio files and committed Realtime turns",
-      "family": "gpt",
+      "family": "gpt-transcribe",
       "id": "gpt-transcribe",
       "last_updated": "2026-07-28",
       "limit": {
@@ -3622,94 +3717,6 @@
       "release_date": "2026-07-28",
       "temperature": true,
       "tool_call": false
-    },
-    "o1": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 7.5,
-        "input": 15,
-        "output": 60
-      },
-      "description": "o 系列推理模型，面向高难度分析、数学、编程与规划",
-      "family": "o",
-      "id": "o1",
-      "knowledge": "2023-09",
-      "last_updated": "2024-12-05",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o1",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2024-12-05",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "o1-pro": {
-      "attachment": true,
-      "cost": {
-        "input": 150,
-        "output": 600
-      },
-      "description": "o 系列推理模型，面向高难度分析、数学、编程与规划",
-      "family": "o-pro",
-      "id": "o1-pro",
-      "knowledge": "2023-09",
-      "last_updated": "2025-03-19",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o1-pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-03-19",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
     },
     "o3": {
       "attachment": true,
@@ -3749,7 +3756,7 @@
       },
       "family": "o",
       "id": "o3",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "last_updated": "2025-04-16",
       "limit": {
         "context": 200000,
@@ -3779,48 +3786,6 @@
         }
       ],
       "release_date": "2025-04-16",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "o3-mini": {
-      "attachment": false,
-      "cost": {
-        "cache_read": 0.55,
-        "input": 1.1,
-        "output": 4.4
-      },
-      "description": "更小规模的 o 系列推理模型，面向经济型编程、数学与规划任务",
-      "family": "o-mini",
-      "id": "o3-mini",
-      "knowledge": "2024-05",
-      "last_updated": "2025-01-29",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3-mini",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2024-12-20",
       "status": "deprecated",
       "structured_output": true,
       "temperature": false,
@@ -3835,7 +3800,7 @@
       "description": "高推理强度的 o3 档位，面向高难度技术推理与审慎作答",
       "family": "o-pro",
       "id": "o3-pro",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "last_updated": "2025-06-10",
       "limit": {
         "context": 200000,
@@ -3864,77 +3829,6 @@
         }
       ],
       "release_date": "2025-06-10",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "o4-mini": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.275,
-        "input": 1.1,
-        "output": 4.4
-      },
-      "description": "快速型 o 系列模型，面向精简推理、编程与工具调用",
-      "experimental": {
-        "modes": {
-          "fast": {
-            "cost": {
-              "cache_read": 0.5,
-              "input": 2,
-              "output": 8
-            },
-            "provider": {
-              "body": {
-                "service_tier": "priority"
-              }
-            }
-          },
-          "flex": {
-            "cost": {
-              "cache_read": 0.1375,
-              "input": 0.55,
-              "output": 2.2
-            },
-            "provider": {
-              "body": {
-                "service_tier": "flex"
-              }
-            }
-          }
-        }
-      },
-      "family": "o-mini",
-      "id": "o4-mini",
-      "knowledge": "2024-05",
-      "last_updated": "2025-04-16",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o4-mini",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-04-16",
       "status": "deprecated",
       "structured_output": true,
       "temperature": false,
@@ -3943,6 +3837,7 @@
     "omni-moderation-latest": {
       "attachment": true,
       "description": "Moderation model that classifies potentially harmful content in text and images",
+      "family": "omni-moderation",
       "id": "omni-moderation-latest",
       "last_updated": "2024-09-26",
       "limit": {
@@ -4061,6 +3956,7 @@
     "tts-1": {
       "attachment": false,
       "description": "Text-to-speech model optimized for low latency",
+      "family": "gpt-tts",
       "id": "tts-1",
       "last_updated": "2023-11-06",
       "limit": {
@@ -4086,6 +3982,7 @@
     "tts-1-hd": {
       "attachment": false,
       "description": "Text-to-speech model optimized for audio quality",
+      "family": "gpt-tts",
       "id": "tts-1-hd",
       "last_updated": "2023-11-06",
       "limit": {

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Faster tier of MiniMax H3 Image for text-to-image and image editing",
-  "family": "minimax",
+  "family": "minimax-h-image",
   "id": "MiniMax-H3-Image-Highspeed",
   "last_updated": "2026-11-10",
   "limit": {

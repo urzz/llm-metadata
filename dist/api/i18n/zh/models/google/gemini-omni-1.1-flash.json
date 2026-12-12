@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Video generation and editing model for scene extension, frame interpolation, and reference-guided multimodal control",
-  "family": "gemini",
+  "family": "gemini-omni-flash",
   "id": "gemini-omni-1.1-flash",
   "last_updated": "2026-08-27",
   "limit": {

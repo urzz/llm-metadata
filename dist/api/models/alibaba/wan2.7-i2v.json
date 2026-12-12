@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Video model for text, image and reference to video, with mixed image and video references and voice timbre cloning",
+  "family": "wan",
   "id": "wan2.7-i2v",
   "last_updated": "2026-04-03",
   "limit": {

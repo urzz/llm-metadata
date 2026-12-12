@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Streaming speech-to-speech translation model for live multilingual audio",
-  "family": "gpt",
+  "family": "gpt-realtime-translate",
   "id": "gpt-realtime-translate",
   "knowledge": "2024-09-30",
   "last_updated": "2026-05-07",

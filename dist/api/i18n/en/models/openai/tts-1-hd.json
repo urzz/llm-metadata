@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Text-to-speech model optimized for audio quality",
+  "family": "gpt-tts",
   "id": "tts-1-hd",
   "last_updated": "2023-11-06",
   "limit": {

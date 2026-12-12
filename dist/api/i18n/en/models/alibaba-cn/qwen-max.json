@@ -1,16 +1,17 @@
 {
   "attachment": false,
+  "canonical_model_id": "alibaba/qwen-max",
   "cost": {
     "input": 0.345,
     "output": 1.377
   },
   "description": "Flagship Qwen model for complex reasoning, coding, and agentic workflows",
-  "family": "qwen",
+  "family": "qwen-max",
   "id": "qwen-max",
   "knowledge": "2024-04",
   "last_updated": "2025-01-25",
   "limit": {
-    "context": 131072,
+    "context": 32768,
     "output": 8192
   },
   "modalities": {
@@ -25,6 +26,7 @@
   "open_weights": false,
   "reasoning": false,
   "release_date": "2024-04-03",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

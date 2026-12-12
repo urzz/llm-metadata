@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "ByteDance unified multimodal audio-video model supporting text, image, video and audio references, editing, extension and synchronized stereo sound.",
-  "family": "seed",
+  "family": "seedance",
   "id": "doubao-seedance-2-0-260128",
   "last_updated": "2026-10-04",
   "limit": {

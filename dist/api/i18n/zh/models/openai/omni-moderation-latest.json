@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Moderation model that classifies potentially harmful content in text and images",
+  "family": "omni-moderation",
   "id": "omni-moderation-latest",
   "last_updated": "2024-09-26",
   "limit": {

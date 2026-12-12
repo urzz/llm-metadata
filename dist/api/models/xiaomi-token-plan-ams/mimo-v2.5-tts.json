@@ -1,12 +1,7 @@
 {
   "attachment": false,
-  "canonical_model_id": "xiaomi/mimo-v2.5-tts",
-  "cost": {
-    "input": 0,
-    "output": 0
-  },
   "description": "Speech generation model for controllable voice, narration, and audio delivery",
-  "family": "mimo",
+  "family": "mimo-tts",
   "id": "mimo-v2.5-tts",
   "last_updated": "2026-04-22",
   "limit": {
@@ -26,6 +21,5 @@
   "reasoning": false,
   "release_date": "2026-04-22",
   "temperature": false,
-  "tool_call": false,
-  "type": "speech"
+  "tool_call": false
 }

@@ -1,6 +1,7 @@
 {
   "api": "https://api.minimax.cn/anthropic/v1",
   "billing": {
+    "owner": "minimax",
     "priority": 4
   },
   "currency": "CNY",
@@ -12,6 +13,87 @@
   "id": "minimax-cn-coding-plan",
   "lobeIcon": "Minimax.Color",
   "models": {
+    "MiniMax-H3": {
+      "attachment": true,
+      "description": "MiniMax general-purpose video model with multimodal references and synchronized stereo audio. Open H3-Base checkpoints; Context-IR and 2K regeneration are not included in the initial weights release.",
+      "family": "minimax-h",
+      "id": "MiniMax-H3",
+      "last_updated": "2026-10-04",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video",
+          "audio"
+        ]
+      },
+      "name": "MiniMax H3",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-07-31",
+      "temperature": false,
+      "tool_call": false
+    },
+    "MiniMax-H3-Image": {
+      "attachment": true,
+      "description": "MiniMax text-to-image and image-editing model",
+      "family": "minimax-h-image",
+      "id": "MiniMax-H3-Image",
+      "last_updated": "2026-11-10",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "MiniMax H3 Image",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-10",
+      "temperature": false,
+      "tool_call": false
+    },
+    "MiniMax-H3-Image-Highspeed": {
+      "attachment": true,
+      "description": "Faster tier of MiniMax H3 Image for text-to-image and image editing",
+      "family": "minimax-h-image",
+      "id": "MiniMax-H3-Image-Highspeed",
+      "last_updated": "2026-11-10",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "MiniMax H3 Image Highspeed",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-11-10",
+      "temperature": false,
+      "tool_call": false
+    },
     "MiniMax-M2": {
       "attachment": false,
       "cost": {
@@ -19,7 +101,7 @@
         "output": 0
       },
       "description": "チャット、コーディング、オフィス業務、エージェントタスク向けの MiniMax モデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M2",
       "last_updated": "2025-10-27",
       "limit": {
@@ -52,7 +134,7 @@
         "output": 0
       },
       "description": "チャット、コーディング、オフィス業務、エージェントタスク向けの MiniMax モデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M2.1",
       "last_updated": "2025-12-23",
       "limit": {
@@ -85,7 +167,7 @@
         "output": 0
       },
       "description": "チャット、コーディング、オフィス業務、エージェントタスク向けの MiniMax モデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M2.5",
       "last_updated": "2026-02-12",
       "limit": {
@@ -118,7 +200,7 @@
         "output": 0
       },
       "description": "低遅延のコーディングとエージェントワークフロー向けの高速 MiniMax モデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M2.5-highspeed",
       "last_updated": "2026-02-13",
       "limit": {
@@ -151,7 +233,7 @@
         "output": 0
       },
       "description": "チャット、コーディング、オフィス業務、エージェントタスク向けの MiniMax モデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M2.7",
       "last_updated": "2026-03-18",
       "limit": {
@@ -184,7 +266,7 @@
         "output": 0
       },
       "description": "低遅延のコーディングとエージェントワークフロー向けの高速 MiniMax モデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M2.7-highspeed",
       "last_updated": "2026-03-18",
       "limit": {
@@ -217,7 +299,7 @@
         "output": 0
       },
       "description": "長文コンテキスト推論とエージェントタスク向けの MiniMax マルチモーダルコーディングモデル",
-      "family": "minimax",
+      "family": "minimax-m",
       "id": "MiniMax-M3",
       "last_updated": "2026-06-25",
       "limit": {
@@ -243,6 +325,7 @@
         }
       ],
       "release_date": "2026-06-01",
+      "status": "deprecated",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -257,7 +340,7 @@
         "output": 0
       },
       "description": "1Mコンテキストウィンドウと調整可能な思考深度を備えた最先端のマルチモーダルコーディングモデル",
-      "family": "minimax",
+      "family": "minimax-m-flash",
       "id": "MiniMax-M3.1-Flash",
       "last_updated": "2026-10-19",
       "limit": {
@@ -304,12 +387,12 @@
         "output": 0
       },
       "description": "1Mコンテキストウィンドウと調整可能な思考深度を備えた最先端のマルチモーダルコーディングモデル",
-      "family": "minimax",
+      "family": "minimax-m-flash",
       "id": "MiniMax-M3.1-Flash-Preview",
       "last_updated": "2026-09-27",
       "limit": {
         "context": 1000000,
-        "output": 512000
+        "output": 524288
       },
       "modalities": {
         "input": [
@@ -340,6 +423,77 @@
       "status": "deprecated",
       "temperature": true,
       "tool_call": true
+    },
+    "MiniMax-M4": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4",
+      "cost": {
+        "cache_read": 0,
+        "cache_write": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "id": "MiniMax-M4",
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": true
+    },
+    "speech-2.8-hd": {
+      "attachment": false,
+      "description": "High-fidelity text-to-speech model with sound tags and voice cloning",
+      "family": "minimax-speech",
+      "id": "speech-2.8-hd",
+      "last_updated": "2026-01-23",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Speech 2.8 HD",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-01-23",
+      "temperature": false,
+      "tool_call": false
     }
   },
   "name": "MiniMax Token Plan (minimax.cn)",

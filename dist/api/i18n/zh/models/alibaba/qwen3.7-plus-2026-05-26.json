@@ -1,0 +1,63 @@
+{
+  "attachment": true,
+  "cost": {
+    "cache_read": 0.056,
+    "cache_write": 0.344,
+    "context_over_200k": {
+      "cache_read": 0.166,
+      "cache_write": 1.032,
+      "input": 0.826,
+      "output": 3.301
+    },
+    "input": 0.276,
+    "output": 1.101,
+    "tiers": [
+      {
+        "cache_read": 0.166,
+        "cache_write": 1.032,
+        "input": 0.826,
+        "output": 3.301,
+        "tier": {
+          "size": 256000,
+          "type": "context"
+        }
+      }
+    ]
+  },
+  "description": "多模态 Qwen 主力模型，面向长上下文智能体、视觉输入与编程",
+  "family": "qwen-plus",
+  "id": "qwen3.7-plus-2026-05-26",
+  "interleaved": {
+    "field": "reasoning_content"
+  },
+  "last_updated": "2026-06-04",
+  "limit": {
+    "context": 1000000,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "qwen3.7-plus-2026-05-26",
+  "open_weights": false,
+  "reasoning": true,
+  "reasoning_options": [
+    {
+      "type": "toggle"
+    },
+    {
+      "type": "budget_tokens"
+    }
+  ],
+  "release_date": "2026-06-02",
+  "structured_output": true,
+  "temperature": true,
+  "tool_call": true
+}

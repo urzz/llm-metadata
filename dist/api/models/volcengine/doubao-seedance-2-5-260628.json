@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "ByteDance multimodal audio-video model with up to 30-second single-pass generation, multi-round extension, reference inputs and timestamp-level editing.",
-  "family": "seed",
+  "family": "seedance",
   "id": "doubao-seedance-2-5-260628",
   "last_updated": "2026-10-04",
   "limit": {

@@ -1,7 +1,7 @@
 {
   "attachment": false,
   "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-  "family": "step",
+  "family": "step-tts",
   "id": "step-tts-2",
   "last_updated": "2026-07-02",
   "limit": {
@@ -23,6 +23,7 @@
   },
   "reasoning": false,
   "release_date": "2026-03-01",
+  "status": "deprecated",
   "temperature": false,
   "tool_call": false,
   "type": "speech"

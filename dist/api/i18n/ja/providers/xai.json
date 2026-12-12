@@ -433,63 +433,16 @@
       "description": "Grok Build向けに、より高速なインフラで提供されるGrok 4.7。公開xAI APIでは利用できません。",
       "family": "grok",
       "id": "grok-4.7-build-fast",
-      "name": "Grok 4.7 Build Fast"
-    },
-    "grok-build-0.1": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.2,
-        "context_over_200k": {
-          "cache_read": 0.4,
-          "input": 2,
-          "output": 4
-        },
-        "input": 1,
-        "output": 2,
-        "tiers": [
-          {
-            "cache_read": 0.4,
-            "input": 2,
-            "output": 4,
-            "tier": {
-              "size": 200000,
-              "type": "context"
-            }
-          }
-        ]
-      },
-      "description": "エージェント型エンジニアリングと反復編集向けに調整された高速 Grok コーディングモデル",
-      "family": "grok-build",
-      "id": "grok-build-0.1",
-      "last_updated": "2026-04-16",
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 500000
       },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Grok Build 0.1",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2026-04-16",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
+      "name": "Grok 4.7 Build Fast"
     },
     "grok-imagine-image": {
       "attachment": true,
       "canonical_model_id": "xai/grok-imagine-image",
       "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-      "family": "grok",
+      "family": "grok-imagine-image",
       "id": "grok-imagine-image",
       "last_updated": "2026-01-28",
       "limit": {
@@ -516,7 +469,7 @@
     "grok-imagine-image-2.0": {
       "attachment": true,
       "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-      "family": "grok",
+      "family": "grok-imagine-image",
       "id": "grok-imagine-image-2.0",
       "last_updated": "2026-08-07",
       "limit": {
@@ -541,12 +494,13 @@
     },
     "grok-imagine-video": {
       "attachment": true,
-      "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-      "family": "grok",
+      "canonical_model_id": "xai/grok-imagine-video",
+      "description": "Video model for text-to-video, image-to-video, video editing and extension with native synchronized audio",
+      "family": "grok-imagine-video",
       "id": "grok-imagine-video",
       "last_updated": "2026-01-28",
       "limit": {
-        "context": 1024,
+        "context": 0,
         "output": 0
       },
       "modalities": {
@@ -571,7 +525,7 @@
       "attachment": true,
       "canonical_model_id": "xai/grok-imagine-video-1.5",
       "description": "テキストから動画、画像から動画、リファレンスから動画を生成でき、音声リファレンスにも対応した動画モデル",
-      "family": "grok",
+      "family": "grok-imagine-video",
       "id": "grok-imagine-video-1.5",
       "last_updated": "2026-05-30",
       "limit": {
@@ -600,7 +554,7 @@
       "attachment": true,
       "canonical_model_id": "xai/grok-imagine-video-1.5-lite",
       "description": "text-to-videoおよびimage-to-video生成向けの、コスト効率に優れた動画モデル",
-      "family": "grok",
+      "family": "grok-imagine-video-lite",
       "id": "grok-imagine-video-1.5-lite",
       "last_updated": "2026-10-01",
       "limit": {
@@ -627,6 +581,7 @@
     "grok-tts": {
       "attachment": false,
       "description": "Convert text into spoken audio with a single API call. The API supports a rich set of expressive voices, inline speech tags for fine-grained delivery control, and output formats from high-fidelity MP3 to telephony-optimized μ-law.",
+      "family": "grok-tts",
       "id": "grok-tts",
       "last_updated": "2026-03-16",
       "limit": {
@@ -651,7 +606,7 @@
     "grok-voice-3.0": {
       "attachment": true,
       "description": "Speech-to-speech model for real-time voice agents with tool use and optional reasoning",
-      "family": "grok",
+      "family": "grok-voice",
       "id": "grok-voice-3.0",
       "last_updated": "2026-10-14",
       "limit": {
@@ -678,7 +633,7 @@
     "grok-voice-transcribe-2.0": {
       "attachment": true,
       "description": "Speech-to-text model with word-level timestamps, speaker diarization, multichannel audio, and streaming",
-      "family": "grok",
+      "family": "grok-transcribe",
       "id": "grok-voice-transcribe-2.0",
       "last_updated": "2026-09-17",
       "limit": {
@@ -701,6 +656,6 @@
       "tool_call": false
     }
   },
-  "name": "xAI",
+  "name": "SpaceXSI",
   "npm": "@ai-sdk/xai"
 }

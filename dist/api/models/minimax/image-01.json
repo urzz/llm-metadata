@@ -1,10 +1,7 @@
 {
-  "attachment": true,
-  "cost": {
-    "per_image": 0.0035
-  },
-  "description": "MiniMax image model for detailed text-to-image and subject-reference image-to-image generation",
-  "family": "minimax",
+  "attachment": false,
+  "description": "MiniMax text-to-image generation model. The API also takes one character (portrait) reference to keep a person consistent, but it cannot edit an input image",
+  "family": "minimax-image",
   "id": "image-01",
   "last_updated": "2026-08-25",
   "limit": {
@@ -13,14 +10,13 @@
   },
   "modalities": {
     "input": [
-      "text",
-      "image"
+      "text"
     ],
     "output": [
       "image"
     ]
   },
-  "name": "image-01",
+  "name": "MiniMax image-01",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2025-02-15",

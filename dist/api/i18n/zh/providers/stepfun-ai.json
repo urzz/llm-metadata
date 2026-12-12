@@ -1,6 +1,7 @@
 {
   "api": "https://api.stepfun.ai/v1",
   "billing": {
+    "owner": "stepfun",
     "priority": 20
   },
   "doc": "https://platform.stepfun.ai/docs/en/overview/concept",
@@ -11,6 +12,39 @@
   "id": "stepfun-ai",
   "lobeIcon": "Stepfun",
   "models": {
+    "step-1o-turbo-vision": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-1o-turbo-vision",
+      "cost": {
+        "cache_read": 0.07,
+        "input": 0.36,
+        "output": 1.15
+      },
+      "description": "Fast StepFun vision model for image and video understanding with text output",
+      "family": "step-vision",
+      "id": "step-1o-turbo-vision",
+      "last_updated": "2025-01-21",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step-1o Turbo Vision",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2025-01-21",
+      "temperature": true,
+      "tool_call": true
+    },
     "step-3.5-flash": {
       "attachment": false,
       "canonical_model_id": "stepfun/step-3.5-flash",
@@ -19,8 +53,8 @@
         "input": 0.1,
         "output": 0.3
       },
-      "description": "阶跃星辰 Flash 系列，面向快速多模态推理与编程辅助",
-      "family": "step",
+      "description": "StepFun flash lane for quick reasoning and coding assistance",
+      "family": "step-flash",
       "id": "step-3.5-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -65,8 +99,8 @@
         "input": 0.1,
         "output": 0.3
       },
-      "description": "阶跃星辰 Flash 模型，面向高效多模态推理、编程与工具调用",
-      "family": "step",
+      "description": "StepFun flash model for efficient reasoning, coding, and tool use",
+      "family": "step-flash",
       "id": "step-3.5-flash-2603",
       "interleaved": {
         "field": "reasoning_content"
@@ -87,7 +121,7 @@
         ]
       },
       "name": "Step 3.5 Flash 2603",
-      "open_weights": true,
+      "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -112,6 +146,7 @@
         "output": 1.15
       },
       "description": "阶跃星辰更新的 Flash 模型，面向更快的智能体、编程与多模态提示",
+      "family": "step-flash",
       "id": "step-3.7-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -151,6 +186,56 @@
       "temperature": true,
       "tool_call": true
     },
+    "step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "cost": {
+        "cache_read": 0.1,
+        "input": 1,
+        "output": 2.7
+      },
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "family": "step",
+      "id": "step-5",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "step-5-preview": {
       "attachment": true,
       "canonical_model_id": "stepfun/step-5-preview",
@@ -160,6 +245,7 @@
         "output": 2.7
       },
       "description": "StepFun 面向下一代的旗舰基础模型，适用于编码和专业知识工作，原生支持文本、图像和视频输入，并具备 1M token 上下文窗口",
+      "family": "step",
       "id": "step-5-preview",
       "interleaved": {
         "field": "reasoning_content"
@@ -198,39 +284,10 @@
       "temperature": true,
       "tool_call": true
     },
-    "step-tts-2": {
-      "attachment": false,
-      "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-      "family": "step",
-      "id": "step-tts-2",
-      "last_updated": "2026-07-02",
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "audio"
-        ]
-      },
-      "name": "Step TTS 2",
-      "open_weights": false,
-      "provider": {
-        "npm": "@ai-sdk/openai"
-      },
-      "reasoning": false,
-      "release_date": "2026-03-01",
-      "temperature": false,
-      "tool_call": false,
-      "type": "speech"
-    },
     "stepaudio-2.5-asr": {
       "attachment": true,
       "description": "语音转写模型，面向精准的音频转文本与字幕工作流",
-      "family": "step",
+      "family": "step-asr",
       "id": "stepaudio-2.5-asr",
       "last_updated": "2026-07-02",
       "limit": {
@@ -253,10 +310,42 @@
       "tool_call": false,
       "type": "transcription"
     },
+    "stepaudio-2.5-chat": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/stepaudio-2.5-chat",
+      "cost": {
+        "cache_read": 0.3,
+        "input": 1.5,
+        "output": 3.5
+      },
+      "description": "Speech-understanding chat model that reads tone, hesitation and laughter in audio input and replies in text",
+      "family": "step-audio",
+      "id": "stepaudio-2.5-chat",
+      "last_updated": "2026-05-09",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 2.5 Chat",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-05-09",
+      "temperature": true,
+      "tool_call": false
+    },
     "stepaudio-2.5-tts": {
       "attachment": false,
       "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-      "family": "step",
+      "family": "step-tts",
       "id": "stepaudio-2.5-tts",
       "last_updated": "2026-07-02",
       "limit": {
@@ -281,6 +370,56 @@
       "temperature": false,
       "tool_call": false,
       "type": "speech"
+    },
+    "stepaudio-3-asr-max": {
+      "attachment": true,
+      "description": "StepFun's largest speech recognition model, with context-aware transcription of names, terms, dialects and singing",
+      "family": "step-asr",
+      "id": "stepaudio-3-asr-max",
+      "last_updated": "2026-09-15",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 ASR Max",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-09-15",
+      "temperature": false,
+      "tool_call": false
+    },
+    "stepaudio-3-tts": {
+      "attachment": false,
+      "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
+      "family": "step-tts",
+      "id": "stepaudio-3-tts",
+      "last_updated": "2026-09-15",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "StepAudio 3 TTS",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-09-15",
+      "temperature": false,
+      "tool_call": false
     }
   },
   "name": "StepFun (Global)",

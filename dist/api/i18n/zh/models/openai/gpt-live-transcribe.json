@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Low-latency streaming speech-to-text model with keyword and language hints",
-  "family": "gpt",
+  "family": "gpt-transcribe",
   "id": "gpt-live-transcribe",
   "last_updated": "2026-07-28",
   "limit": {

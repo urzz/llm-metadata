@@ -77,18 +77,27 @@ export class DataProcessor {
         for (const [modelId, modelData] of Object.entries(provider.models || {})) {
             processedModels[modelId] = this.processModel(modelData, modelId, providerId, overrides);
         }
-        // 基于 overrides 注入不存在的模型（允许仅通过 overrides.models 新增模型）
-        for (const [modelKey, override] of Object.entries(overrides.models || {})) {
+        // 注入上游未收录的新增模型；上游一旦收录同 ID 模型即以上游为准。
+        // 别名以同供应商上游模型处理后的条目为底，价格随上游变化而不复制
+        for (const [modelKey, { aliasOf, ...addition }] of Object.entries(overrides.additions || {})) {
             const [provId, modId] = modelKey.split('/');
             if (provId !== providerId || processedModels[modId])
                 continue;
-            const baseName = override.name || modId;
-            const created = {
-                id: modId,
-                name: baseName,
-                description: this.generateDefaultDescription(baseName, providerId),
-            };
-            processedModels[modId] = this.applyEnglishI18n(this.applyModelOverride(created, override), overrides.i18n?.models?.[modelKey]);
+            let created;
+            if (aliasOf !== undefined) {
+                if (!Object.hasOwn(provider.models || {}, aliasOf))
+                    continue;
+                created = { ...structuredClone(processedModels[aliasOf]), id: modId };
+            }
+            else {
+                const baseName = addition.name || modId;
+                created = {
+                    id: modId,
+                    name: baseName,
+                    description: this.generateDefaultDescription(baseName, providerId),
+                };
+            }
+            processedModels[modId] = this.applyEnglishI18n(this.applyModelOverride(created, addition), overrides.i18n?.models?.[modelKey]);
         }
         return {
             ...processed,
@@ -112,8 +121,8 @@ export class DataProcessor {
                 result.providers[providerId] = baseProvider;
             }
         }
-        // 若 overrides.models 中引用了新的 provider，也需要注入一个占位提供商
-        for (const modelKey of Object.keys(overrides.models || {})) {
+        // 新增模型引用了上游没有的 provider 时注入占位提供商
+        for (const modelKey of Object.keys(overrides.additions || {})) {
             const [provId] = modelKey.split('/');
             if (!result.providers[provId]) {
                 result.providers[provId] = {
@@ -123,6 +132,29 @@ export class DataProcessor {
             }
         }
         return result;
+    }
+    /**
+     * 覆写与新增相对上游的失配：新增模型已被 models.dev 收录（不再生效，应删除），
+     * 别名指向 models.dev 未收录的模型（不再生效），
+     * 覆写指向 models.dev 未收录的模型（不再生效，仍在售时应改为新增）。
+     */
+    coverageWarnings(source, overrides) {
+        const listed = (key) => {
+            const [providerId, modelId] = key.split('/');
+            return Object.hasOwn(source[providerId]?.models ?? {}, modelId);
+        };
+        const additions = Object.entries(overrides.additions ?? {});
+        return [
+            ...additions
+                .filter(([key]) => listed(key))
+                .map(([key]) => `additions: ${key}: models.dev now lists this model, so the addition is ignored; delete data/additions/models/${key}.json`),
+            ...additions
+                .filter(([key, { aliasOf }]) => aliasOf !== undefined && !listed(`${key.split('/')[0]}/${aliasOf}`))
+                .map(([key, { aliasOf }]) => `additions: ${key}: aliasOf "${aliasOf}" isn't a model models.dev lists for this provider, so the addition is ignored`),
+            ...Object.keys(overrides.models ?? {})
+                .filter((key) => !listed(key))
+                .map((key) => `overrides: ${key}: models.dev doesn't list this model, so the override is ignored; move it to data/additions/models/ if the model is still offered`),
+        ];
     }
     /** 处理所有数据 */
     processAllData(normalized, overrides, sourceProviderIds) {

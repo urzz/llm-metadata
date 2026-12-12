@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Video generation model for text-to-video, image-to-video, and first/last-frame clips with optional sound effects",
+  "family": "cogvideox",
   "id": "cogvideox-3",
   "last_updated": "2025-07-15",
   "limit": {

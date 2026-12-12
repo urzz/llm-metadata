@@ -1,0 +1,27 @@
+{
+  "attachment": true,
+  "description": "High-accuracy Tencent multimodal embedding model for text, image, and video input, producing 4,096-dimensional vectors for precision multimodal retrieval",
+  "family": "kinfra-embedding",
+  "id": "kinfra-vl-embedding-8b",
+  "last_updated": "2026-07",
+  "limit": {
+    "context": 32768,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "name": "Kinfra VL Embedding 8B",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-07",
+  "temperature": false,
+  "tool_call": false
+}

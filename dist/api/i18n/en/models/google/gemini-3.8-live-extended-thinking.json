@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Live API voice model with configurable background reasoning for multi-step real-time agents",
-  "family": "gemini-flash",
+  "family": "gemini-live",
   "id": "gemini-3.8-live-extended-thinking",
   "last_updated": "2026-09-15",
   "limit": {

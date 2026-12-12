@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech-to-text model with language detection, speaker diarization, word timestamps, and custom vocabulary",
-  "family": "gemini",
+  "family": "gemini-transcribe",
   "id": "gemini-3.5-transcribe",
   "last_updated": "2026-08-26",
   "limit": {

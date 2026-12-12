@@ -1,0 +1,26 @@
+{
+  "attachment": false,
+  "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
+  "family": "voxtral-tts",
+  "id": "voxtral-mini-tts-3-0",
+  "last_updated": "2026-10-20",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "Voxtral TTS 3",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-10-20",
+  "status": "beta",
+  "temperature": false,
+  "tool_call": false
+}

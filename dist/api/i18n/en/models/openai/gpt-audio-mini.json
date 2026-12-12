@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Cost-efficient audio model for speech input and output with the Chat Completions API",
-  "family": "gpt-mini",
+  "family": "gpt-audio-mini",
   "id": "gpt-audio-mini",
   "knowledge": "2023-10-01",
   "last_updated": "2025-10-06",

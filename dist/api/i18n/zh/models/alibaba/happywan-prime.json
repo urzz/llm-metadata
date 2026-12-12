@@ -1,0 +1,28 @@
+{
+  "attachment": true,
+  "description": "Faster HappyWan for generating, editing and extending videos up to 45 seconds",
+  "family": "happywan",
+  "id": "happywan-prime",
+  "last_updated": "2026-12-07",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "name": "HappyWan Prime",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-07",
+  "temperature": false,
+  "tool_call": false
+}

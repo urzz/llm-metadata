@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "StepFun's largest speech recognition model, with context-aware transcription of names, terms, dialects and singing",
+  "family": "step-asr",
+  "id": "stepaudio-3-asr-max",
+  "last_updated": "2026-09-15",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "StepAudio 3 ASR Max",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-09-15",
+  "temperature": false,
+  "tool_call": false
+}

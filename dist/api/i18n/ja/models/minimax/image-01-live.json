@@ -1,7 +1,7 @@
 {
   "attachment": false,
   "description": "MiniMax image generation model with style presets. The API also takes one character (portrait) reference to keep a person consistent, but it cannot edit an input image",
-  "family": "minimax",
+  "family": "minimax-image",
   "id": "image-01-live",
   "last_updated": "2025-02-15",
   "limit": {

@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Multilingual text embedding model covering 50+ languages with 64 to 1,024 dimensions",
+  "family": "gte",
   "id": "text-embedding-v3",
   "last_updated": "2024-07-12",
   "limit": {

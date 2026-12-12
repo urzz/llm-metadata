@@ -1,0 +1,28 @@
+{
+  "attachment": true,
+  "description": "Faster, lower-cost version of MiniMax H3 Max, post-trained by fal.ai on MiniMax H3, at 480p and 768p",
+  "family": "minimax-h-max",
+  "id": "MiniMax-H3-Max-Turbo",
+  "last_updated": "2026-09-02",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "name": "MiniMax H3 Max Turbo",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-09-02",
+  "temperature": false,
+  "tool_call": false
+}

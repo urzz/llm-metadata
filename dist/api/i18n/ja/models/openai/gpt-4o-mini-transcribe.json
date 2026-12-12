@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Speech-to-text model powered by GPT-4o Mini for fast, accurate transcription",
-  "family": "gpt-mini",
+  "family": "gpt-transcribe-mini",
   "id": "gpt-4o-mini-transcribe",
   "knowledge": "2024-06-01",
   "last_updated": "2025-03-20",

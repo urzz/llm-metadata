@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Reranker for non-English documents and semi-structured data",
+  "family": "cohere-rerank",
   "id": "rerank-multilingual-v3.0",
   "last_updated": "2024-04-11",
   "limit": {

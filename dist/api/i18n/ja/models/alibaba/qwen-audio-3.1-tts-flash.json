@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Low-latency hosted text-to-speech model for real-time voice apps",
+  "family": "qwen-tts-flash",
+  "id": "qwen-audio-3.1-tts-flash",
+  "last_updated": "2026-10-12",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "Qwen-Audio-3.1-TTS Flash",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-10-12",
+  "temperature": false,
+  "tool_call": false
+}

@@ -7,20 +7,22 @@
     "output": 0
   },
   "description": "Lightweight ByteDance Seed 2.0 model for low-latency multimodal reasoning and high-volume tasks",
-  "family": "seed",
+  "family": "seed-mini",
   "id": "doubao-seed-2.0-mini",
   "interleaved": {
     "field": "reasoning_content"
   },
   "last_updated": "2026-02-14",
   "limit": {
-    "context": 256000,
+    "context": 262144,
+    "input": 229376,
     "output": 131072
   },
   "modalities": {
     "input": [
       "text",
       "image",
+      "audio",
       "video"
     ],
     "output": [

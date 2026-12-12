@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Multilingual speech-to-text model with streaming, speaker diarization and subtitle export",
+  "family": "minimax-asr",
+  "id": "asr-1.0",
+  "last_updated": "2026-09-19",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "ASR 1.0",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-09-19",
+  "temperature": false,
+  "tool_call": false
+}

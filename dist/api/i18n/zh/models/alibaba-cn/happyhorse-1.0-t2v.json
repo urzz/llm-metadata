@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Video model for text, image and reference to video with realistic motion",
+  "family": "happyhorse",
   "id": "happyhorse-1.0-t2v",
   "last_updated": "2026-04-22",
   "limit": {
@@ -19,6 +20,7 @@
   "open_weights": false,
   "reasoning": false,
   "release_date": "2026-04-22",
+  "status": "deprecated",
   "temperature": false,
   "tool_call": false
 }

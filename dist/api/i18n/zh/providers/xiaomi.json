@@ -11,54 +11,10 @@
   "id": "xiaomi",
   "lobeIcon": "XiaomiMiMo",
   "models": {
-    "mimo-v2.5": {
-      "attachment": true,
-      "canonical_model_id": "xiaomi/mimo-v2.5",
-      "cost": {
-        "cache_read": 0.0028,
-        "input": 0.14,
-        "output": 0.28
-      },
-      "description": "开源 MiMo 模型，面向多模态编程智能体与长上下文自动化",
-      "family": "mimo",
-      "id": "mimo-v2.5",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "knowledge": "2024-12",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo-V2.5",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-04-22",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "mimo-v2.5-asr": {
       "attachment": true,
       "description": "Speech recognition model for Chinese, English, dialects, and noisy multi-speaker audio",
-      "family": "mimo",
+      "family": "mimo-asr",
       "id": "mimo-v2.5-asr",
       "last_updated": "2026-04-23",
       "limit": {
@@ -80,92 +36,10 @@
       "temperature": false,
       "tool_call": false
     },
-    "mimo-v2.5-pro": {
-      "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-pro",
-      "cost": {
-        "cache_read": 0.0036,
-        "input": 0.435,
-        "output": 0.87
-      },
-      "description": "更强的 MiMo Pro 档位，面向多模态推理与编程智能体执行",
-      "family": "mimo",
-      "id": "mimo-v2.5-pro",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "knowledge": "2024-12",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo-V2.5-Pro",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-04-22",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "mimo-v2.5-pro-ultraspeed": {
-      "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-pro-ultraspeed",
-      "cost": {
-        "cache_read": 0.0108,
-        "input": 1.305,
-        "output": 2.61
-      },
-      "description": "MiMo Pro 模型，具备强大的多模态推理与智能体执行能力",
-      "family": "mimo",
-      "id": "mimo-v2.5-pro-ultraspeed",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "knowledge": "2024-12",
-      "last_updated": "2026-06-09",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo-V2.5-Pro-UltraSpeed",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-06-08",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "mimo-v2.5-tts": {
       "attachment": false,
       "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-      "family": "mimo",
+      "family": "mimo-tts",
       "id": "mimo-v2.5-tts",
       "last_updated": "2026-04-22",
       "limit": {
@@ -190,7 +64,7 @@
     "mimo-v2.5-tts-voiceclone": {
       "attachment": false,
       "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-      "family": "mimo",
+      "family": "mimo-tts",
       "id": "mimo-v2.5-tts-voiceclone",
       "last_updated": "2026-04-22",
       "limit": {
@@ -215,7 +89,7 @@
     "mimo-v2.5-tts-voicedesign": {
       "attachment": false,
       "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-      "family": "mimo",
+      "family": "mimo-tts",
       "id": "mimo-v2.5-tts-voicedesign",
       "last_updated": "2026-04-22",
       "limit": {
@@ -246,7 +120,7 @@
         "output": 0.28
       },
       "description": "面向多模态编码智能体和长上下文自动化的 MiMo Flash 模型",
-      "family": "mimo",
+      "family": "mimo-flash",
       "id": "mimo-v2.6-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -289,7 +163,7 @@
         "output": 0.87
       },
       "description": "面向多模态编码智能体和长上下文自动化的 MiMo Pro 模型",
-      "family": "mimo",
+      "family": "mimo-pro",
       "id": "mimo-v2.6-pro",
       "interleaved": {
         "field": "reasoning_content"
@@ -332,12 +206,12 @@
         "output": 8.7
       },
       "description": "MiMo Pro 模型，具备强大的多模态推理与智能体执行能力",
-      "family": "mimo",
+      "family": "mimo-pro",
       "id": "mimo-v2.6-pro-ultraspeed",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-09-21",
+      "last_updated": "2026-09-22",
       "limit": {
         "context": 1048576,
         "output": 131072
@@ -361,7 +235,7 @@
           "type": "toggle"
         }
       ],
-      "release_date": "2026-09-21",
+      "release_date": "2026-09-22",
       "structured_output": true,
       "temperature": true,
       "tool_call": true

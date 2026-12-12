@@ -1,6 +1,7 @@
 {
-  "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+  "api": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1",
   "billing": {
+    "owner": "alibaba",
     "priority": 3,
     "thinkingToggle": {
       "param": "enable_thinking",
@@ -15,6 +16,31 @@
   "id": "alibaba-token-plan",
   "lobeIcon": "Qwen.Color",
   "models": {
+    "decision-model": {
+      "attachment": true,
+      "description": "Alibaba Model Studio decision model that returns probabilities and confidence for typed classification, yes/no and score questions about text and images",
+      "family": "qwen-decision",
+      "id": "decision-model",
+      "last_updated": "2026-11-25",
+      "limit": {
+        "context": 268288
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "decision"
+        ]
+      },
+      "name": "Decision Model",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-11-25",
+      "temperature": false,
+      "tool_call": false
+    },
     "happyhorse-1.1-i2v": {
       "attachment": true,
       "cost": {
@@ -40,7 +66,7 @@
       "name": "HappyHorse 1.1 Image-to-Video",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com",
+        "api": "https://token-plan.maas.qwencloudapi.com",
         "npm": "@ai-sdk/alibaba"
       },
       "reasoning": false,
@@ -74,7 +100,7 @@
       "name": "HappyHorse 1.1 Reference-to-Video",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com",
+        "api": "https://token-plan.maas.qwencloudapi.com",
         "npm": "@ai-sdk/alibaba"
       },
       "reasoning": false,
@@ -107,7 +133,7 @@
       "name": "HappyHorse 1.1 Text-to-Video",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com",
+        "api": "https://token-plan.maas.qwencloudapi.com",
         "npm": "@ai-sdk/alibaba"
       },
       "reasoning": false,
@@ -116,10 +142,38 @@
       "tool_call": false,
       "type": "video"
     },
+    "happywan": {
+      "attachment": true,
+      "description": "All-in-one video model for generating, editing and extending videos up to 45 seconds",
+      "family": "happywan",
+      "id": "happywan",
+      "last_updated": "2026-12-07",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video"
+        ]
+      },
+      "name": "HappyWan",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-07",
+      "temperature": false,
+      "tool_call": false
+    },
     "qwen-audio-3.0-asr-flash": {
       "attachment": true,
       "description": "Hosted speech recognition model with dialect and 30-language support for audio-to-text transcription up to 5 minutes",
-      "family": "qwen",
+      "family": "qwen-asr-flash",
       "id": "qwen-audio-3.0-asr-flash",
       "last_updated": "2026-06",
       "limit": {
@@ -141,14 +195,39 @@
       "temperature": false,
       "tool_call": false
     },
-    "qwen-image-2.0": {
+    "qwen-audio-3.0-tts-plus": {
       "attachment": false,
+      "description": "Quality-first hosted text-to-speech model",
+      "family": "qwen-tts-plus",
+      "id": "qwen-audio-3.0-tts-plus",
+      "last_updated": "2026-07",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Qwen-Audio-3.0-TTS Plus",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-07",
+      "temperature": false,
+      "tool_call": false
+    },
+    "qwen-image-2.0": {
+      "attachment": true,
       "cost": {
         "input": 0,
         "output": 0
       },
       "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-      "family": "qwen",
+      "family": "qwen-image",
       "id": "qwen-image-2.0",
       "last_updated": "2026-03-03",
       "limit": {
@@ -157,7 +236,8 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "image"
@@ -166,7 +246,7 @@
       "name": "Qwen Image 2.0",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+        "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
       },
       "reasoning": false,
       "release_date": "2026-03-03",
@@ -175,13 +255,13 @@
       "type": "image"
     },
     "qwen-image-2.0-pro": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
         "input": 0,
         "output": 0
       },
       "description": "プロンプト主導の生成、編集、ビジュアルデザインワークフロー向けの画像モデル",
-      "family": "qwen",
+      "family": "qwen-image-pro",
       "id": "qwen-image-2.0-pro",
       "last_updated": "2026-03-03",
       "limit": {
@@ -190,7 +270,8 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "image"
@@ -199,7 +280,7 @@
       "name": "Qwen Image 2.0 Pro",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+        "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
       },
       "reasoning": false,
       "release_date": "2026-03-03",
@@ -210,7 +291,7 @@
     "qwen-image-3.0-pro": {
       "attachment": true,
       "description": "Higher-quality Qwen-Image-3.0 for complex layouts, small text and photographic detail",
-      "family": "qwen",
+      "family": "qwen-image-pro",
       "id": "qwen-image-3.0-pro",
       "last_updated": "2026-08-05",
       "limit": {
@@ -243,7 +324,7 @@
         "output": 0
       },
       "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
-      "family": "qwen3.6",
+      "family": "qwen-flash",
       "id": "qwen3.6-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -290,12 +371,11 @@
         "output": 0
       },
       "description": "100 万トークン規模のエージェントおよび文書タスク向けの旧世代 Qwen マルチモーダル主力モデル",
-      "family": "qwen",
+      "family": "qwen-plus",
       "id": "qwen3.6-plus",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "knowledge": "2025-04",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 1000000,
@@ -338,7 +418,7 @@
         "output": 0
       },
       "description": "エージェントフレームワーク、コーディングアシスタント、長期タスク向けに調整された Qwen フロンティアモデル",
-      "family": "qwen",
+      "family": "qwen-max",
       "id": "qwen3.7-max",
       "interleaved": {
         "field": "reasoning_content"
@@ -383,12 +463,11 @@
         "output": 0
       },
       "description": "長文コンテキストエージェント、視覚入力、コーディング向けのマルチモーダル Qwen 主力モデル",
-      "family": "qwen",
+      "family": "qwen-plus",
       "id": "qwen3.7-plus",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "knowledge": "2025-04",
       "last_updated": "2026-06-02",
       "limit": {
         "context": 1000000,
@@ -431,7 +510,7 @@
         "output": 0
       },
       "description": "視覚推論、文書理解、エージェントタスク向けの Qwen 視覚言語モデル",
-      "family": "qwen",
+      "family": "qwen-flash",
       "id": "qwen3.8-flash",
       "interleaved": {
         "field": "reasoning_content"
@@ -486,7 +565,7 @@
         "output": 0
       },
       "description": "コーディング、専門業務、マルチモーダル理解、長期エージェントワークフロー向けの 2.4 兆パラメータ MoE フラッグシップモデル",
-      "family": "qwen",
+      "family": "qwen-max",
       "id": "qwen3.8-max",
       "interleaved": {
         "field": "reasoning_content"
@@ -533,56 +612,55 @@
       "temperature": true,
       "tool_call": true
     },
-    "qwen3.8-max-preview": {
+    "qwen4-max": {
       "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.8-max-preview",
+      "canonical_model_id": "alibaba/qwen4-max",
       "cost": {
-        "cache_read": 0,
-        "cache_write": 0,
         "input": 0,
         "output": 0
       },
-      "description": "100 万トークンのマルチモーダル推論と長期エージェントワークフロー向けの Qwen フラッグシップ プレビュー版",
-      "family": "qwen",
-      "id": "qwen3.8-max-preview",
+      "description": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
+      "family": "qwen-max",
+      "id": "qwen4-max",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-07-19",
+      "last_updated": "2026-11-16",
       "limit": {
         "context": 1000000,
-        "output": 131072
+        "output": 262144
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
-      "name": "Qwen3.8 Max Preview",
+      "name": "Qwen4 Max",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "effort",
           "values": [
+            "none",
             "low",
-            "medium",
+            "high",
             "xhigh"
           ]
         },
         {
           "max": 262144,
-          "min": 0,
+          "min": 1,
           "type": "budget_tokens"
         }
       ],
-      "release_date": "2026-07-19",
-      "status": "deprecated",
+      "release_date": "2026-11-16",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -590,7 +668,7 @@
     "qwen4-max-preview": {
       "attachment": true,
       "description": "Preview flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-      "family": "qwen",
+      "family": "qwen-max",
       "id": "qwen4-max-preview",
       "last_updated": "2026-11-11",
       "limit": {
@@ -612,12 +690,13 @@
       "open_weights": false,
       "reasoning": true,
       "release_date": "2026-11-11",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
     "wan2.7-image": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
         "input": 0,
         "output": 0
@@ -631,7 +710,8 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "image"
@@ -640,7 +720,7 @@
       "name": "Wan2.7 Image",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+        "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
       },
       "reasoning": false,
       "release_date": "2026-05-29",
@@ -649,7 +729,7 @@
       "type": "image"
     },
     "wan2.7-image-pro": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
         "input": 0,
         "output": 0
@@ -663,7 +743,8 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "image"
@@ -672,13 +753,41 @@
       "name": "Wan2.7 Image Pro",
       "open_weights": false,
       "provider": {
-        "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/api/v1"
+        "api": "https://token-plan.maas.qwencloudapi.com/api/v1"
       },
       "reasoning": false,
       "release_date": "2026-05-29",
       "temperature": true,
       "tool_call": false,
       "type": "image"
+    },
+    "wan3.0-video": {
+      "attachment": true,
+      "description": "All-in-one video model for reference, editing and image-to-video generation with audio, up to 30 seconds",
+      "family": "wan",
+      "id": "wan3.0-video",
+      "last_updated": "2026-08-06",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video"
+        ]
+      },
+      "name": "Wan3.0",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-08-06",
+      "temperature": false,
+      "tool_call": false
     }
   },
   "name": "Alibaba Token Plan",

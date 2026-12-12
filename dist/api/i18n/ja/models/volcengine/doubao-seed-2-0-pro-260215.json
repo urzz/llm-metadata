@@ -26,21 +26,23 @@
     ]
   },
   "description": "複雑なマルチモーダル推論と長期エージェントワークフロー向けの ByteDance Seed 2.0 フラッグシップモデル",
-  "family": "seed",
+  "family": "seed-pro",
   "id": "doubao-seed-2-0-pro-260215",
   "interleaved": {
     "field": "reasoning_content"
   },
   "last_updated": "2026-02-14",
   "limit": {
-    "context": 256000,
-    "output": 128000
+    "context": 262144,
+    "input": 229376,
+    "output": 131072
   },
   "modalities": {
     "input": [
       "text",
       "image",
-      "video"
+      "video",
+      "pdf"
     ],
     "output": [
       "text"
@@ -54,12 +56,9 @@
       "type": "effort",
       "values": [
         "none",
-        "minimal",
         "low",
         "medium",
-        "high",
-        "xhigh",
-        "max"
+        "high"
       ]
     }
   ],

@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Small 450M Transcribe 2 model with word timestamps for edge devices and high-volume transcription",
+  "family": "cohere-transcribe-nano",
+  "id": "cohere-transcribe-2.0-nano",
+  "last_updated": "2026-12-07",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Cohere Transcribe 2 Nano",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-12-07",
+  "temperature": true,
+  "tool_call": false
+}

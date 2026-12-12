@@ -36,6 +36,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2025-07-30",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -94,259 +95,6 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2024-05-29",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "deepseek-v4-1-flash-1017": {
-      "attachment": true,
-      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "cost": {
-        "cache_read": 0.007,
-        "input": 0.3,
-        "output": 1.2
-      },
-      "description": "10月17日更新版のDeepSeek V4.1 Flash。推論、コーディング、エージェントタスク、視覚理解が向上",
-      "family": "deepseek-flash",
-      "id": "deepseek-v4-1-flash-1017",
-      "knowledge": "2025-05",
-      "last_updated": "2026-10-17",
-      "limit": {
-        "context": 1048576,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "DeepSeek V4.1 Flash 1017",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-10-17",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "devstral-2512": {
-      "attachment": false,
-      "cost": {
-        "input": 0.4,
-        "output": 2
-      },
-      "description": "リポジトリ作業、ターミナルタスク、ソフトウェア修正向けの Mistral コーディングエージェントモデル",
-      "family": "devstral",
-      "id": "devstral-2512",
-      "knowledge": "2025-12",
-      "last_updated": "2025-12-09",
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Devstral 2",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-12-09",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "devstral-latest": {
-      "attachment": false,
-      "cost": {
-        "input": 0.4,
-        "output": 2
-      },
-      "description": "旧来の統合との互換性維持のために残されたレガシーモデル",
-      "family": "devstral",
-      "id": "devstral-latest",
-      "knowledge": "2025-12",
-      "last_updated": "2025-12-09",
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Devstral 2",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-12-09",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "devstral-medium-latest": {
-      "attachment": false,
-      "cost": {
-        "input": 0.4,
-        "output": 2
-      },
-      "description": "旧来の統合との互換性維持のために残されたレガシーモデル",
-      "family": "devstral",
-      "id": "devstral-medium-latest",
-      "knowledge": "2025-12",
-      "last_updated": "2025-12-02",
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Devstral 2 (latest)",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-12-02",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "glm-5-2": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5.2",
-      "cost": {
-        "cache_read": 0.14,
-        "input": 1.4,
-        "output": 4.4
-      },
-      "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-      "family": "glm",
-      "id": "glm-5-2",
-      "last_updated": "2026-06-13",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5.2",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-06-13",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "labs-devstral-small-2512": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "旧来の統合との互換性維持のために残されたレガシーモデル",
-      "family": "devstral",
-      "id": "labs-devstral-small-2512",
-      "knowledge": "2025-12",
-      "last_updated": "2025-12-09",
-      "limit": {
-        "context": 256000,
-        "output": 256000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Devstral Small 2",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-12-09",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "labs-leanstral-1-5-1": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "自動定理証明と自動形式化に最適化された、更新版のLean 4形式証明エンジニアリングモデル。総パラメータ数119B、アクティブパラメータ数6.5B。",
-      "family": "leanstral",
-      "id": "labs-leanstral-1-5-1",
-      "last_updated": "2026-06-30",
-      "limit": {
-        "context": 262144,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Leanstral 1.5",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-06-30",
       "status": "deprecated",
       "structured_output": true,
       "temperature": true,
@@ -355,8 +103,9 @@
     "magistral-medium-latest": {
       "attachment": true,
       "cost": {
-        "input": 2,
-        "output": 5
+        "cache_read": 0.15,
+        "input": 1.5,
+        "output": 7.5
       },
       "description": "透明性の高い分析、数学、複雑な意思決定向けの Mistral 推論モデル",
       "family": "magistral-medium",
@@ -365,12 +114,13 @@
       "last_updated": "2025-03-20",
       "limit": {
         "context": 262144,
-        "output": 16384
+        "output": 262144
       },
       "modalities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
@@ -390,6 +140,7 @@
       ],
       "release_date": "2025-03-17",
       "status": "deprecated",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -420,6 +171,40 @@
         ]
       },
       "name": "Ministral 3 14B",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-12-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "ministral-14b-latest": {
+      "attachment": true,
+      "canonical_model_id": "mistral/ministral-3-14b-instruct-2512",
+      "cost": {
+        "cache_read": 0.02,
+        "input": 0.2,
+        "output": 0.2
+      },
+      "description": "効率的なローカル展開、指示追従、ツール利用向けのオープン vision-language model",
+      "family": "ministral",
+      "id": "ministral-14b-latest",
+      "last_updated": "2025-12-02",
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ministral 3 14B (latest)",
       "open_weights": true,
       "reasoning": false,
       "release_date": "2025-12-02",
@@ -463,19 +248,19 @@
     },
     "ministral-3b-latest": {
       "attachment": true,
+      "canonical_model_id": "mistral/ministral-3-3b-instruct-2512",
       "cost": {
         "cache_read": 0.01,
         "input": 0.1,
         "output": 0.1
       },
-      "description": "エッジ、低遅延要件、コスト効率重視のワークロード向けのコンパクトな Mistral モデル",
+      "description": "エッジ展開、指示追従、ツール利用向けのコンパクトなオープン vision-language model",
       "family": "ministral",
       "id": "ministral-3b-latest",
-      "knowledge": "2024-10",
-      "last_updated": "2024-10-04",
+      "last_updated": "2025-12-02",
       "limit": {
         "context": 131072,
-        "output": 128000
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -487,10 +272,10 @@
           "text"
         ]
       },
-      "name": "Ministral 3B (latest)",
+      "name": "Ministral 3 3B (latest)",
       "open_weights": true,
       "reasoning": false,
-      "release_date": "2024-10-01",
+      "release_date": "2025-12-02",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -531,19 +316,19 @@
     },
     "ministral-8b-latest": {
       "attachment": true,
+      "canonical_model_id": "mistral/ministral-3-8b-instruct-2512",
       "cost": {
         "cache_read": 0.015,
         "input": 0.15,
         "output": 0.15
       },
-      "description": "エッジ、低遅延要件、コスト効率重視のワークロード向けのコンパクトな Mistral モデル",
+      "description": "エッジ展開、指示追従、ツール利用向けのコンパクトなオープン vision-language model",
       "family": "ministral",
       "id": "ministral-8b-latest",
-      "knowledge": "2024-10",
-      "last_updated": "2024-10-04",
+      "last_updated": "2025-12-02",
       "limit": {
         "context": 262144,
-        "output": 128000
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -555,10 +340,10 @@
           "text"
         ]
       },
-      "name": "Ministral 8B (latest)",
+      "name": "Ministral 3 8B (latest)",
       "open_weights": true,
       "reasoning": false,
-      "release_date": "2024-10-01",
+      "release_date": "2025-12-02",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -566,6 +351,7 @@
     "mistral-embed": {
       "attachment": false,
       "cost": {
+        "cache_read": 0.01,
         "input": 0.1,
         "output": 0
       },
@@ -593,8 +379,53 @@
       "tool_call": false,
       "type": "embedding"
     },
+    "mistral-large": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-large-4",
+      "cost": {
+        "cache_read": 0.07,
+        "input": 0.7,
+        "output": 2.1
+      },
+      "description": "推論、コーディング、エージェント型業務向けのMistralの1Tパラメータ・マルチモーダルMoE",
+      "family": "mistral-large",
+      "id": "mistral-large",
+      "last_updated": "2026-10-05",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Large 4",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-10-05",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "mistral-large-2512": {
       "attachment": true,
+      "canonical_model_id": "mistral/mistral-large-2512",
       "cost": {
         "cache_read": 0.05,
         "input": 0.5,
@@ -603,7 +434,7 @@
       "description": "エンタープライズエージェント、コーディング、多言語推論向けの Mistral 最大規模汎用モデル",
       "family": "mistral-large",
       "id": "mistral-large-2512",
-      "knowledge": "2024-11",
+      "knowledge": "2023-10",
       "last_updated": "2025-12-02",
       "limit": {
         "context": 262144,
@@ -622,7 +453,8 @@
       "name": "Mistral Large 3",
       "open_weights": true,
       "reasoning": false,
-      "release_date": "2024-11-01",
+      "release_date": "2025-12-02",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -638,7 +470,7 @@
       "description": "推論、コーディング、エージェント型業務向けのMistralの1Tパラメータ・マルチモーダルMoE",
       "family": "mistral-large",
       "id": "mistral-large-4",
-      "last_updated": "2026-10-06",
+      "last_updated": "2026-10-05",
       "limit": {
         "context": 1048576,
         "output": 262144
@@ -654,7 +486,7 @@
         ]
       },
       "name": "Mistral Large 4",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -666,13 +498,12 @@
           ]
         }
       ],
-      "release_date": "2026-10-06",
-      "status": "beta",
+      "release_date": "2026-10-05",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
-    "mistral-large-4-0-8": {
+    "mistral-large-4-0": {
       "attachment": true,
       "canonical_model_id": "mistral/mistral-large-4",
       "cost": {
@@ -682,8 +513,8 @@
       },
       "description": "推論、コーディング、エージェント型業務向けのMistralの1Tパラメータ・マルチモーダルMoE",
       "family": "mistral-large",
-      "id": "mistral-large-4-0-8",
-      "last_updated": "2026-10-06",
+      "id": "mistral-large-4-0",
+      "last_updated": "2026-10-05",
       "limit": {
         "context": 1048576,
         "output": 262144
@@ -698,8 +529,8 @@
           "text"
         ]
       },
-      "name": "Mistral Large 4.0.8",
-      "open_weights": false,
+      "name": "Mistral Large 4",
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -711,8 +542,7 @@
           ]
         }
       ],
-      "release_date": "2026-10-06",
-      "status": "beta",
+      "release_date": "2026-10-05",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -728,7 +558,7 @@
       "description": "推論、コーディング、エージェント型業務向けのMistralの1Tパラメータ・マルチモーダルMoE",
       "family": "mistral-large",
       "id": "mistral-large-latest",
-      "last_updated": "2026-10-06",
+      "last_updated": "2026-10-05",
       "limit": {
         "context": 1048576,
         "output": 262144
@@ -744,7 +574,7 @@
         ]
       },
       "name": "Mistral Large (latest)",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -756,73 +586,8 @@
           ]
         }
       ],
-      "release_date": "2026-10-06",
-      "status": "beta",
+      "release_date": "2026-10-05",
       "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "mistral-medium-2505": {
-      "attachment": true,
-      "cost": {
-        "input": 0.4,
-        "output": 2
-      },
-      "description": "多言語チャット、推論、ツール支援ワークフロー向けの Mistral モデル",
-      "family": "mistral-medium",
-      "id": "mistral-medium-2505",
-      "knowledge": "2025-05",
-      "last_updated": "2025-05-07",
-      "limit": {
-        "context": 131072,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Mistral Medium 3",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-05-07",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "mistral-medium-2508": {
-      "attachment": true,
-      "cost": {
-        "input": 0.4,
-        "output": 2
-      },
-      "description": "多言語チャット、推論、ツール支援ワークフロー向けの Mistral モデル",
-      "family": "mistral-medium",
-      "id": "mistral-medium-2508",
-      "knowledge": "2025-05",
-      "last_updated": "2025-08-12",
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Mistral Medium 3.1",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-08-12",
-      "status": "deprecated",
       "temperature": true,
       "tool_call": true
     },
@@ -836,7 +601,7 @@
       "description": "エンタープライズアシスタント、多言語業務、ツール利用向けのバランス型 Mistral モデル",
       "family": "mistral-medium",
       "id": "mistral-medium-2604",
-      "last_updated": "2026-04-29",
+      "last_updated": "2026-04-28",
       "limit": {
         "context": 262144,
         "output": 262144
@@ -863,7 +628,52 @@
           ]
         }
       ],
-      "release_date": "2026-04-29",
+      "release_date": "2026-04-28",
+      "status": "deprecated",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistral-medium-3-5": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-medium-latest",
+      "cost": {
+        "cache_read": 0.15,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "description": "エンタープライズアシスタント、多言語業務、ツール利用向けのバランス型 Mistral モデル",
+      "family": "mistral-medium",
+      "id": "mistral-medium-3-5",
+      "last_updated": "2026-04-28",
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Medium 3.5",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-04-28",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -879,7 +689,7 @@
       "description": "エンタープライズアシスタント、多言語業務、ツール利用向けのバランス型 Mistral モデル",
       "family": "mistral-medium",
       "id": "mistral-medium-latest",
-      "last_updated": "2026-04-29",
+      "last_updated": "2026-04-28",
       "limit": {
         "context": 262144,
         "output": 262144
@@ -906,7 +716,8 @@
           ]
         }
       ],
-      "release_date": "2026-04-29",
+      "release_date": "2026-04-28",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -914,6 +725,7 @@
     "mistral-moderation-2603": {
       "attachment": false,
       "description": "Moderation classifier for text and conversations with jailbreak detection and multilingual coverage",
+      "family": "mistral-moderation",
       "id": "mistral-moderation-2603",
       "last_updated": "2026-03-01",
       "limit": {
@@ -938,6 +750,7 @@
     "mistral-ocr-2512": {
       "attachment": true,
       "description": "Document OCR model that extracts interleaved text and images from documents",
+      "family": "mistral-ocr",
       "id": "mistral-ocr-2512",
       "last_updated": "2025-12-18",
       "limit": {
@@ -965,6 +778,7 @@
     "mistral-ocr-4-1": {
       "attachment": true,
       "description": "Document OCR model with paragraph-level bounding boxes, block labels, and confidence scores",
+      "family": "mistral-ocr",
       "id": "mistral-ocr-4-1",
       "last_updated": "2026-07-16",
       "limit": {
@@ -988,38 +802,6 @@
       "release_date": "2026-07-16",
       "temperature": false,
       "tool_call": false
-    },
-    "mistral-small-2506": {
-      "attachment": true,
-      "cost": {
-        "input": 0.1,
-        "output": 0.3
-      },
-      "description": "高速なチャット、抽出、本番アシスタント向けの効率的な Mistral モデル",
-      "family": "mistral-small",
-      "id": "mistral-small-2506",
-      "knowledge": "2025-03",
-      "last_updated": "2025-06-20",
-      "limit": {
-        "context": 128000,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Mistral Small 3.2",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-06-20",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
     },
     "mistral-small-2603": {
       "attachment": true,
@@ -1107,73 +889,10 @@
       "temperature": true,
       "tool_call": true
     },
-    "open-mistral-nemo": {
-      "attachment": false,
-      "cost": {
-        "input": 0.15,
-        "output": 0.15
-      },
-      "description": "旧来の統合との互換性維持のために残されたレガシーモデル",
-      "family": "mistral-nemo",
-      "id": "open-mistral-nemo",
-      "knowledge": "2024-07",
-      "last_updated": "2024-07-01",
-      "limit": {
-        "context": 128000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Open Mistral Nemo",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-07-01",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "pixtral-12b": {
-      "attachment": true,
-      "cost": {
-        "input": 0.15,
-        "output": 0.15
-      },
-      "description": "画像理解とマルチモーダルチャット向けの Mistral 視覚言語モデル",
-      "family": "pixtral",
-      "id": "pixtral-12b",
-      "knowledge": "2024-09",
-      "last_updated": "2024-09-01",
-      "limit": {
-        "context": 128000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Pixtral 12B",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-09-01",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "voxtral-mini-latest": {
       "attachment": true,
       "description": "正確な音声書き起こしと字幕ワークフロー向けの音声認識モデル",
-      "family": "voxtral",
+      "family": "voxtral-transcribe",
       "id": "voxtral-mini-latest",
       "last_updated": "2026-02-04",
       "limit": {
@@ -1192,14 +911,41 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-02-04",
+      "status": "deprecated",
       "temperature": false,
       "tool_call": false,
       "type": "transcription"
     },
+    "voxtral-mini-transcribe-3-0": {
+      "attachment": true,
+      "description": "Speech-to-text model with transcription, diarization and timestamps at a low price point",
+      "family": "voxtral-transcribe",
+      "id": "voxtral-mini-transcribe-3-0",
+      "last_updated": "2026-10-20",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Mini Transcribe 3",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-10-20",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
+    },
     "voxtral-mini-transcribe-realtime-2602": {
       "attachment": true,
       "description": "Low-latency streaming speech-to-text model for live transcription and voice agents",
-      "family": "voxtral",
+      "family": "voxtral-transcribe",
       "id": "voxtral-mini-transcribe-realtime-2602",
       "last_updated": "2026-02-04",
       "limit": {
@@ -1218,13 +964,66 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2026-02-04",
+      "status": "deprecated",
+      "temperature": false,
+      "tool_call": false
+    },
+    "voxtral-mini-transcribe-realtime-3-0": {
+      "attachment": true,
+      "description": "Low-latency streaming speech-to-text model with turn detection for voice agents",
+      "family": "voxtral-transcribe",
+      "id": "voxtral-mini-transcribe-realtime-3-0",
+      "last_updated": "2026-10-20",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Mini Transcribe Realtime 3",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-10-20",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
+    },
+    "voxtral-mini-tts-3-0": {
+      "attachment": false,
+      "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
+      "family": "voxtral-tts",
+      "id": "voxtral-mini-tts-3-0",
+      "last_updated": "2026-10-20",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Voxtral TTS 3",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-10-20",
+      "status": "beta",
       "temperature": false,
       "tool_call": false
     },
     "voxtral-mini-tts-latest": {
       "attachment": false,
       "description": "ゼロショット音声クローニングに対応した多言語テキスト読み上げモデル",
-      "family": "voxtral",
+      "family": "voxtral-tts",
       "id": "voxtral-mini-tts-latest",
       "last_updated": "2026-03-23",
       "limit": {
@@ -1243,6 +1042,7 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2026-03-23",
+      "status": "deprecated",
       "temperature": false,
       "tool_call": false,
       "type": "speech"
@@ -1251,10 +1051,10 @@
       "attachment": true,
       "cost": {
         "input": 0.1,
-        "output": 0.4
+        "output": 0.3
       },
       "description": "音声理解とツール利用向けにネイティブ音声入力を備えた指示追従モデル",
-      "family": "voxtral",
+      "family": "voxtral-small",
       "id": "voxtral-small-2507",
       "last_updated": "2025-07-15",
       "limit": {
@@ -1283,10 +1083,10 @@
       "attachment": true,
       "cost": {
         "input": 0.1,
-        "output": 0.4
+        "output": 0.3
       },
       "description": "音声理解とツール利用向けにネイティブ音声入力を備えた指示追従モデル",
-      "family": "voxtral",
+      "family": "voxtral-small",
       "id": "voxtral-small-latest",
       "last_updated": "2025-07-15",
       "limit": {
@@ -1311,135 +1111,31 @@
       "temperature": true,
       "tool_call": true
     },
-    "zai-glm-5-2": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5.2",
-      "cost": {
-        "cache_read": 0.14,
-        "input": 1.4,
-        "output": 4.4
-      },
-      "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-      "family": "glm",
-      "id": "zai-glm-5-2",
-      "last_updated": "2026-06-13",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5.2",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-06-13",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "zai-glm-5-3": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5.3",
-      "cost": {
-        "cache_read": 0.14,
-        "input": 1.4,
-        "output": 4.4
-      },
-      "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
-      "family": "glm",
-      "id": "zai-glm-5-3",
-      "last_updated": "2026-08-14",
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5.3",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-08-14",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "zai-glm-5-3-flash": {
+    "voxtral-small-transcribe-3-0": {
       "attachment": true,
-      "canonical_model_id": "zhipuai/glm-5.3-flash",
-      "cost": {
-        "cache_read": 0.03,
-        "input": 0.15,
-        "output": 0.5
-      },
-      "description": "効率的なコーディングと長期エージェントタスク向けのネイティブマルチモーダル GLM モデル",
-      "family": "glm-flash",
-      "id": "zai-glm-5-3-flash",
-      "last_updated": "2026-08-26",
+      "description": "Mistral's flagship speech-to-text model for transcription, diarization and timestamps",
+      "family": "voxtral-transcribe",
+      "id": "voxtral-small-transcribe-3-0",
+      "last_updated": "2026-10-20",
       "limit": {
-        "context": 1048576,
-        "output": 131072
+        "context": 0,
+        "output": 0
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
-          "video",
-          "pdf"
+          "audio"
         ],
         "output": [
           "text"
         ]
       },
-      "name": "GLM-5.3-Flash",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-08-26",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
+      "name": "Voxtral Small Transcribe 3",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-10-20",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
     }
   },
   "name": "Mistral",

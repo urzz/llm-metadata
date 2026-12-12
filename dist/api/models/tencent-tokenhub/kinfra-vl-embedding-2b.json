@@ -1,0 +1,27 @@
+{
+  "attachment": true,
+  "description": "Lightweight Tencent multimodal embedding model for text, image, and video input, producing 2,048-dimensional vectors for fast multimodal and video retrieval",
+  "family": "kinfra-embedding",
+  "id": "kinfra-vl-embedding-2b",
+  "last_updated": "2026-07",
+  "limit": {
+    "context": 32768,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "name": "Kinfra VL Embedding 2B",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-07",
+  "temperature": false,
+  "tool_call": false
+}

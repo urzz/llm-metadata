@@ -29,9 +29,8 @@
     ]
   },
   "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-  "family": "qwen",
+  "family": "qwen-vl-plus",
   "id": "qwen3-vl-plus",
-  "knowledge": "2025-04",
   "last_updated": "2025-09-23",
   "limit": {
     "context": 262144,
@@ -59,6 +58,7 @@
     }
   ],
   "release_date": "2025-09-23",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

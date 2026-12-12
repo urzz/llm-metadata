@@ -25,7 +25,7 @@
     ]
   },
   "description": "Efficient Qwen model for fast chat, extraction, and high-volume workloads",
-  "family": "qwen",
+  "family": "qwen-flash",
   "id": "qwen-flash",
   "knowledge": "2024-04",
   "last_updated": "2025-07-28",
@@ -53,6 +53,7 @@
     }
   ],
   "release_date": "2025-07-28",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

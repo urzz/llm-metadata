@@ -1,5 +1,8 @@
 {
   "api": "https://api.arcee.ai/api/v1",
+  "billing": {
+    "owner": "arcee-ai"
+  },
   "doc": "https://docs.arcee.ai",
   "env": [
     "ARCEE_API_KEY"
@@ -17,7 +20,7 @@
         "output": 0.8
       },
       "description": "针对推理优化的 398B MoE 智能体模型，支持扩展思考，面向长程与多轮工具调用",
-      "family": "trinity",
+      "family": "trinity-large",
       "id": "trinity-large-thinking",
       "interleaved": {
         "field": "reasoning_content"

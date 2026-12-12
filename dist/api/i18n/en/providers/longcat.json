@@ -1,5 +1,8 @@
 {
   "api": "https://api.longcat.chat/openai",
+  "billing": {
+    "owner": "meituan"
+  },
   "doc": "https://longcat.chat/platform/docs/",
   "env": [
     "LONGCAT_API_KEY"
@@ -47,21 +50,21 @@
       "temperature": false,
       "tool_call": true
     },
-    "LongCat-2.5-Preview": {
+    "LongCat-2.5": {
       "attachment": true,
-      "canonical_model_id": "meituan/longcat-2.5-preview",
+      "canonical_model_id": "meituan/longcat-2.5",
       "cost": {
         "cache_read": 0.006,
         "input": 0.3,
         "output": 1.2
       },
-      "description": "Meituan's multimodal reasoning model for coding and agent tasks, with image understanding and a 1M-token context window",
+      "description": "Meituan's multimodal reasoning model for long-horizon coding and agent tasks, with visual understanding and a 1M-token context window",
       "family": "longcat",
-      "id": "LongCat-2.5-Preview",
+      "id": "LongCat-2.5",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-09-25",
+      "last_updated": "2026-11-02",
       "limit": {
         "context": 1048576,
         "output": 262144
@@ -69,21 +72,22 @@
       "modalities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
-      "name": "LongCat-2.5-Preview",
-      "open_weights": false,
+      "name": "LongCat-2.5",
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "toggle"
         }
       ],
-      "release_date": "2026-09-25",
+      "release_date": "2026-11-02",
       "temperature": false,
       "tool_call": true
     }

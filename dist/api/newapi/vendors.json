@@ -15,12 +15,6 @@
     {
       "description": "",
       "icon": "Qwen.Color",
-      "name": "Alibaba Coding Plan",
-      "status": 1
-    },
-    {
-      "description": "",
-      "icon": "Qwen.Color",
       "name": "Alibaba Token Plan",
       "status": 1
     },
@@ -64,6 +58,12 @@
       "description": "",
       "icon": "Inception",
       "name": "Inception",
+      "status": 1
+    },
+    {
+      "description": "",
+      "icon": "Kimi.Color",
+      "name": "Kimi For Coding (kimi.ai)",
       "status": 1
     },
     {
@@ -153,6 +153,12 @@
     {
       "description": "",
       "icon": "Stepfun",
+      "name": "StepFun (China)",
+      "status": 1
+    },
+    {
+      "description": "",
+      "icon": "Stepfun",
       "name": "StepFun (Global)",
       "status": 1
     },
@@ -207,7 +213,7 @@
     {
       "description": "",
       "icon": "XAI",
-      "name": "xAI",
+      "name": "SpaceXSI",
       "status": 1
     },
     {

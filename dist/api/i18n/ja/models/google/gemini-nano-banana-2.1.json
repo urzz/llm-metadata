@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Image model for prompt-driven generation, multi-turn editing, and visual design workflows",
-  "family": "gemini-flash",
+  "family": "nano-banana",
   "id": "gemini-nano-banana-2.1",
   "last_updated": "2026-10-06",
   "limit": {
@@ -12,7 +12,8 @@
     "input": [
       "text",
       "image",
-      "video"
+      "video",
+      "pdf"
     ],
     "output": [
       "text",

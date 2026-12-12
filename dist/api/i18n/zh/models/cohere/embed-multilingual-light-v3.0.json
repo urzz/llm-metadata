@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Smaller, faster multilingual embedding model",
-  "family": "cohere-embed",
+  "family": "cohere-embed-light",
   "id": "embed-multilingual-light-v3.0",
   "last_updated": "2023-11-02",
   "limit": {

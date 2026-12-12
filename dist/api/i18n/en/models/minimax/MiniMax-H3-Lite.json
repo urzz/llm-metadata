@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Lower-cost MiniMax H3 video tier for creative exploration and batch generation, with multimodal references",
-  "family": "minimax",
+  "family": "minimax-h-lite",
   "id": "MiniMax-H3-Lite",
   "last_updated": "2026-07-31",
   "limit": {

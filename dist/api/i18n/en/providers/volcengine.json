@@ -1,6 +1,7 @@
 {
   "api": "https://ark.cn-beijing.volces.com/api/v3",
   "billing": {
+    "owner": "bytedance-seed",
     "priority": 20
   },
   "currency": "CNY",
@@ -12,43 +13,15 @@
   "id": "volcengine",
   "lobeIcon": "Doubao.Color",
   "models": {
-    "doubao-seed-1-6-251015": {
+    "doubao-embedding-vision-251215": {
       "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-1-6",
-      "cost": {
-        "cache_read": 0.16,
-        "currency": "CNY",
-        "input": 0.8,
-        "output": 8,
-        "tiers": [
-          {
-            "input": 1.2,
-            "output": 16,
-            "tier": {
-              "size": 32000,
-              "type": "context"
-            }
-          },
-          {
-            "input": 2.4,
-            "output": 24,
-            "tier": {
-              "size": 128000,
-              "type": "context"
-            }
-          }
-        ]
-      },
-      "description": "ByteDance Seed model for long-context reasoning, instruction following, and tool-assisted tasks",
-      "family": "seed",
-      "id": "doubao-seed-1-6-251015",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2025-10-15",
+      "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
+      "family": "seed-embedding",
+      "id": "doubao-embedding-vision-251215",
+      "last_updated": "2025-12-15",
       "limit": {
-        "context": 256000,
-        "output": 64000
+        "context": 131072,
+        "output": 0
       },
       "modalities": {
         "input": [
@@ -57,295 +30,15 @@
           "video"
         ],
         "output": [
-          "text"
+          "embedding"
         ]
       },
-      "name": "Seed 1.6",
+      "name": "Doubao Embedding Vision",
       "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-10-15",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "doubao-seed-1-6-flash-250828": {
-      "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-1-6-flash",
-      "cost": {
-        "cache_read": 0.03,
-        "currency": "CNY",
-        "input": 0.15,
-        "output": 1.5,
-        "tiers": [
-          {
-            "input": 0.3,
-            "output": 3,
-            "tier": {
-              "size": 32000,
-              "type": "context"
-            }
-          },
-          {
-            "input": 0.6,
-            "output": 6,
-            "tier": {
-              "size": 128000,
-              "type": "context"
-            }
-          }
-        ]
-      },
-      "description": "Low-latency ByteDance Seed model for high-throughput chat, extraction, and lightweight tool use",
-      "family": "seed",
-      "id": "doubao-seed-1-6-flash-250828",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2025-08-28",
-      "limit": {
-        "context": 256000,
-        "output": 32000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 1.6 Flash",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-08-28",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "doubao-seed-1-6-vision-250815": {
-      "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-1-6-vision",
-      "cost": {
-        "cache_read": 0.16,
-        "currency": "CNY",
-        "input": 0.8,
-        "output": 8,
-        "tiers": [
-          {
-            "input": 1.2,
-            "output": 16,
-            "tier": {
-              "size": 32000,
-              "type": "context"
-            }
-          },
-          {
-            "input": 2.4,
-            "output": 24,
-            "tier": {
-              "size": 128000,
-              "type": "context"
-            }
-          }
-        ]
-      },
-      "description": "ByteDance Seed multimodal model for image understanding, visual reasoning, and tool-assisted tasks",
-      "family": "seed",
-      "id": "doubao-seed-1-6-vision-250815",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2025-08-15",
-      "limit": {
-        "context": 256000,
-        "output": 32000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 1.6 Vision",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-08-15",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "doubao-seed-1-8-251228": {
-      "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-1-8",
-      "cost": {
-        "cache_read": 0.16,
-        "currency": "CNY",
-        "input": 0.8,
-        "output": 8,
-        "tiers": [
-          {
-            "input": 1.2,
-            "output": 16,
-            "tier": {
-              "size": 32000,
-              "type": "context"
-            }
-          },
-          {
-            "input": 2.4,
-            "output": 24,
-            "tier": {
-              "size": 128000,
-              "type": "context"
-            }
-          }
-        ]
-      },
-      "description": "ByteDance Seed model for multimodal reasoning, long-context analysis, and agent workflows",
-      "family": "seed",
-      "id": "doubao-seed-1-8-251228",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2025-12-28",
-      "limit": {
-        "context": 256000,
-        "output": 64000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 1.8",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2025-12-28",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "doubao-seed-2-0-code-preview-260215": {
-      "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-2.0-code",
-      "cost": {
-        "cache_read": 0.64,
-        "currency": "CNY",
-        "input": 3.2,
-        "output": 16,
-        "tiers": [
-          {
-            "input": 4.8,
-            "output": 24,
-            "tier": {
-              "size": 32000,
-              "type": "context"
-            }
-          },
-          {
-            "input": 9.6,
-            "output": 48,
-            "tier": {
-              "size": 128000,
-              "type": "context"
-            }
-          }
-        ]
-      },
-      "description": "ByteDance Seed coding model for multimodal software engineering and long-running agents",
-      "family": "seed",
-      "id": "doubao-seed-2-0-code-preview-260215",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2026-02-14",
-      "limit": {
-        "context": 262144,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 2.0 Code",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-02-14",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
+      "reasoning": false,
+      "release_date": "2024-12-15",
+      "temperature": false,
+      "tool_call": false
     },
     "doubao-seed-2-0-lite-260428": {
       "attachment": true,
@@ -375,21 +68,24 @@
         ]
       },
       "description": "Cost-efficient ByteDance Seed 2.0 model for production chat, analysis, and structured generation",
-      "family": "seed",
+      "family": "seed-lite",
       "id": "doubao-seed-2-0-lite-260428",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
+        "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "audio",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -403,12 +99,9 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
-            "high",
-            "xhigh",
-            "max"
+            "high"
           ]
         }
       ],
@@ -445,21 +138,24 @@
         ]
       },
       "description": "Lightweight ByteDance Seed 2.0 model for low-latency multimodal reasoning and high-volume tasks",
-      "family": "seed",
+      "family": "seed-mini",
       "id": "doubao-seed-2-0-mini-260428",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
+        "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "audio",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -473,12 +169,9 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
-            "high",
-            "xhigh",
-            "max"
+            "high"
           ]
         }
       ],
@@ -515,21 +208,23 @@
         ]
       },
       "description": "Flagship ByteDance Seed 2.0 model for complex multimodal reasoning and long-horizon agent workflows",
-      "family": "seed",
+      "family": "seed-pro",
       "id": "doubao-seed-2-0-pro-260215",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
-        "output": 128000
+        "context": 262144,
+        "input": 229376,
+        "output": 131072
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -543,12 +238,9 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
-            "high",
-            "xhigh",
-            "max"
+            "high"
           ]
         }
       ],
@@ -556,6 +248,58 @@
       "status": "deprecated",
       "structured_output": true,
       "temperature": false,
+      "tool_call": true
+    },
+    "doubao-seed-2-1-lite-260915": {
+      "attachment": true,
+      "canonical_model_id": "bytedance-seed/seed-2.1-lite",
+      "cost": {
+        "cache_read": 0.02395,
+        "input": 0.11977,
+        "input_audio": 1.7966,
+        "output": 0.40423
+      },
+      "description": "Omnimodal ByteDance Seed 2.1 model with native text, vision, and audio understanding, 1M context, and improved coding and agent task completion",
+      "family": "seed-lite",
+      "id": "doubao-seed-2-1-lite-260915",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-09-15",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed 2.1 Lite",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-09-15",
+      "structured_output": true,
+      "temperature": true,
       "tool_call": true
     },
     "doubao-seed-2-1-pro-260628": {
@@ -568,21 +312,23 @@
         "output": 30
       },
       "description": "Flagship ByteDance Seed 2.1 model for complex multimodal reasoning, coding, and agents",
-      "family": "seed",
+      "family": "seed-pro",
       "id": "doubao-seed-2-1-pro-260628",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 262144,
+        "input": 262144,
+        "output": 262144
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -596,12 +342,59 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
-            "high",
-            "xhigh",
-            "max"
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-06-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "doubao-seed-2-1-pro-260915": {
+      "attachment": true,
+      "canonical_model_id": "bytedance-seed/seed-2.1-pro",
+      "cost": {
+        "cache_read": 0.17966,
+        "input": 0.8983,
+        "output": 4.49149
+      },
+      "description": "Flagship ByteDance Seed 2.1 model for complex multimodal reasoning, coding, and agents",
+      "family": "seed-pro",
+      "id": "doubao-seed-2-1-pro-260915",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-06-23",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed 2.1 Pro",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
           ]
         }
       ],
@@ -620,21 +413,22 @@
         "output": 15
       },
       "description": "Faster ByteDance Seed 2.1 model for multimodal reasoning and latency-sensitive agent workflows",
-      "family": "seed",
+      "family": "seed-turbo",
       "id": "doubao-seed-2-1-turbo-260628",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 262144,
+        "output": 262144
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -648,12 +442,9 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
-            "high",
-            "xhigh",
-            "max"
+            "high"
           ]
         }
       ],
@@ -689,14 +480,16 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 131072,
+        "input": 131072,
+        "output": 32768
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -707,13 +500,11 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
-            "minimal",
+            "none",
             "low",
+            "medium",
             "high"
           ]
         }
@@ -740,14 +531,16 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -761,12 +554,9 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
-            "high",
-            "xhigh",
-            "max"
+            "high"
           ]
         }
       ],
@@ -775,10 +565,44 @@
       "temperature": true,
       "tool_call": true
     },
+    "doubao-seed-translation-250915": {
+      "attachment": false,
+      "canonical_model_id": "bytedance-seed/seed-translation",
+      "cost": {
+        "input": 0.17989,
+        "output": 0.53966
+      },
+      "description": "ByteDance Seed 7B multilingual translation model covering 28 languages, with 4K context",
+      "family": "seed-translation",
+      "id": "doubao-seed-translation-250915",
+      "last_updated": "2025-09-15",
+      "limit": {
+        "context": 4000,
+        "input": 1000,
+        "output": 3000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed Translation",
+      "open_weights": false,
+      "provider": {
+        "npm": "@ai-sdk/openai"
+      },
+      "reasoning": false,
+      "release_date": "2025-09-15",
+      "temperature": true,
+      "tool_call": false
+    },
     "doubao-seedance-2-0-260128": {
       "attachment": true,
       "description": "ByteDance unified multimodal audio-video model supporting text, image, video and audio references, editing, extension and synchronized stereo sound.",
-      "family": "seed",
+      "family": "seedance",
       "id": "doubao-seedance-2-0-260128",
       "last_updated": "2026-10-04",
       "limit": {
@@ -807,7 +631,7 @@
     "doubao-seedance-2-0-fast-260128": {
       "attachment": true,
       "description": "Faster, lower-cost Seedance 2.0 variant for text, image, video and audio references with synchronized sound.",
-      "family": "seed",
+      "family": "seedance",
       "id": "doubao-seedance-2-0-fast-260128",
       "last_updated": "2026-02-12",
       "limit": {
@@ -836,7 +660,7 @@
     "doubao-seedance-2-0-mini-260615": {
       "attachment": true,
       "description": "Lower-cost, faster Seedance 2.0 audio-video model at 480p and 720p",
-      "family": "seed",
+      "family": "seedance-mini",
       "id": "doubao-seedance-2-0-mini-260615",
       "last_updated": "2026-06-15",
       "limit": {
@@ -864,7 +688,7 @@
     "doubao-seedance-2-5-260628": {
       "attachment": true,
       "description": "ByteDance multimodal audio-video model with up to 30-second single-pass generation, multi-round extension, reference inputs and timestamp-level editing.",
-      "family": "seed",
+      "family": "seedance",
       "id": "doubao-seedance-2-5-260628",
       "last_updated": "2026-10-04",
       "limit": {
@@ -887,6 +711,35 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-07-31",
+      "temperature": false,
+      "tool_call": false
+    },
+    "doubao-seedance-2-5-flash-261115": {
+      "attachment": true,
+      "description": "Faster, lower-cost Seedance 2.5 variant for up to 30-second video generation, editing and extension from text, image, video and audio references.",
+      "family": "seedance-flash",
+      "id": "doubao-seedance-2-5-flash-261115",
+      "last_updated": "2026-11-12",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video",
+          "audio"
+        ]
+      },
+      "name": "Seedance 2.5 Flash",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-11-12",
       "temperature": false,
       "tool_call": false
     }

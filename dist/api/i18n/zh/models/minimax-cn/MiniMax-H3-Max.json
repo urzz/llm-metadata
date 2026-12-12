@@ -1,12 +1,7 @@
 {
   "attachment": true,
-  "cost": {
-    "currency": "CNY",
-    "per_second_480p": 0.33,
-    "per_second_768p": 0.5
-  },
-  "description": "由 fal.ai 基于 MiniMax H3 后训练的版本，面向最高 768P 的极速视频生成",
-  "family": "minimax",
+  "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p and 768p",
+  "family": "minimax-h-max",
   "id": "MiniMax-H3-Max",
   "last_updated": "2026-08-26",
   "limit": {
@@ -24,7 +19,7 @@
       "video"
     ]
   },
-  "name": "MiniMax-H3-Max",
+  "name": "MiniMax H3 Max",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2026-08-26",

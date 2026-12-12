@@ -1,11 +1,7 @@
 {
   "attachment": true,
-  "cost": {
-    "per_second_2k": 0.13,
-    "per_second_768p": 0.08
-  },
-  "description": "最大 2K の text-to-video、image-to-video、マルチモーダル参照からの動画生成に対応したオープンな汎用 MiniMax 動画モデル",
-  "family": "minimax",
+  "description": "MiniMax general-purpose video model with multimodal references and synchronized stereo audio. Open H3-Base checkpoints; Context-IR and 2K regeneration are not included in the initial weights release.",
+  "family": "minimax-h",
   "id": "MiniMax-H3",
   "last_updated": "2026-10-04",
   "limit": {
@@ -20,10 +16,11 @@
       "audio"
     ],
     "output": [
-      "video"
+      "video",
+      "audio"
     ]
   },
-  "name": "MiniMax-H3",
+  "name": "MiniMax H3",
   "open_weights": true,
   "reasoning": false,
   "release_date": "2026-07-31",

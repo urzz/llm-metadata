@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "MiniMax text-to-image and image-editing model",
-  "family": "minimax",
+  "family": "minimax-h-image",
   "id": "MiniMax-H3-Image",
   "last_updated": "2026-11-10",
   "limit": {

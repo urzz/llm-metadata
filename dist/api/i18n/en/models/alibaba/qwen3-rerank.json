@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Multilingual Qwen3-based text reranking model for retrieval and RAG, supporting more than 100 languages",
+  "family": "qwen-reranker",
+  "id": "qwen3-rerank",
+  "last_updated": "2026-01-27",
+  "limit": {
+    "context": 32768,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "reranking"
+    ]
+  },
+  "name": "Qwen3 Rerank",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-01-27",
+  "temperature": false,
+  "tool_call": false
+}

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Realtime speech-to-speech model for voice agents and customer support",
-  "family": "gpt",
+  "family": "gpt-realtime",
   "id": "gpt-realtime-1.5",
   "knowledge": "2024-09-30",
   "last_updated": "2026-02-23",

@@ -1,6 +1,7 @@
 {
   "attachment": true,
   "description": "Document OCR model with paragraph-level bounding boxes, block labels, and confidence scores",
+  "family": "mistral-ocr",
   "id": "mistral-ocr-4-1",
   "last_updated": "2026-07-16",
   "limit": {

@@ -6,7 +6,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
       "icon": "lb:qwen-color",
       "id": "alibaba",
-      "modelCount": 88,
+      "modelCount": 97,
       "name": "Alibaba",
       "status": 1
     },
@@ -16,7 +16,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
       "icon": "lb:qwen-color",
       "id": "alibaba-cn",
-      "modelCount": 83,
+      "modelCount": 73,
       "name": "Alibaba (China)",
       "status": 1
     },
@@ -26,7 +26,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "icon": "lb:qwen-color",
       "id": "alibaba-coding-plan",
-      "modelCount": 6,
+      "modelCount": 3,
       "name": "Alibaba Coding Plan",
       "status": 1
     },
@@ -36,27 +36,27 @@
       "doc": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "icon": "lb:qwen-color",
       "id": "alibaba-coding-plan-cn",
-      "modelCount": 6,
+      "modelCount": 3,
       "name": "Alibaba Coding Plan (China)",
       "status": 1
     },
     {
-      "api": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "api": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1",
       "description": "",
       "doc": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
       "icon": "lb:qwen-color",
       "id": "alibaba-token-plan",
-      "modelCount": 17,
+      "modelCount": 21,
       "name": "Alibaba Token Plan",
       "status": 1
     },
     {
-      "api": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "api": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
       "description": "",
       "doc": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
       "icon": "lb:qwen-color",
       "id": "alibaba-token-plan-cn",
-      "modelCount": 17,
+      "modelCount": 21,
       "name": "Alibaba Token Plan (China)",
       "status": 1
     },
@@ -66,7 +66,7 @@
       "doc": "https://docs.anthropic.com/en/docs/about-claude/models",
       "icon": "lb:claude-color",
       "id": "anthropic",
-      "modelCount": 18,
+      "modelCount": 16,
       "name": "Anthropic",
       "status": 1
     },
@@ -96,7 +96,7 @@
       "doc": "https://docs.cohere.com/docs/models",
       "icon": "lb:cohere-color",
       "id": "cohere",
-      "modelCount": 31,
+      "modelCount": 37,
       "name": "Cohere",
       "status": 1
     },
@@ -106,7 +106,7 @@
       "doc": "https://api-docs.deepseek.com/quick_start/pricing",
       "icon": "lb:deepseek-color",
       "id": "deepseek",
-      "modelCount": 4,
+      "modelCount": 6,
       "name": "DeepSeek",
       "status": 1
     },
@@ -116,7 +116,7 @@
       "doc": "https://ai.google.dev/gemini-api/docs/models",
       "icon": "lb:gemini-color",
       "id": "google",
-      "modelCount": 54,
+      "modelCount": 57,
       "name": "Google",
       "status": 1
     },
@@ -128,6 +128,26 @@
       "id": "inception",
       "modelCount": 5,
       "name": "Inception",
+      "status": 1
+    },
+    {
+      "api": "https://api.kimi.com/coding/v1",
+      "description": "",
+      "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+      "icon": "lb:kimi-color",
+      "id": "kimi-code-plan-cn",
+      "modelCount": 6,
+      "name": "Kimi For Coding (kimi.com)",
+      "status": 1
+    },
+    {
+      "api": "https://api.kimi.ai/coding/v1",
+      "description": "",
+      "doc": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+      "icon": "lb:kimi-color",
+      "id": "kimi-code-plan-global",
+      "modelCount": 6,
+      "name": "Kimi For Coding (kimi.ai)",
       "status": 1
     },
     {
@@ -146,7 +166,7 @@
       "doc": "https://dev.meta.ai/docs",
       "icon": "lb:meta-color",
       "id": "meta",
-      "modelCount": 8,
+      "modelCount": 9,
       "name": "Meta",
       "status": 1
     },
@@ -156,17 +176,17 @@
       "doc": "https://platform.minimax.io/docs/guides/quickstart",
       "icon": "lb:minimax-color",
       "id": "minimax",
-      "modelCount": 26,
+      "modelCount": 30,
       "name": "MiniMax (minimax.io)",
       "status": 1
     },
     {
       "api": "https://api.minimax.cn/anthropic/v1",
       "description": "",
-      "doc": "https://platform.minimaxi.com/docs/guides/quickstart",
+      "doc": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
       "icon": "lb:minimax-color",
       "id": "minimax-cn",
-      "modelCount": 26,
+      "modelCount": 27,
       "name": "MiniMax (minimax.cn)",
       "status": 1
     },
@@ -176,7 +196,7 @@
       "doc": "https://platform.minimaxi.com/docs/token-plan/intro",
       "icon": "lb:minimax-color",
       "id": "minimax-cn-coding-plan",
-      "modelCount": 9,
+      "modelCount": 14,
       "name": "MiniMax Token Plan (minimax.cn)",
       "status": 1
     },
@@ -186,7 +206,7 @@
       "doc": "https://platform.minimax.io/docs/token-plan/intro",
       "icon": "lb:minimax-color",
       "id": "minimax-coding-plan",
-      "modelCount": 9,
+      "modelCount": 14,
       "name": "MiniMax Token Plan (minimax.io)",
       "status": 1
     },
@@ -196,14 +216,14 @@
       "doc": "https://docs.mistral.ai/getting-started/models/",
       "icon": "lb:mistral-color",
       "id": "mistral",
-      "modelCount": 41,
+      "modelCount": 33,
       "name": "Mistral",
       "status": 1
     },
     {
       "api": "https://api.moonshot.ai/v1",
       "description": "",
-      "doc": "https://platform.moonshot.ai/docs/api/chat",
+      "doc": "https://platform.kimi.ai/docs/api/chat",
       "icon": "lb:moonshot",
       "id": "moonshotai",
       "modelCount": 6,
@@ -213,7 +233,7 @@
     {
       "api": "https://api.moonshot.cn/v1",
       "description": "",
-      "doc": "https://platform.moonshot.cn/docs/api/chat",
+      "doc": "https://platform.kimi.com/docs/api/chat",
       "icon": "lb:moonshot",
       "id": "moonshotai-cn",
       "modelCount": 6,
@@ -223,10 +243,10 @@
     {
       "api": "https://api.morphllm.com/v1",
       "description": "",
-      "doc": "https://docs.morphllm.com/api-reference/introduction",
+      "doc": "https://docs.morphllm.com/introduction",
       "icon": "lb:morph-color",
       "id": "morph",
-      "modelCount": 13,
+      "modelCount": 18,
       "name": "Morph",
       "status": 1
     },
@@ -246,7 +266,7 @@
       "doc": "https://platform.openai.com/docs/models",
       "icon": "lb:openai",
       "id": "openai",
-      "modelCount": 82,
+      "modelCount": 75,
       "name": "OpenAI",
       "status": 1
     },
@@ -281,12 +301,12 @@
       "status": 1
     },
     {
-      "api": "https://api.sarvam.ai/v1",
+      "api": "https://api.sarvam.ai/v2",
       "description": "",
-      "doc": "https://docs.sarvam.ai/api-reference-docs/getting-started/models",
+      "doc": "https://docs.sarvam.ai/api/token-factory/models",
       "icon": "https://models.dev/logos/sarvam.svg",
       "id": "sarvam",
-      "modelCount": 2,
+      "modelCount": 6,
       "name": "Sarvam AI",
       "status": 1
     },
@@ -306,7 +326,7 @@
       "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
       "icon": "lb:stepfun",
       "id": "stepfun",
-      "modelCount": 7,
+      "modelCount": 13,
       "name": "StepFun (China)",
       "status": 1
     },
@@ -316,7 +336,7 @@
       "doc": "https://platform.stepfun.ai/docs/en/overview/concept",
       "icon": "lb:stepfun",
       "id": "stepfun-ai",
-      "modelCount": 7,
+      "modelCount": 11,
       "name": "StepFun (Global)",
       "status": 1
     },
@@ -326,7 +346,7 @@
       "doc": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
       "icon": "lb:stepfun",
       "id": "stepfun-ai-step-plan",
-      "modelCount": 4,
+      "modelCount": 7,
       "name": "StepFun Step Plan (Global)",
       "status": 1
     },
@@ -336,7 +356,7 @@
       "doc": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
       "icon": "lb:stepfun",
       "id": "stepfun-step-plan",
-      "modelCount": 5,
+      "modelCount": 9,
       "name": "StepFun Step Plan (China)",
       "status": 1
     },
@@ -346,7 +366,7 @@
       "doc": "https://cloud.tencent.com/document/product/1772/128947",
       "icon": "lb:hunyuan-color",
       "id": "tencent-coding-plan",
-      "modelCount": 5,
+      "modelCount": 1,
       "name": "Tencent Coding Plan (China)",
       "status": 1
     },
@@ -356,7 +376,7 @@
       "doc": "https://cloud.tencent.com/document/product/1823/130060",
       "icon": "lb:hunyuan-color",
       "id": "tencent-token-plan",
-      "modelCount": 15,
+      "modelCount": 5,
       "name": "Tencent Token Plan",
       "status": 1
     },
@@ -366,7 +386,7 @@
       "doc": "https://cloud.tencent.com/document/product/1823/130050",
       "icon": "lb:hunyuan-color",
       "id": "tencent-tokenhub",
-      "modelCount": 6,
+      "modelCount": 11,
       "name": "Tencent TokenHub",
       "status": 1
     },
@@ -376,7 +396,7 @@
       "doc": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
       "icon": "https://models.dev/logos/thinkingmachines.svg",
       "id": "thinkingmachines",
-      "modelCount": 38,
+      "modelCount": 44,
       "name": "Thinking Machines",
       "status": 1
     },
@@ -386,7 +406,7 @@
       "doc": "https://developers.upstage.ai/docs/apis/chat",
       "icon": "lb:upstage-color",
       "id": "upstage",
-      "modelCount": 5,
+      "modelCount": 3,
       "name": "Upstage",
       "status": 1
     },
@@ -406,7 +426,7 @@
       "doc": "https://www.volcengine.com/docs/82379/1928261",
       "icon": "lb:doubao-color",
       "id": "volcengine-coding-plan",
-      "modelCount": 6,
+      "modelCount": 4,
       "name": "Volcengine Ark Coding Plan",
       "status": 1
     },
@@ -416,8 +436,8 @@
       "doc": "https://docs.x.ai/docs/models",
       "icon": "lb:xai",
       "id": "xai",
-      "modelCount": 17,
-      "name": "xAI",
+      "modelCount": 16,
+      "name": "SpaceXSI",
       "status": 1
     },
     {
@@ -426,7 +446,7 @@
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "icon": "lb:xiaomimimo",
       "id": "xiaomi",
-      "modelCount": 10,
+      "modelCount": 7,
       "name": "Xiaomi",
       "status": 1
     },
@@ -436,7 +456,7 @@
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "icon": "lb:xiaomimimo",
       "id": "xiaomi-token-plan-ams",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Xiaomi Token Plan (Europe)",
       "status": 1
     },
@@ -446,7 +466,7 @@
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "icon": "lb:xiaomimimo",
       "id": "xiaomi-token-plan-cn",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Xiaomi Token Plan (China)",
       "status": 1
     },
@@ -456,7 +476,7 @@
       "doc": "https://platform.xiaomimimo.com/#/docs",
       "icon": "lb:xiaomimimo",
       "id": "xiaomi-token-plan-sgp",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Xiaomi Token Plan (Singapore)",
       "status": 1
     },
@@ -466,7 +486,7 @@
       "doc": "https://docs.z.ai/guides/overview/pricing",
       "icon": "lb:zai",
       "id": "zai",
-      "modelCount": 24,
+      "modelCount": 29,
       "name": "Z.AI",
       "status": 1
     },
@@ -476,7 +496,7 @@
       "doc": "https://docs.z.ai/devpack/overview",
       "icon": "lb:zai",
       "id": "zai-coding-plan",
-      "modelCount": 7,
+      "modelCount": 8,
       "name": "Z.AI Coding Plan",
       "status": 1
     },
@@ -486,7 +506,7 @@
       "doc": "https://docs.bigmodel.cn/cn/guide/start/pricing",
       "icon": "lb:zhipu-color",
       "id": "zhipuai",
-      "modelCount": 24,
+      "modelCount": 29,
       "name": "Zhipu AI",
       "status": 1
     },
@@ -496,7 +516,7 @@
       "doc": "https://docs.bigmodel.cn/cn/coding-plan/overview",
       "icon": "lb:zhipu-color",
       "id": "zhipuai-coding-plan",
-      "modelCount": 4,
+      "modelCount": 3,
       "name": "Zhipu AI Coding Plan",
       "status": 1
     }

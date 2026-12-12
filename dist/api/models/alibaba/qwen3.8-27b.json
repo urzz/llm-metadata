@@ -5,8 +5,8 @@
   "id": "qwen3.8-27b",
   "last_updated": "2026-08-14",
   "limit": {
-    "context": 262144,
-    "output": 32768
+    "context": 1000000,
+    "output": 131072
   },
   "modalities": {
     "input": [

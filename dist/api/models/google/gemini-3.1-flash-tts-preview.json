@@ -6,7 +6,7 @@
     "output": 20
   },
   "description": "Low-latency speech generation with steerable prompts and expressive audio tags",
-  "family": "gemini-flash",
+  "family": "gemini-tts-flash",
   "id": "gemini-3.1-flash-tts-preview",
   "knowledge": "2025-01",
   "last_updated": "2026-04-15",
@@ -27,6 +27,7 @@
   "reasoning": true,
   "reasoning_options": [],
   "release_date": "2026-04-15",
+  "status": "deprecated",
   "temperature": true,
   "tool_call": false,
   "type": "speech"

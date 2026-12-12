@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Speech-to-text model for recordings up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and Smart transcription",
+  "family": "gemini-transcribe",
+  "id": "gemini-transcribe-1",
+  "last_updated": "2026-12-10",
+  "limit": {
+    "context": 1048576,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Gemini Transcribe 1",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-10",
+  "temperature": true,
+  "tool_call": false
+}

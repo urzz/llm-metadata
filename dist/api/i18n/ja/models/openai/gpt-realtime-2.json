@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Realtime speech-to-speech model with configurable reasoning and reliable tool use for voice agents",
-  "family": "gpt",
+  "family": "gpt-realtime",
   "id": "gpt-realtime-2",
   "knowledge": "2024-09-30",
   "last_updated": "2026-05-07",
@@ -24,6 +24,7 @@
   "open_weights": false,
   "reasoning": true,
   "release_date": "2026-05-07",
+  "status": "deprecated",
   "structured_output": false,
   "temperature": false,
   "tool_call": true

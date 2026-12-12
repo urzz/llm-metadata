@@ -24,7 +24,7 @@
   },
   "family": "gpt-nano",
   "id": "gpt-5-nano",
-  "knowledge": "2024-05-30",
+  "knowledge": "2024-05-31",
   "last_updated": "2025-08-07",
   "limit": {
     "context": 400000,
@@ -55,6 +55,7 @@
     }
   ],
   "release_date": "2025-08-07",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": false,
   "tool_call": true

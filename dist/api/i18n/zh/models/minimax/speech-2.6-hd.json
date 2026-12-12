@@ -1,11 +1,13 @@
 {
   "attachment": false,
-  "cost": {
-    "per_10k_chars": 1
-  },
-  "description": "上一代 MiniMax HD 文本转语音模型，音色相似度高，音质出色",
-  "family": "minimax",
+  "description": "High-fidelity text-to-speech model with voice cloning",
+  "family": "minimax-speech",
   "id": "speech-2.6-hd",
+  "last_updated": "2025-10-29",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
   "modalities": {
     "input": [
       "text"
@@ -14,7 +16,7 @@
       "audio"
     ]
   },
-  "name": "speech-2.6-hd",
+  "name": "Speech 2.6 HD",
   "open_weights": false,
   "reasoning": false,
   "release_date": "2025-10-29",

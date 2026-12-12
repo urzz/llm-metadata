@@ -1,5 +1,5 @@
 {
-  "attachment": true,
+  "attachment": false,
   "canonical_model_id": "moonshotai/kimi-k2.6",
   "cost": {
     "cache_read": 0.441,
@@ -7,7 +7,7 @@
     "output": 5.49
   },
   "description": "エージェントループ、コーディングタスク、視覚コンテキスト向けのマルチモーダル Kimi 主力モデル",
-  "family": "kimi-k2",
+  "family": "kimi",
   "id": "moonshotai/Kimi-K2.6",
   "knowledge": "2025-01",
   "last_updated": "2026-04-20",
@@ -17,8 +17,7 @@
   },
   "modalities": {
     "input": [
-      "text",
-      "image"
+      "text"
     ],
     "output": [
       "text"

@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Video model for 512P to 1080P clips of up to 10 seconds from text, a first-frame image or first and last frames",
-  "family": "minimax",
+  "family": "hailuo",
   "id": "MiniMax-Hailuo-02",
   "last_updated": "2025-06-18",
   "limit": {

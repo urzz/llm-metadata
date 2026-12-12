@@ -1,0 +1,29 @@
+{
+  "attachment": true,
+  "description": "Image model for generation and editing with native transparency, layer decomposition, object segmentation, and up to 8K output",
+  "family": "nano-banana",
+  "id": "gemini-nano-banana-3",
+  "last_updated": "2026-12-08",
+  "limit": {
+    "context": 131072,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text",
+      "image"
+    ]
+  },
+  "name": "Nano Banana 3",
+  "open_weights": false,
+  "reasoning": true,
+  "release_date": "2026-12-08",
+  "structured_output": false,
+  "temperature": true,
+  "tool_call": false
+}

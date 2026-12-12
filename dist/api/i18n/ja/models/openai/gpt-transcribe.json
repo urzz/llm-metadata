@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "High-accuracy speech-to-text model for audio files and committed Realtime turns",
-  "family": "gpt",
+  "family": "gpt-transcribe",
   "id": "gpt-transcribe",
   "last_updated": "2026-07-28",
   "limit": {

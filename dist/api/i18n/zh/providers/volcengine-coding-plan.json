@@ -1,6 +1,7 @@
 {
   "api": "https://ark.cn-beijing.volces.com/api/coding/v3",
   "billing": {
+    "owner": "bytedance-seed",
     "priority": 5
   },
   "currency": "CNY",
@@ -12,54 +13,6 @@
   "id": "volcengine-coding-plan",
   "lobeIcon": "Doubao.Color",
   "models": {
-    "doubao-seed-2.0-lite": {
-      "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-2.0-lite",
-      "cost": {
-        "cache_read": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "高性价比的字节跳动 Seed 2.0 模型，面向生产环境对话、分析与结构化生成",
-      "family": "seed",
-      "id": "doubao-seed-2.0-lite",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2026-02-14",
-      "limit": {
-        "context": 256000,
-        "output": 32000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 2.0 Lite",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-02-14",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "doubao-seed-2.0-mini": {
       "attachment": true,
       "canonical_model_id": "bytedance-seed/seed-2.0-mini",
@@ -69,20 +22,22 @@
         "output": 0
       },
       "description": "轻量级字节跳动 Seed 2.0 模型，面向低延迟多模态推理与高吞吐任务",
-      "family": "seed",
+      "family": "seed-mini",
       "id": "doubao-seed-2.0-mini",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 256000,
+        "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
         "input": [
           "text",
           "image",
+          "audio",
           "video"
         ],
         "output": [
@@ -116,15 +71,15 @@
         "output": 0
       },
       "description": "Omnimodal ByteDance Seed 2.1 模型，原生支持文本、视觉和音频理解，具备 1M 上下文，并提升编码和智能体任务完成能力",
-      "family": "seed",
+      "family": "seed-lite",
       "id": "doubao-seed-2.1-lite",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-09-15",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -164,15 +119,15 @@
         "output": 0
       },
       "description": "字节跳动 Seed 2.1 旗舰模型，面向复杂多模态推理、编程与智能体",
-      "family": "seed",
+      "family": "seed-pro",
       "id": "doubao-seed-2.1-pro",
       "interleaved": {
         "field": "reasoning_content"
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -202,54 +157,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "doubao-seed-2.1-turbo": {
-      "attachment": true,
-      "canonical_model_id": "bytedance-seed/seed-2.1-turbo",
-      "cost": {
-        "cache_read": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "更快的字节跳动 Seed 2.1 模型，面向多模态推理与延迟敏感的智能体工作流",
-      "family": "seed",
-      "id": "doubao-seed-2.1-turbo",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2026-06-23",
-      "limit": {
-        "context": 256000,
-        "output": 256000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Seed 2.1 Turbo",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-06-23",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "doubao-seed-evolving": {
       "attachment": true,
       "canonical_model_id": "bytedance-seed/seed-evolving",
@@ -266,8 +173,8 @@
       },
       "last_updated": "2026-06-23",
       "limit": {
-        "context": 1024000,
-        "output": 256000
+        "context": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [

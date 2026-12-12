@@ -8,14 +8,14 @@
     "output": 4
   },
   "description": "快速型 GLM 视觉模型，面向截图、文档与多模态智能体任务",
-  "family": "glm",
+  "family": "glmv-turbo",
   "id": "glm-5v-turbo",
   "interleaved": {
     "field": "reasoning_content"
   },
-  "last_updated": "2026-04-01",
+  "last_updated": "2026-04-02",
   "limit": {
-    "context": 200000,
+    "context": 202752,
     "output": 131072
   },
   "modalities": {
@@ -37,7 +37,7 @@
       "type": "toggle"
     }
   ],
-  "release_date": "2026-04-01",
+  "release_date": "2026-04-02",
   "temperature": true,
   "tool_call": true
 }

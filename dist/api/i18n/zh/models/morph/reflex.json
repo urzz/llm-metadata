@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Morph's 27B decision model that returns probabilities for typed choice, yes/no and score questions about text, JSON or images",
-  "family": "morph",
+  "family": "morph-reflex",
   "id": "reflex",
   "last_updated": "2026-11-03",
   "limit": {

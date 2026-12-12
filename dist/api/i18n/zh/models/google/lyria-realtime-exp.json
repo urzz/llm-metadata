@@ -1,7 +1,7 @@
 {
   "attachment": false,
   "description": "Experimental streaming music generation model steered in real time by weighted text prompts",
-  "family": "lyria",
+  "family": "lyria-realtime",
   "id": "lyria-realtime-exp",
   "last_updated": "2025-05-20",
   "limit": {
@@ -20,7 +20,7 @@
   "open_weights": false,
   "reasoning": false,
   "release_date": "2025-05-20",
-  "status": "alpha",
+  "status": "deprecated",
   "structured_output": false,
   "temperature": true,
   "tool_call": false

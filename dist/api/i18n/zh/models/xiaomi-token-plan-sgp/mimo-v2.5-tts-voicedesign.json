@@ -1,12 +1,7 @@
 {
   "attachment": false,
-  "canonical_model_id": "xiaomi/mimo-v2.5-tts-voicedesign",
-  "cost": {
-    "input": 0,
-    "output": 0
-  },
   "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
-  "family": "mimo",
+  "family": "mimo-tts",
   "id": "mimo-v2.5-tts-voicedesign",
   "last_updated": "2026-04-22",
   "limit": {
@@ -26,6 +21,5 @@
   "reasoning": false,
   "release_date": "2026-04-22",
   "temperature": false,
-  "tool_call": false,
-  "type": "speech"
+  "tool_call": false
 }

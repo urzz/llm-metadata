@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "MiniMax H3 video tier that balances quality and speed, with multimodal references and synchronized audio",
-  "family": "minimax",
+  "family": "minimax-h",
   "id": "MiniMax-H3-Highspeed",
   "last_updated": "2026-07-31",
   "limit": {

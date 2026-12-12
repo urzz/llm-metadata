@@ -1,6 +1,7 @@
 {
   "attachment": false,
   "description": "Lightweight Tencent text embedding model producing 1,024-dimensional vectors for large-scale retrieval",
+  "family": "kinfra-embedding",
   "id": "kinfra-text-embedding-0.6b",
   "last_updated": "2026-07",
   "limit": {

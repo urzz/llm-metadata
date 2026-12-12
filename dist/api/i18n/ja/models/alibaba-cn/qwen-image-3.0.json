@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "Unified image generation and editing model with dense layouts and small-text rendering",
+  "family": "qwen-image",
+  "id": "qwen-image-3.0",
+  "last_updated": "2026-08-05",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "name": "Qwen-Image-3.0",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-08-05",
+  "temperature": false,
+  "tool_call": false
+}

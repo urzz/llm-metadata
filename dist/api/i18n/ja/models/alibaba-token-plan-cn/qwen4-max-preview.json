@@ -1,7 +1,7 @@
 {
   "attachment": true,
   "description": "Preview flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-  "family": "qwen",
+  "family": "qwen-max",
   "id": "qwen4-max-preview",
   "last_updated": "2026-11-11",
   "limit": {
@@ -23,6 +23,7 @@
   "open_weights": false,
   "reasoning": true,
   "release_date": "2026-11-11",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true
