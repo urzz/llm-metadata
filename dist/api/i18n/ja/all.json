@@ -307,6 +307,31 @@
         "temperature": false,
         "tool_call": false
       },
+      "qwen-audio-3.0-asr-flash-filetrans": {
+        "attachment": true,
+        "description": "Async speech recognition model for long recordings up to 12 hours, with dialect support, hotwords and speaker diarization",
+        "family": "qwen-asr-flash",
+        "id": "qwen-audio-3.0-asr-flash-filetrans",
+        "last_updated": "2026-07-30",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-07-30",
+        "temperature": false,
+        "tool_call": false
+      },
       "qwen-audio-3.0-tts-flash": {
         "attachment": false,
         "description": "Fast hosted text-to-speech model for real-time use",
@@ -2385,12 +2410,12 @@
       },
       "qwen3.7-text-embedding": {
         "attachment": false,
-        "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 128K-token inputs",
+        "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 131,072-token inputs",
         "family": "qwen-embedding",
         "id": "qwen3.7-text-embedding",
         "last_updated": "2026-07-15",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 0
         },
         "modalities": {
@@ -5271,12 +5296,12 @@
       },
       "qwen3.7-text-embedding": {
         "attachment": false,
-        "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 128K-token inputs",
+        "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 131,072-token inputs",
         "family": "qwen-embedding",
         "id": "qwen3.7-text-embedding",
         "last_updated": "2026-07-15",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 0
         },
         "modalities": {
@@ -9093,7 +9118,7 @@
           ]
         },
         "name": "Ling 3.2 Flash",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -17341,11 +17366,10 @@
           "input": 1.5,
           "output": 7.5
         },
-        "description": "透明性の高い分析、数学、複雑な意思決定向けの Mistral 推論モデル",
+        "description": "エンタープライズアシスタント、多言語業務、ツール利用向けのバランス型 Mistral モデル",
         "family": "magistral-medium",
         "id": "magistral-medium-latest",
-        "knowledge": "2025-06",
-        "last_updated": "2025-03-20",
+        "last_updated": "2026-04-28",
         "limit": {
           "context": 262144,
           "output": 262144
@@ -17372,7 +17396,7 @@
             ]
           }
         ],
-        "release_date": "2025-03-17",
+        "release_date": "2026-04-28",
         "status": "deprecated",
         "structured_output": true,
         "temperature": true,
@@ -20198,259 +20222,6 @@
         "temperature": true,
         "tool_call": false
       },
-      "gpt-5": {
-        "attachment": true,
-        "canonical_model_id": "openai/gpt-5",
-        "cost": {
-          "cache_read": 0.125,
-          "input": 1.25,
-          "output": 10
-        },
-        "description": "推論、コーディング、文章作成、ツールワークフロー向けの初代 GPT-5 主力モデル",
-        "experimental": {
-          "modes": {
-            "fast": {
-              "cost": {
-                "cache_read": 0.25,
-                "input": 2.5,
-                "output": 20
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "priority"
-                }
-              }
-            },
-            "flex": {
-              "cost": {
-                "cache_read": 0.0625,
-                "input": 0.625,
-                "output": 5
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "flex"
-                }
-              }
-            }
-          }
-        },
-        "family": "gpt",
-        "id": "gpt-5",
-        "knowledge": "2024-09-30",
-        "last_updated": "2025-08-07",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-5",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-08-07",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "gpt-5-mini": {
-        "attachment": true,
-        "cost": {
-          "cache_read": 0.025,
-          "input": 0.25,
-          "output": 2
-        },
-        "description": "応答性の高いエージェント、コーディング支援、日常の自動化向けの小型 GPT-5",
-        "experimental": {
-          "modes": {
-            "fast": {
-              "cost": {
-                "cache_read": 0.045,
-                "input": 0.45,
-                "output": 3.6
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "priority"
-                }
-              }
-            },
-            "flex": {
-              "cost": {
-                "cache_read": 0.0125,
-                "input": 0.125,
-                "output": 1
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "flex"
-                }
-              }
-            }
-          }
-        },
-        "family": "gpt-mini",
-        "id": "gpt-5-mini",
-        "knowledge": "2024-05-31",
-        "last_updated": "2025-08-07",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-5 Mini",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-08-07",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "gpt-5-nano": {
-        "attachment": true,
-        "cost": {
-          "cache_read": 0.005,
-          "input": 0.05,
-          "output": 0.4
-        },
-        "description": "ルーティング、抽出、分類、バッチ処理向けの超小型 GPT-5",
-        "experimental": {
-          "modes": {
-            "flex": {
-              "cost": {
-                "cache_read": 0.0025,
-                "input": 0.025,
-                "output": 0.2
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "flex"
-                }
-              }
-            }
-          }
-        },
-        "family": "gpt-nano",
-        "id": "gpt-5-nano",
-        "knowledge": "2024-05-31",
-        "last_updated": "2025-08-07",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-5 Nano",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "minimal",
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-08-07",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "gpt-5-pro": {
-        "attachment": true,
-        "cost": {
-          "input": 15,
-          "output": 120
-        },
-        "description": "難度の高い分析、コードレビュー、計画向けの高精度 GPT-5 ティア",
-        "family": "gpt-pro",
-        "id": "gpt-5-pro",
-        "knowledge": "2024-09-30",
-        "last_updated": "2025-10-06",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 272000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-5 Pro",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-10-06",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
       "gpt-5-search-api": {
         "attachment": false,
         "description": "GPT-5 model trained for web search in the Chat Completions API",
@@ -21942,6 +21713,91 @@
         "temperature": true,
         "tool_call": true
       },
+      "gpt-6-luna-healthcare": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6-luna-healthcare",
+        "cost": {
+          "cache_read": 0.01,
+          "cache_write": 0.125,
+          "context_over_200k": {
+            "cache_read": 0.02,
+            "cache_write": 0.25,
+            "input": 0.2,
+            "output": 0.75
+          },
+          "input": 0.1,
+          "output": 0.5,
+          "tiers": [
+            {
+              "cache_read": 0.02,
+              "cache_write": 0.25,
+              "input": 0.2,
+              "output": 0.75,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+        "experimental": {
+          "modes": {
+            "fast": {
+              "cost": {
+                "cache_read": 0.02,
+                "cache_write": 0.25,
+                "input": 0.2,
+                "output": 1
+              },
+              "provider": {
+                "body": {
+                  "service_tier": "priority"
+                }
+              }
+            }
+          }
+        },
+        "family": "gpt-luna",
+        "id": "gpt-6-luna-healthcare",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6 Luna Healthcare",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "gpt-6-sol": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-6-sol",
@@ -22351,6 +22207,91 @@
           }
         ],
         "release_date": "2026-10-26",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "gpt-6.1-terra-healthcare": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.1-terra-healthcare",
+        "cost": {
+          "cache_read": 0.05,
+          "cache_write": 1.25,
+          "context_over_200k": {
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "input": 2,
+            "output": 7.5
+          },
+          "input": 1,
+          "output": 5,
+          "tiers": [
+            {
+              "cache_read": 0.1,
+              "cache_write": 2.5,
+              "input": 2,
+              "output": 7.5,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+        "experimental": {
+          "modes": {
+            "fast": {
+              "cost": {
+                "cache_read": 0.1,
+                "cache_write": 2.5,
+                "input": 2,
+                "output": 10
+              },
+              "provider": {
+                "body": {
+                  "service_tier": "priority"
+                }
+              }
+            }
+          }
+        },
+        "family": "gpt-terra",
+        "id": "gpt-6.1-terra-healthcare",
+        "knowledge": "2026-06-01",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.1 Terra Healthcare",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -22791,6 +22732,91 @@
           ]
         },
         "name": "GPT-6.3 Astra",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-11",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "gpt-6.3-astra-healthcare": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-6.3-astra-healthcare",
+        "cost": {
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60
+          },
+          "input": 8,
+          "output": 40,
+          "tiers": [
+            {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 60,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+        "experimental": {
+          "modes": {
+            "fast": {
+              "cost": {
+                "cache_read": 0.8,
+                "cache_write": 20,
+                "input": 16,
+                "output": 80
+              },
+              "provider": {
+                "body": {
+                  "service_tier": "priority"
+                }
+              }
+            }
+          }
+        },
+        "family": "gpt-astra",
+        "id": "gpt-6.3-astra-healthcare",
+        "knowledge": "2026-05-18",
+        "last_updated": "2026-12-11",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-6.3 Astra Healthcare",
         "open_weights": false,
         "reasoning": true,
         "reasoning_options": [
@@ -23494,122 +23520,6 @@
         "release_date": "2026-07-28",
         "temperature": true,
         "tool_call": false
-      },
-      "o3": {
-        "attachment": true,
-        "cost": {
-          "cache_read": 0.5,
-          "input": 2,
-          "output": 8
-        },
-        "description": "難解な数学、コーディング、多段階分析向けの熟考型 o シリーズ推論モデル",
-        "experimental": {
-          "modes": {
-            "fast": {
-              "cost": {
-                "cache_read": 0.875,
-                "input": 3.5,
-                "output": 14
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "priority"
-                }
-              }
-            },
-            "flex": {
-              "cost": {
-                "cache_read": 0.25,
-                "input": 1,
-                "output": 4
-              },
-              "provider": {
-                "body": {
-                  "service_tier": "flex"
-                }
-              }
-            }
-          }
-        },
-        "family": "o",
-        "id": "o3",
-        "knowledge": "2024-06",
-        "last_updated": "2025-04-16",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "o3",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-04-16",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "o3-pro": {
-        "attachment": true,
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "description": "難度の高い技術的推論と慎重な回答向けの高強度 o3 ティア",
-        "family": "o-pro",
-        "id": "o3-pro",
-        "knowledge": "2024-06",
-        "last_updated": "2025-06-10",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "o3-pro",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-06-10",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
       },
       "omni-moderation-latest": {
         "attachment": true,
@@ -26426,52 +26336,6 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
-      },
-      "hy4-preview": {
-        "attachment": false,
-        "canonical_model_id": "tencent/hy4-preview",
-        "cost": {
-          "cache_read": 0.044915,
-          "input": 0.898298,
-          "output": 2.694894
-        },
-        "description": "Agent 能力と複雑なタスク実行能力を大幅に強化した次世代の生産性モデル。",
-        "family": "hy",
-        "id": "hy4-preview",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-08-28",
-        "limit": {
-          "context": 1048576,
-          "input": 983040,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Hy4 preview",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2026-08-28",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
       }
     },
     "name": "Tencent Token Plan",
@@ -26721,52 +26585,6 @@
           }
         ],
         "release_date": "2026-11-16",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "hy4-preview": {
-        "attachment": false,
-        "canonical_model_id": "tencent/hy4-preview",
-        "cost": {
-          "cache_read": 0.042,
-          "input": 0.834,
-          "output": 2.501
-        },
-        "description": "Agent 能力と複雑なタスク実行能力を大幅に強化した次世代の生産性モデル。",
-        "family": "hy",
-        "id": "hy4-preview",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-08-28",
-        "limit": {
-          "context": 1048576,
-          "input": 983040,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Hy4 preview",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2026-08-28",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -29327,7 +29145,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-06-23",
+        "last_updated": "2026-11-05",
         "limit": {
           "context": 1048576,
           "input": 1048576,
@@ -29718,7 +29536,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-06-23",
+        "last_updated": "2026-11-05",
         "limit": {
           "context": 1048576,
           "output": 262144
@@ -32544,188 +32362,6 @@
     "id": "zai-coding-plan",
     "lobeIcon": "ZAI",
     "models": {
-      "glm-4.7": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-4.7",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "信頼性の高いコーディング、推論、構造化エージェントタスク向けの成熟した GLM モデル",
-        "family": "glm",
-        "id": "glm-4.7",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "knowledge": "2025-04",
-        "last_updated": "2025-12-22",
-        "limit": {
-          "context": 202752,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-4.7",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "release_date": "2025-12-22",
-        "status": "deprecated",
-        "temperature": true,
-        "tool_call": true
-      },
-      "glm-5-turbo": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5-turbo",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "より低い遅延を求めるコーディングエージェント向けの高速版 GLM-5",
-        "family": "glm-turbo",
-        "id": "glm-5-turbo",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-03-15",
-        "limit": {
-          "context": 202752,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5-Turbo",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ],
-        "release_date": "2026-03-15",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "glm-5.2": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5.2",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-        "family": "glm",
-        "id": "glm-5.2",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-06-16",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5.2",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-06-16",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "glm-5.2-highspeed": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5.2",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-        "family": "glm",
-        "id": "glm-5.2-highspeed",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-06-16",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5.2 Highspeed",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-06-16",
-        "status": "deprecated",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "glm-5.3": {
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
@@ -32817,53 +32453,6 @@
           }
         ],
         "release_date": "2026-08-26",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "glm-5.3-highspeed": {
-        "attachment": false,
-        "canonical_model_id": "zhipuai/glm-5.3",
-        "cost": {
-          "cache_read": 0,
-          "cache_write": 0,
-          "input": 0,
-          "output": 0
-        },
-        "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
-        "family": "glm",
-        "id": "glm-5.3-highspeed",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-08-14",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GLM-5.3 Highspeed",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "high",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-08-14",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true

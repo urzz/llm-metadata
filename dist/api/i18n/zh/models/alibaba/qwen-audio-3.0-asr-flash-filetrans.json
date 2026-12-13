@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Async speech recognition model for long recordings up to 12 hours, with dialect support, hotwords and speaker diarization",
+  "family": "qwen-asr-flash",
+  "id": "qwen-audio-3.0-asr-flash-filetrans",
+  "last_updated": "2026-07-30",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-07-30",
+  "temperature": false,
+  "tool_call": false
+}

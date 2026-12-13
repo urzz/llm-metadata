@@ -1901,16 +1901,6 @@
       "vendor_name": "Z.AI"
     },
     {
-      "description": "長期コーディングエージェントと 100 万トークンコンテキスト作業向けのオープン GLM フラッグシップモデル",
-      "endpoints": null,
-      "icon": "ZAI",
-      "model_name": "glm-5.2-highspeed",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,オープンウェイト,非推奨,1M",
-      "vendor_name": "Z.AI Coding Plan"
-    },
-    {
       "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
       "endpoints": null,
       "icon": "ZAI",
@@ -1969,16 +1959,6 @@
       "status": 1,
       "tags": "推論,ツール,ファイル,ビジョン,1M",
       "vendor_name": "Z.AI"
-    },
-    {
-      "description": "長期コーディング、エージェント、複雑なプロジェクト遂行向けの GLM フラッグシップモデル",
-      "endpoints": null,
-      "icon": "ZAI",
-      "model_name": "glm-5.3-highspeed",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,オープンウェイト,非推奨,1M",
-      "vendor_name": "Z.AI Coding Plan"
     },
     {
       "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
@@ -2158,46 +2138,6 @@
       "name_rule": 0,
       "status": 1,
       "tags": "ファイル,オーディオ,非推奨,16K",
-      "vendor_name": "OpenAI"
-    },
-    {
-      "description": "推論、コーディング、文章作成、ツールワークフロー向けの初代 GPT-5 主力モデル",
-      "endpoints": null,
-      "icon": "OpenAI",
-      "model_name": "gpt-5",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,非推奨,400K",
-      "vendor_name": "OpenAI"
-    },
-    {
-      "description": "応答性の高いエージェント、コーディング支援、日常の自動化向けの小型 GPT-5",
-      "endpoints": null,
-      "icon": "OpenAI",
-      "model_name": "gpt-5-mini",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,非推奨,400K",
-      "vendor_name": "OpenAI"
-    },
-    {
-      "description": "ルーティング、抽出、分類、バッチ処理向けの超小型 GPT-5",
-      "endpoints": null,
-      "icon": "OpenAI",
-      "model_name": "gpt-5-nano",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,非推奨,400K",
-      "vendor_name": "OpenAI"
-    },
-    {
-      "description": "難度の高い分析、コードレビュー、計画向けの高精度 GPT-5 ティア",
-      "endpoints": null,
-      "icon": "OpenAI",
-      "model_name": "gpt-5-pro",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,非推奨,400K",
       "vendor_name": "OpenAI"
     },
     {
@@ -2401,6 +2341,16 @@
       "vendor_name": "OpenAI"
     },
     {
+      "description": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "endpoints": null,
+      "icon": "OpenAI",
+      "model_name": "gpt-6-luna-healthcare",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推論,ツール,ファイル,ビジョン,1.1M",
+      "vendor_name": "OpenAI"
+    },
+    {
       "description": "複雑なコーディングとエージェント型ワークフロー向けのOpenAIモデル",
       "endpoints": null,
       "icon": "OpenAI",
@@ -2435,6 +2385,16 @@
       "endpoints": null,
       "icon": "OpenAI",
       "model_name": "gpt-6.1-terra",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推論,ツール,ファイル,ビジョン,1.1M",
+      "vendor_name": "OpenAI"
+    },
+    {
+      "description": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "endpoints": null,
+      "icon": "OpenAI",
+      "model_name": "gpt-6.1-terra-healthcare",
       "name_rule": 0,
       "status": 1,
       "tags": "推論,ツール,ファイル,ビジョン,1.1M",
@@ -2485,6 +2445,16 @@
       "endpoints": null,
       "icon": "OpenAI",
       "model_name": "gpt-6.3-astra",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推論,ツール,ファイル,ビジョン,オーディオ,1.1M",
+      "vendor_name": "OpenAI"
+    },
+    {
+      "description": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "endpoints": null,
+      "icon": "OpenAI",
+      "model_name": "gpt-6.3-astra-healthcare",
       "name_rule": 0,
       "status": 1,
       "tags": "推論,ツール,ファイル,ビジョン,オーディオ,1.1M",
@@ -3071,16 +3041,6 @@
       "vendor_name": "Tencent TokenHub"
     },
     {
-      "description": "Agent 能力と複雑なタスク実行能力を大幅に強化した次世代の生産性モデル。",
-      "endpoints": null,
-      "icon": "Hunyuan.Color",
-      "model_name": "hy4-preview",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,オープンウェイト,非推奨,1M",
-      "vendor_name": "Tencent TokenHub"
-    },
-    {
       "description": "MiniMax text-to-image generation model. The API also takes one character (portrait) reference to keep a person consistent, but it cannot edit an input image",
       "endpoints": null,
       "icon": "Minimax.Color",
@@ -3417,7 +3377,7 @@
       "model_name": "Ling-3.2-flash",
       "name_rule": 0,
       "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,1M",
+      "tags": "推論,ツール,ファイル,オープンウェイト,ビジョン,1M",
       "vendor_name": "Bailing"
     },
     {
@@ -3591,7 +3551,7 @@
       "vendor_name": "Google"
     },
     {
-      "description": "透明性の高い分析、数学、複雑な意思決定向けの Mistral 推論モデル",
+      "description": "エンタープライズアシスタント、多言語業務、ツール利用向けのバランス型 Mistral モデル",
       "endpoints": null,
       "icon": "Mistral.Color",
       "model_name": "magistral-medium-latest",
@@ -4611,26 +4571,6 @@
       "vendor_name": "Thinking Machines"
     },
     {
-      "description": "難解な数学、コーディング、多段階分析向けの熟考型 o シリーズ推論モデル",
-      "endpoints": null,
-      "icon": "OpenAI",
-      "model_name": "o3",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,非推奨,200K",
-      "vendor_name": "OpenAI"
-    },
-    {
-      "description": "難度の高い技術的推論と慎重な回答向けの高強度 o3 ティア",
-      "endpoints": null,
-      "icon": "OpenAI",
-      "model_name": "o3-pro",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推論,ツール,ファイル,ビジョン,非推奨,200K",
-      "vendor_name": "OpenAI"
-    },
-    {
       "description": "Moderation model that classifies potentially harmful content in text and images",
       "endpoints": null,
       "icon": "OpenAI",
@@ -4725,6 +4665,16 @@
       "endpoints": null,
       "icon": "Qwen.Color",
       "model_name": "qwen-audio-3.0-asr-flash",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,オーディオ",
+      "vendor_name": "Alibaba"
+    },
+    {
+      "description": "Async speech recognition model for long recordings up to 12 hours, with dialect support, hotwords and speaker diarization",
+      "endpoints": null,
+      "icon": "Qwen.Color",
+      "model_name": "qwen-audio-3.0-asr-flash-filetrans",
       "name_rule": 0,
       "status": 1,
       "tags": "ファイル,オーディオ",
@@ -5881,13 +5831,13 @@
       "vendor_name": "Alibaba"
     },
     {
-      "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 128K-token inputs",
+      "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 131,072-token inputs",
       "endpoints": null,
       "icon": "Qwen.Color",
       "model_name": "qwen3.7-text-embedding",
       "name_rule": 0,
       "status": 1,
-      "tags": "128K",
+      "tags": "131.1K",
       "vendor_name": "Alibaba"
     },
     {

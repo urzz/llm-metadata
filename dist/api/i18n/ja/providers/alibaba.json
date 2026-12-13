@@ -306,6 +306,31 @@
       "temperature": false,
       "tool_call": false
     },
+    "qwen-audio-3.0-asr-flash-filetrans": {
+      "attachment": true,
+      "description": "Async speech recognition model for long recordings up to 12 hours, with dialect support, hotwords and speaker diarization",
+      "family": "qwen-asr-flash",
+      "id": "qwen-audio-3.0-asr-flash-filetrans",
+      "last_updated": "2026-07-30",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-07-30",
+      "temperature": false,
+      "tool_call": false
+    },
     "qwen-audio-3.0-tts-flash": {
       "attachment": false,
       "description": "Fast hosted text-to-speech model for real-time use",
@@ -2384,12 +2409,12 @@
     },
     "qwen3.7-text-embedding": {
       "attachment": false,
-      "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 128K-token inputs",
+      "description": "Multilingual Qwen3.7 text embedding model with 256 to 2,560 dimensions and 131,072-token inputs",
       "family": "qwen-embedding",
       "id": "qwen3.7-text-embedding",
       "last_updated": "2026-07-15",
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 0
       },
       "modalities": {
