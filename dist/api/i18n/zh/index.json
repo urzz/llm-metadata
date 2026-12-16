@@ -3755,17 +3755,6 @@
     {
       "flags": {
         "attachment": false,
-        "reasoning": false,
-        "tool_call": false
-      },
-      "id": "lyria-realtime-exp",
-      "name": "Lyria Realtime Experimental",
-      "providerId": "google",
-      "updated": "2025-05-20"
-    },
-    {
-      "flags": {
-        "attachment": false,
         "reasoning": true,
         "tool_call": true
       },
@@ -6684,6 +6673,28 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "fugu-max",
+      "name": "Fugu Max v2",
+      "providerId": "sakana",
+      "updated": "2026-12-15"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "fugu-max-v2.0",
+      "name": "Fugu Max v2",
+      "providerId": "sakana",
+      "updated": "2026-12-15"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "fugu-ultra",
       "name": "Fugu Ultra",
       "providerId": "sakana",
@@ -9474,7 +9485,7 @@
       "iconURL": "https://models.dev/logos/google.svg",
       "id": "google",
       "lobeIcon": "Gemini.Color",
-      "modelCount": 57,
+      "modelCount": 56,
       "name": "Google"
     },
     {
@@ -9680,7 +9691,7 @@
       "doc": "https://console.sakana.ai/models",
       "iconURL": "https://models.dev/logos/sakana.svg",
       "id": "sakana",
-      "modelCount": 4,
+      "modelCount": 6,
       "name": "Sakana AI"
     },
     {

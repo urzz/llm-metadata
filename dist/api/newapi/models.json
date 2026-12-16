@@ -607,7 +607,7 @@
       "model_name": "DeepSeek-V3.2",
       "name_rule": 0,
       "status": 1,
-      "tags": "Reasoning,Tools,Open Weights,164K",
+      "tags": "Reasoning,Tools,Open Weights,163.8K",
       "vendor_name": "DeepSeek"
     },
     {
@@ -1095,6 +1095,26 @@
       "endpoints": null,
       "icon": "",
       "model_name": "fugu",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Reasoning,Tools,Files,Vision,1M",
+      "vendor_name": "Sakana AI"
+    },
+    {
+      "description": "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use",
+      "endpoints": null,
+      "icon": "",
+      "model_name": "fugu-max",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Reasoning,Tools,Files,Vision,1M",
+      "vendor_name": "Sakana AI"
+    },
+    {
+      "description": "Orchestrates specialized models to balance quality and cost for coding, reasoning, and tool use",
+      "endpoints": null,
+      "icon": "",
+      "model_name": "fugu-max-v2.0",
       "name_rule": 0,
       "status": 1,
       "tags": "Reasoning,Tools,Files,Vision,1M",
@@ -3598,16 +3618,6 @@
       "name_rule": 0,
       "status": 1,
       "tags": "Files,Vision,Audio,131.1K",
-      "vendor_name": "Google"
-    },
-    {
-      "description": "Experimental streaming music generation model steered in real time by weighted text prompts",
-      "endpoints": null,
-      "icon": "Gemini.Color",
-      "model_name": "lyria-realtime-exp",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "Audio,Deprecated,1M",
       "vendor_name": "Google"
     },
     {

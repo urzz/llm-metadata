@@ -116,7 +116,7 @@
       "doc": "https://ai.google.dev/gemini-api/docs/models",
       "icon": "lb:gemini-color",
       "id": "google",
-      "modelCount": 57,
+      "modelCount": 56,
       "name": "Google",
       "status": 1
     },
@@ -296,7 +296,7 @@
       "doc": "https://console.sakana.ai/models",
       "icon": "https://models.dev/logos/sakana.svg",
       "id": "sakana",
-      "modelCount": 4,
+      "modelCount": 6,
       "name": "Sakana AI",
       "status": 1
     },
