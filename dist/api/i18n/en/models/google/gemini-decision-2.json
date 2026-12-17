@@ -1,0 +1,29 @@
+{
+  "attachment": true,
+  "description": "Google's multimodal decision model that returns calibrated probabilities for up to 1,000 yes/no, choice and score questions over shared text, images, audio, video and PDFs",
+  "family": "gemini-decision",
+  "id": "gemini-decision-2",
+  "last_updated": "2026-12-15",
+  "limit": {
+    "context": 262144,
+    "output": 1
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+    ],
+    "output": [
+      "decision"
+    ]
+  },
+  "name": "Gemini Decision 2",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-15",
+  "temperature": false,
+  "tool_call": false
+}

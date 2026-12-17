@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Open multimodal embedding model for text, code, images, video and audio",
+  "family": "gemma-embedding",
+  "id": "embeddinggemma-2",
+  "last_updated": "2026-10-06",
+  "limit": {
+    "context": 8192,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "name": "EmbeddingGemma 2",
+  "open_weights": true,
+  "reasoning": false,
+  "release_date": "2026-10-06",
+  "temperature": false,
+  "tool_call": false
+}

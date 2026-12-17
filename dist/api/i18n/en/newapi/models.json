@@ -211,6 +211,16 @@
       "vendor_name": "Anthropic"
     },
     {
+      "description": "Cloudflare's open-weight decision model that returns probabilities for typed choice, score and yes/no questions about text or images",
+      "endpoints": null,
+      "icon": "",
+      "model_name": "clef",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Files,Open Weights,Vision,65.5K",
+      "vendor_name": "Sarvam AI"
+    },
+    {
       "description": "Mistral code model for low-latency completion, fill-in-the-middle, and code generation",
       "endpoints": null,
       "icon": "Mistral.Color",
@@ -1091,6 +1101,16 @@
       "vendor_name": "Zhipu AI"
     },
     {
+      "description": "Open multimodal embedding model for text, code, images, video and audio",
+      "endpoints": null,
+      "icon": "",
+      "model_name": "embeddinggemma-2",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Open Weights,8.2K",
+      "vendor_name": "Sarvam AI"
+    },
+    {
       "description": "Multi-agent model for routing expert agents across complex analytical tasks",
       "endpoints": null,
       "icon": "",
@@ -1485,6 +1505,16 @@
       "endpoints": null,
       "icon": "Gemini.Color",
       "model_name": "gemini-decision-1",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Files,Vision,Audio,262.1K",
+      "vendor_name": "Google"
+    },
+    {
+      "description": "Google's multimodal decision model that returns calibrated probabilities for up to 1,000 yes/no, choice and score questions over shared text, images, audio, video and PDFs",
+      "endpoints": null,
+      "icon": "Gemini.Color",
+      "model_name": "gemini-decision-2",
       "name_rule": 0,
       "status": 1,
       "tags": "Files,Vision,Audio,262.1K",
@@ -3621,6 +3651,16 @@
       "vendor_name": "Google"
     },
     {
+      "description": "Music generation and editing model for full-length 48 kHz stereo songs from text prompts and instrumental audio references, with multi-turn and stem edits",
+      "endpoints": null,
+      "icon": "Gemini.Color",
+      "model_name": "lyria-4",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Reasoning,Files,Audio,1M",
+      "vendor_name": "Google"
+    },
+    {
       "description": "Balanced Mistral model for enterprise assistants, multilingual work, and tools",
       "endpoints": null,
       "icon": "Mistral.Color",
@@ -3821,7 +3861,7 @@
       "vendor_name": "MiniMax (minimax.io)"
     },
     {
-      "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p and 768p",
+      "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p, 768p and 1080p",
       "endpoints": null,
       "icon": "Minimax.Color",
       "model_name": "MiniMax-H3-Max",
@@ -3831,7 +3871,7 @@
       "vendor_name": "MiniMax (minimax.io)"
     },
     {
-      "description": "Faster, lower-cost version of MiniMax H3 Max, post-trained by fal.ai on MiniMax H3, at 480p and 768p",
+      "description": "Faster, lower-cost version of MiniMax H3 Max, post-trained by fal.ai on MiniMax H3, at 480p, 768p and 1080p",
       "endpoints": null,
       "icon": "Minimax.Color",
       "model_name": "MiniMax-H3-Max-Turbo",
@@ -4461,6 +4501,16 @@
       "vendor_name": "Meta"
     },
     {
+      "description": "Image generation and editing model with clean lettering that combines up to 10 input images",
+      "endpoints": null,
+      "icon": "Meta.Color",
+      "model_name": "muse-image-2.0",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Files,Vision",
+      "vendor_name": "Meta"
+    },
+    {
       "description": "Muse Spark is a natively multimodal reasoning model with support for tool-use, visual chain of thought, and multi-agent orchestration.",
       "endpoints": null,
       "icon": "Meta.Color",
@@ -4508,6 +4558,16 @@
       "name_rule": 0,
       "status": 1,
       "tags": "Reasoning,Tools,Files,Vision,Audio,Deprecated,1M",
+      "vendor_name": "Meta"
+    },
+    {
+      "description": "Video model with synchronized audio from text, reference images, video and audio, with edits and continuations",
+      "endpoints": null,
+      "icon": "Meta.Color",
+      "model_name": "muse-video-2.0",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Files,Vision,Audio",
       "vendor_name": "Meta"
     },
     {
@@ -5979,6 +6039,16 @@
       "status": 1,
       "tags": "Reasoning,Tools,Files,Vision,Audio,1M",
       "vendor_name": "Alibaba"
+    },
+    {
+      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+      "endpoints": null,
+      "icon": "",
+      "model_name": "qwen38-27b",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Reasoning,Tools,Files,Open Weights,Vision,262.1K",
+      "vendor_name": "Sarvam AI"
     },
     {
       "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",

@@ -148,6 +148,32 @@
       "temperature": false,
       "tool_call": false
     },
+    "muse-image-2.0": {
+      "attachment": true,
+      "description": "Image generation and editing model with clean lettering that combines up to 10 input images",
+      "family": "muse-image",
+      "id": "muse-image-2.0",
+      "last_updated": "2026-12-16",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Muse Image 2",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-16",
+      "temperature": false,
+      "tool_call": false
+    },
     "muse-spark-1.1": {
       "attachment": true,
       "canonical_model_id": "meta/muse-spark-1.1",
@@ -390,6 +416,34 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
+    },
+    "muse-video-2.0": {
+      "attachment": true,
+      "description": "Video model with synchronized audio from text, reference images, video and audio, with edits and continuations",
+      "family": "muse-video",
+      "id": "muse-video-2.0",
+      "last_updated": "2026-12-16",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video"
+        ]
+      },
+      "name": "Muse Video 2",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-16",
+      "temperature": false,
+      "tool_call": false
     },
     "muse-wonder-1.0": {
       "attachment": true,

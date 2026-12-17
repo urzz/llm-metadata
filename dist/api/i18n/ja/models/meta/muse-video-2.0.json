@@ -1,0 +1,28 @@
+{
+  "attachment": true,
+  "description": "Video model with synchronized audio from text, reference images, video and audio, with edits and continuations",
+  "family": "muse-video",
+  "id": "muse-video-2.0",
+  "last_updated": "2026-12-16",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "name": "Muse Video 2",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-16",
+  "temperature": false,
+  "tool_call": false
+}

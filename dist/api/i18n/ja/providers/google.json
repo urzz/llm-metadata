@@ -1557,6 +1557,35 @@
       "temperature": false,
       "tool_call": false
     },
+    "gemini-decision-2": {
+      "attachment": true,
+      "description": "Google's multimodal decision model that returns calibrated probabilities for up to 1,000 yes/no, choice and score questions over shared text, images, audio, video and PDFs",
+      "family": "gemini-decision",
+      "id": "gemini-decision-2",
+      "last_updated": "2026-12-15",
+      "limit": {
+        "context": 262144,
+        "output": 1
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "decision"
+        ]
+      },
+      "name": "Gemini Decision 2",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-15",
+      "temperature": false,
+      "tool_call": false
+    },
     "gemini-embedding-001": {
       "attachment": false,
       "cost": {
@@ -2191,6 +2220,34 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-09-03",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": false
+    },
+    "lyria-4": {
+      "attachment": true,
+      "description": "Music generation and editing model for full-length 48 kHz stereo songs from text prompts and instrumental audio references, with multi-turn and stem edits",
+      "family": "lyria",
+      "id": "lyria-4",
+      "last_updated": "2026-12-15",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Lyria 4",
+      "open_weights": false,
+      "reasoning": true,
+      "release_date": "2026-12-15",
       "structured_output": false,
       "temperature": true,
       "tool_call": false

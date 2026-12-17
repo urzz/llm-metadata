@@ -4071,7 +4071,7 @@
         "last_updated": "2024-01",
         "limit": {
           "context": 32768,
-          "output": 4096
+          "output": 32768
         },
         "modalities": {
           "input": [
@@ -12502,6 +12502,35 @@
         "temperature": false,
         "tool_call": false
       },
+      "gemini-decision-2": {
+        "attachment": true,
+        "description": "Google's multimodal decision model that returns calibrated probabilities for up to 1,000 yes/no, choice and score questions over shared text, images, audio, video and PDFs",
+        "family": "gemini-decision",
+        "id": "gemini-decision-2",
+        "last_updated": "2026-12-15",
+        "limit": {
+          "context": 262144,
+          "output": 1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "decision"
+          ]
+        },
+        "name": "Gemini Decision 2",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-15",
+        "temperature": false,
+        "tool_call": false
+      },
       "gemini-embedding-001": {
         "attachment": false,
         "cost": {
@@ -13136,6 +13165,34 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-09-03",
+        "structured_output": false,
+        "temperature": true,
+        "tool_call": false
+      },
+      "lyria-4": {
+        "attachment": true,
+        "description": "Music generation and editing model for full-length 48 kHz stereo songs from text prompts and instrumental audio references, with multi-turn and stem edits",
+        "family": "lyria",
+        "id": "lyria-4",
+        "last_updated": "2026-12-15",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "name": "Lyria 4",
+        "open_weights": false,
+        "reasoning": true,
+        "release_date": "2026-12-15",
         "structured_output": false,
         "temperature": true,
         "tool_call": false
@@ -14195,6 +14252,32 @@
         "temperature": false,
         "tool_call": false
       },
+      "muse-image-2.0": {
+        "attachment": true,
+        "description": "Image generation and editing model with clean lettering that combines up to 10 input images",
+        "family": "muse-image",
+        "id": "muse-image-2.0",
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "name": "Muse Image 2",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-16",
+        "temperature": false,
+        "tool_call": false
+      },
       "muse-spark-1.1": {
         "attachment": true,
         "canonical_model_id": "meta/muse-spark-1.1",
@@ -14437,6 +14520,34 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "muse-video-2.0": {
+        "attachment": true,
+        "description": "Video model with synchronized audio from text, reference images, video and audio, with edits and continuations",
+        "family": "muse-video",
+        "id": "muse-video-2.0",
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "name": "Muse Video 2",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-16",
+        "temperature": false,
+        "tool_call": false
       },
       "muse-wonder-1.0": {
         "attachment": true,
@@ -14719,7 +14830,7 @@
       },
       "MiniMax-H3-Max": {
         "attachment": true,
-        "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p and 768p",
+        "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p, 768p and 1080p",
         "family": "minimax-h-max",
         "id": "MiniMax-H3-Max",
         "last_updated": "2026-08-26",
@@ -14747,7 +14858,7 @@
       },
       "MiniMax-H3-Max-Turbo": {
         "attachment": true,
-        "description": "Faster, lower-cost version of MiniMax H3 Max, post-trained by fal.ai on MiniMax H3, at 480p and 768p",
+        "description": "Faster, lower-cost version of MiniMax H3 Max, post-trained by fal.ai on MiniMax H3, at 480p, 768p and 1080p",
         "family": "minimax-h-max",
         "id": "MiniMax-H3-Max-Turbo",
         "last_updated": "2026-09-02",
@@ -24659,6 +24770,57 @@
     "iconURL": "https://models.dev/logos/sarvam.svg",
     "id": "sarvam",
     "models": {
+      "clef": {
+        "attachment": true,
+        "description": "Cloudflare's open-weight decision model that returns probabilities for typed choice, score and yes/no questions about text or images",
+        "family": "clef",
+        "id": "clef",
+        "last_updated": "2026-10-01",
+        "limit": {
+          "context": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Clef",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-10-01",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": false
+      },
+      "embeddinggemma-2": {
+        "attachment": false,
+        "description": "Open multimodal embedding model for text, code, images, video and audio",
+        "family": "gemma-embedding",
+        "id": "embeddinggemma-2",
+        "last_updated": "2026-10-06",
+        "limit": {
+          "context": 8192,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "name": "EmbeddingGemma 2",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-10-06",
+        "temperature": false,
+        "tool_call": false
+      },
       "gemma4": {
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
@@ -24794,6 +24956,47 @@
           }
         ],
         "release_date": "2026-08-26",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "qwen38-27b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen3.8-27b",
+        "cost": {
+          "cache_read": 0.05319149,
+          "input": 0.19148936,
+          "output": 2.44680851
+        },
+        "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+        "family": "qwen",
+        "id": "qwen38-27b",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-08-14",
+        "limit": {
+          "context": 262144,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen3.8 27B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-08-14",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -28853,9 +29056,9 @@
         "attachment": false,
         "canonical_model_id": "upstage/solar-mini-4-5",
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.1,
-          "output": 0.4
+          "cache_read": 0.003,
+          "input": 0.03,
+          "output": 0.12
         },
         "description": "Upstage's cost-efficient compact model for agentic use",
         "family": "solar-mini",

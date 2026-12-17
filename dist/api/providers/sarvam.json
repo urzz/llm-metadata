@@ -7,6 +7,57 @@
   "iconURL": "https://models.dev/logos/sarvam.svg",
   "id": "sarvam",
   "models": {
+    "clef": {
+      "attachment": true,
+      "description": "Cloudflare's open-weight decision model that returns probabilities for typed choice, score and yes/no questions about text or images",
+      "family": "clef",
+      "id": "clef",
+      "last_updated": "2026-10-01",
+      "limit": {
+        "context": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Clef",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-10-01",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": false
+    },
+    "embeddinggemma-2": {
+      "attachment": false,
+      "description": "Open multimodal embedding model for text, code, images, video and audio",
+      "family": "gemma-embedding",
+      "id": "embeddinggemma-2",
+      "last_updated": "2026-10-06",
+      "limit": {
+        "context": 8192,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "embedding"
+        ]
+      },
+      "name": "EmbeddingGemma 2",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-10-06",
+      "temperature": false,
+      "tool_call": false
+    },
     "gemma4": {
       "attachment": true,
       "canonical_model_id": "google/gemma-4-31b-it",
@@ -142,6 +193,47 @@
         }
       ],
       "release_date": "2026-08-26",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen38-27b": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.8-27b",
+      "cost": {
+        "cache_read": 0.05319149,
+        "input": 0.19148936,
+        "output": 2.44680851
+      },
+      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+      "family": "qwen",
+      "id": "qwen38-27b",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.8 27B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-08-14",
       "structured_output": true,
       "temperature": true,
       "tool_call": true

@@ -166,7 +166,7 @@
       "iconURL": "https://models.dev/logos/google.svg",
       "id": "google",
       "lobeIcon": "Gemini.Color",
-      "modelCount": 56,
+      "modelCount": 58,
       "name": "Google"
     },
     {
@@ -224,7 +224,7 @@
       "iconURL": "https://models.dev/logos/meta.svg",
       "id": "meta",
       "lobeIcon": "Meta.Color",
-      "modelCount": 9,
+      "modelCount": 11,
       "name": "Meta"
     },
     {
@@ -380,7 +380,7 @@
       "doc": "https://docs.sarvam.ai/api/token-factory/models",
       "iconURL": "https://models.dev/logos/sarvam.svg",
       "id": "sarvam",
-      "modelCount": 6,
+      "modelCount": 9,
       "name": "Sarvam AI"
     },
     {

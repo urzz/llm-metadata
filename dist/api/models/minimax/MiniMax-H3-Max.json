@@ -1,6 +1,6 @@
 {
   "attachment": true,
-  "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p and 768p",
+  "description": "Fast video model post-trained by fal.ai on MiniMax H3, with synchronized audio at 480p, 768p and 1080p",
   "family": "minimax-h-max",
   "id": "MiniMax-H3-Max",
   "last_updated": "2026-08-26",

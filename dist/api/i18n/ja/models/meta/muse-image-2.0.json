@@ -1,0 +1,26 @@
+{
+  "attachment": true,
+  "description": "Image generation and editing model with clean lettering that combines up to 10 input images",
+  "family": "muse-image",
+  "id": "muse-image-2.0",
+  "last_updated": "2026-12-16",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "name": "Muse Image 2",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-16",
+  "temperature": false,
+  "tool_call": false
+}

@@ -1,0 +1,28 @@
+{
+  "attachment": true,
+  "description": "Music generation and editing model for full-length 48 kHz stereo songs from text prompts and instrumental audio references, with multi-turn and stem edits",
+  "family": "lyria",
+  "id": "lyria-4",
+  "last_updated": "2026-12-15",
+  "limit": {
+    "context": 1048576,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "name": "Lyria 4",
+  "open_weights": false,
+  "reasoning": true,
+  "release_date": "2026-12-15",
+  "structured_output": false,
+  "temperature": true,
+  "tool_call": false
+}
