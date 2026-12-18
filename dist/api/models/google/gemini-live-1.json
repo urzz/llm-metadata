@@ -1,0 +1,30 @@
+{
+  "attachment": true,
+  "description": "Production real-time conversational audio and video model with configurable background reasoning",
+  "family": "gemini-live",
+  "id": "gemini-live-1",
+  "last_updated": "2026-12-16",
+  "limit": {
+    "context": 131072,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "name": "Gemini Live 1",
+  "open_weights": false,
+  "reasoning": true,
+  "release_date": "2026-12-16",
+  "structured_output": false,
+  "temperature": true,
+  "tool_call": true
+}
