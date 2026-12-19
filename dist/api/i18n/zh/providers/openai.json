@@ -3433,6 +3433,34 @@
       "temperature": false,
       "tool_call": true
     },
+    "gpt-live-1.2": {
+      "attachment": true,
+      "description": "Full-duplex voice model that can also watch live video from the caller's camera or screen while it listens and speaks",
+      "family": "gpt-live",
+      "id": "gpt-live-1.2",
+      "last_updated": "2026-12-18",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "GPT-Live 1.2",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-18",
+      "temperature": false,
+      "tool_call": true
+    },
     "gpt-live-transcribe": {
       "attachment": true,
       "description": "Low-latency streaming speech-to-text model with keyword and language hints",
@@ -3674,6 +3702,7 @@
       "description": "Streaming speech-to-text model for low-latency transcript deltas from live audio",
       "family": "whisper",
       "id": "gpt-realtime-whisper",
+      "knowledge": "2024-09-30",
       "last_updated": "2026-05-07",
       "limit": {
         "context": 16000,

@@ -401,6 +401,16 @@
       "vendor_name": "Cohere"
     },
     {
+      "description": "First model in ByteDance's Coze series, tuned for enterprise production work with stronger coding and agent capabilities and better token efficiency",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "coze-2-2-turbo-261215",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,多模态,音频,1M",
+      "vendor_name": "Volcengine Ark"
+    },
+    {
       "description": "Alibaba Model Studio decision model that returns probabilities and confidence for typed classification, yes/no and score questions about text and images",
       "endpoints": null,
       "icon": "Qwen.Color",
@@ -458,6 +468,16 @@
       "name_rule": 0,
       "status": 1,
       "tags": "推理,工具,开源权重,262.1K",
+      "vendor_name": "Thinking Machines"
+    },
+    {
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "endpoints": null,
+      "icon": "",
+      "model_name": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,开源权重,测试版,262.1K",
       "vendor_name": "Thinking Machines"
     },
     {
@@ -617,7 +637,7 @@
       "model_name": "DeepSeek-V3.2",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,工具,开源权重,163.8K",
+      "tags": "推理,工具,开源权重,164K",
       "vendor_name": "DeepSeek"
     },
     {
@@ -801,6 +821,16 @@
       "vendor_name": "DeepSeek"
     },
     {
+      "description": "deepseek-v4.1-flash-1214-fast 是由 deepseek 提供的人工智能模型。",
+      "endpoints": null,
+      "icon": "DeepSeek.Color",
+      "model_name": "deepseek-v4.1-flash-1214-fast",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,开源权重,多模态,1M",
+      "vendor_name": "DeepSeek"
+    },
+    {
       "description": "deepseek-v4.1-flash-fast 是由 deepseek 提供的人工智能模型。",
       "endpoints": null,
       "icon": "DeepSeek.Color",
@@ -931,6 +961,16 @@
       "vendor_name": "Volcengine Ark Coding Plan"
     },
     {
+      "description": "ByteDance Seed character model for role-play and story narration, with long narrated stories and multi-character plot interaction",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "doubao-seed-character-251128",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "工具,131.1K",
+      "vendor_name": "Volcengine Ark"
+    },
+    {
       "description": "字节跳动 Seed 模型，针对角色驱动对话与一致的对话行为优化",
       "endpoints": null,
       "icon": "Doubao.Color",
@@ -1005,6 +1045,16 @@
       "endpoints": null,
       "icon": "Doubao.Color",
       "model_name": "doubao-seedance-2-5-flash-261115",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "文件,多模态,音频",
+      "vendor_name": "Volcengine Ark"
+    },
+    {
+      "description": "ByteDance multimodal audio-video model with up to 30-second generation, stronger high-motion quality and instruction following, reference inputs, video editing and extension.",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "doubao-seedance-2-6-261215",
       "name_rule": 0,
       "status": 1,
       "tags": "文件,多模态,音频",
@@ -1177,7 +1227,7 @@
       "model_name": "gemini-2.5-flash-image",
       "name_rule": 0,
       "status": 1,
-      "tags": "文件,多模态,已弃用,65.5K",
+      "tags": "文件,多模态,65.5K",
       "vendor_name": "Google"
     },
     {
@@ -1197,7 +1247,7 @@
       "model_name": "gemini-2.5-flash-native-audio-preview-12-2025",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,工具,文件,多模态,音频,已弃用,131.1K",
+      "tags": "推理,工具,文件,多模态,音频,测试版,131.1K",
       "vendor_name": "Google"
     },
     {
@@ -1207,7 +1257,7 @@
       "model_name": "gemini-2.5-flash-preview-tts",
       "name_rule": 0,
       "status": 1,
-      "tags": "音频,已弃用,8.2K",
+      "tags": "音频,测试版,8.2K",
       "vendor_name": "Google"
     },
     {
@@ -1227,7 +1277,7 @@
       "model_name": "gemini-2.5-pro-preview-tts",
       "name_rule": 0,
       "status": 1,
-      "tags": "音频,已弃用,8.2K",
+      "tags": "音频,测试版,8.2K",
       "vendor_name": "Google"
     },
     {
@@ -1267,7 +1317,7 @@
       "model_name": "gemini-3.1-flash-lite",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,工具,文件,多模态,音频,已弃用,1M",
+      "tags": "推理,工具,文件,多模态,音频,1M",
       "vendor_name": "Google"
     },
     {
@@ -1297,7 +1347,7 @@
       "model_name": "gemini-3.1-flash-tts-preview",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,音频,已弃用,8.2K",
+      "tags": "推理,音频,测试版,8.2K",
       "vendor_name": "Google"
     },
     {
@@ -1527,7 +1577,7 @@
       "model_name": "gemini-embedding-001",
       "name_rule": 0,
       "status": 1,
-      "tags": "已弃用,2K",
+      "tags": "2K",
       "vendor_name": "Google"
     },
     {
@@ -1555,6 +1605,16 @@
       "endpoints": null,
       "icon": "Gemini.Color",
       "model_name": "gemini-flash-lite-latest",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,多模态,音频,1M",
+      "vendor_name": "Google"
+    },
+    {
+      "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
+      "endpoints": null,
+      "icon": "Gemini.Color",
+      "model_name": "gemini-helium",
       "name_rule": 0,
       "status": 1,
       "tags": "推理,工具,文件,多模态,音频,1M",
@@ -2711,6 +2771,16 @@
       "vendor_name": "OpenAI"
     },
     {
+      "description": "Full-duplex voice model that can also watch live video from the caller's camera or screen while it listens and speaks",
+      "endpoints": null,
+      "icon": "OpenAI",
+      "model_name": "gpt-live-1.2",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "工具,文件,音频",
+      "vendor_name": "OpenAI"
+    },
+    {
       "description": "Low-latency streaming speech-to-text model with keyword and language hints",
       "endpoints": null,
       "icon": "OpenAI",
@@ -2877,7 +2947,7 @@
       "model_name": "grok-4.20-multi-agent-0309",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,文件,多模态,1M",
+      "tags": "推理,文件,多模态,测试版,1M",
       "vendor_name": "SpaceXSI"
     },
     {
@@ -3137,7 +3207,7 @@
       "model_name": "hy3",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,工具,开源权重,已弃用,256K",
+      "tags": "推理,工具,开源权重,256K",
       "vendor_name": "Tencent TokenHub"
     },
     {
@@ -3147,7 +3217,7 @@
       "model_name": "hy3-202608",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,工具,开源权重,已弃用,256K",
+      "tags": "推理,工具,开源权重,256K",
       "vendor_name": "Tencent Token Plan"
     },
     {
@@ -3638,6 +3708,16 @@
       "name_rule": 0,
       "status": 1,
       "tags": "推理,工具,文件,开源权重,多模态,1M",
+      "vendor_name": "LongCat"
+    },
+    {
+      "description": "Meituan's fast multimodal reasoning model preview for agentic coding, with visual understanding and a 1M-token context window",
+      "endpoints": null,
+      "icon": "LongCat.Color",
+      "model_name": "LongCat-2.6-Flash-Preview",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,多模态,测试版,1M",
       "vendor_name": "LongCat"
     },
     {
@@ -4158,6 +4238,26 @@
       "name_rule": 0,
       "status": 1,
       "tags": "工具,文件,开源权重,多模态,262.1K",
+      "vendor_name": "Mistral"
+    },
+    {
+      "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "mistral-5-flash",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,开源权重,多模态,测试版,1M",
+      "vendor_name": "Mistral"
+    },
+    {
+      "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "mistral-5-nano",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,开源权重,多模态,测试版,1M",
       "vendor_name": "Mistral"
     },
     {
@@ -6488,6 +6588,16 @@
       "name_rule": 0,
       "status": 1,
       "tags": "文件,音频",
+      "vendor_name": "StepFun (Global)"
+    },
+    {
+      "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
+      "endpoints": null,
+      "icon": "Stepfun",
+      "model_name": "stepaudio-3-chat",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "工具,文件,音频",
       "vendor_name": "StepFun (Global)"
     },
     {

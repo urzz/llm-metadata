@@ -11143,7 +11143,6 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2025-10-02",
-        "status": "deprecated",
         "temperature": true,
         "tool_call": false,
         "type": "image"
@@ -11222,7 +11221,7 @@
         "open_weights": false,
         "reasoning": true,
         "release_date": "2025-12-12",
-        "status": "deprecated",
+        "status": "beta",
         "structured_output": false,
         "temperature": true,
         "tool_call": true
@@ -11254,7 +11253,7 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2025-05-01",
-        "status": "deprecated",
+        "status": "beta",
         "temperature": true,
         "tool_call": false,
         "type": "speech"
@@ -11331,7 +11330,7 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2025-05-01",
-        "status": "deprecated",
+        "status": "beta",
         "temperature": true,
         "tool_call": false,
         "type": "speech"
@@ -11518,7 +11517,6 @@
           }
         ],
         "release_date": "2026-05-07",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -11649,7 +11647,7 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-04-15",
-        "status": "deprecated",
+        "status": "beta",
         "temperature": true,
         "tool_call": false,
         "type": "speech"
@@ -12558,7 +12556,6 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2025-07-14",
-        "status": "deprecated",
         "temperature": false,
         "tool_call": false,
         "type": "embedding"
@@ -12690,6 +12687,55 @@
           }
         ],
         "release_date": "2026-07-21",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "gemini-helium": {
+        "attachment": true,
+        "canonical_model_id": "google/gemini-helium",
+        "cost": {
+          "cache_read": 0.075,
+          "input": 1.5,
+          "input_audio": 1.5,
+          "output": 7.5
+        },
+        "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
+        "family": "gemini",
+        "id": "gemini-helium",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Gemini Helium",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-18",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -14157,6 +14203,43 @@
         "release_date": "2026-11-02",
         "temperature": false,
         "tool_call": true
+      },
+      "LongCat-2.6-Flash-Preview": {
+        "attachment": true,
+        "canonical_model_id": "meituan/longcat-2.6-flash-preview",
+        "description": "Meituan's fast multimodal reasoning model preview for agentic coding, with visual understanding and a 1M-token context window",
+        "family": "longcat-flash",
+        "id": "LongCat-2.6-Flash-Preview",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "LongCat-2.6-Flash-Preview",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-12-18",
+        "status": "beta",
+        "temperature": false,
+        "tool_call": true
       }
     },
     "name": "LongCat",
@@ -14305,7 +14388,7 @@
             "image"
           ]
         },
-        "name": "Muse Image",
+        "name": "Muse Image 1",
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-07-07",
@@ -15202,7 +15285,7 @@
         ],
         "release_date": "2026-06-01",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M3.1-Flash": {
@@ -15248,7 +15331,7 @@
         ],
         "release_date": "2026-10-19",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M4": {
@@ -16127,7 +16210,7 @@
         ],
         "release_date": "2026-06-01",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M3.1-Flash": {
@@ -16173,7 +16256,7 @@
         ],
         "release_date": "2026-10-19",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M4": {
@@ -16504,7 +16587,7 @@
       "priority": 4
     },
     "currency": "CNY",
-    "doc": "https://platform.minimaxi.com/docs/token-plan/intro",
+    "doc": "https://platform.minimaxi.com/docs/m-plan/intro",
     "env": [
       "MINIMAX_API_KEY"
     ],
@@ -16874,7 +16957,7 @@
         "release_date": "2026-06-01",
         "status": "deprecated",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M3.1-Flash": {
@@ -16921,7 +17004,7 @@
         ],
         "release_date": "2026-10-19",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M3.1-Flash-Preview": {
@@ -16968,7 +17051,7 @@
         ],
         "release_date": "2026-09-27",
         "status": "deprecated",
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M4": {
@@ -17054,7 +17137,7 @@
       "owner": "minimax",
       "priority": 5
     },
-    "doc": "https://platform.minimax.io/docs/token-plan/intro",
+    "doc": "https://platform.minimax.io/docs/m-plan/intro",
     "env": [
       "MINIMAX_API_KEY"
     ],
@@ -17424,7 +17507,7 @@
         "release_date": "2026-06-01",
         "status": "deprecated",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M3.1-Flash": {
@@ -17471,7 +17554,7 @@
         ],
         "release_date": "2026-10-19",
         "structured_output": false,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M3.1-Flash-Preview": {
@@ -17518,7 +17601,7 @@
         ],
         "release_date": "2026-09-27",
         "status": "deprecated",
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "MiniMax-M4": {
@@ -17943,6 +18026,96 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2025-12-02",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "mistral-5-flash": {
+        "attachment": true,
+        "canonical_model_id": "mistral/mistral-5-flash",
+        "cost": {
+          "cache_read": 0.025,
+          "input": 0.21,
+          "output": 0.6
+        },
+        "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+        "family": "mistral-flash",
+        "id": "mistral-5-flash",
+        "last_updated": "2026-12-17",
+        "limit": {
+          "context": 1048576,
+          "output": 256000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Mistral 5 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-17",
+        "status": "beta",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "mistral-5-nano": {
+        "attachment": true,
+        "canonical_model_id": "mistral/mistral-5-nano",
+        "cost": {
+          "cache_read": 0.0125,
+          "input": 0.105,
+          "output": 0.3
+        },
+        "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+        "family": "mistral-nano",
+        "id": "mistral-5-nano",
+        "last_updated": "2026-12-17",
+        "limit": {
+          "context": 1048576,
+          "output": 256000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Mistral 5 Nano",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-17",
+        "status": "beta",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -23626,6 +23799,34 @@
         "temperature": false,
         "tool_call": true
       },
+      "gpt-live-1.2": {
+        "attachment": true,
+        "description": "Full-duplex voice model that can also watch live video from the caller's camera or screen while it listens and speaks",
+        "family": "gpt-live",
+        "id": "gpt-live-1.2",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        },
+        "name": "GPT-Live 1.2",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-18",
+        "temperature": false,
+        "tool_call": true
+      },
       "gpt-live-transcribe": {
         "attachment": true,
         "description": "Low-latency streaming speech-to-text model with keyword and language hints",
@@ -23867,6 +24068,7 @@
         "description": "Streaming speech-to-text model for low-latency transcript deltas from live audio",
         "family": "whisper",
         "id": "gpt-realtime-whisper",
+        "knowledge": "2024-09-30",
         "last_updated": "2026-05-07",
         "limit": {
           "context": 16000,
@@ -25633,6 +25835,38 @@
         "temperature": false,
         "tool_call": false
       },
+      "stepaudio-3-chat": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/stepaudio-3-chat",
+        "cost": {
+          "cache_read": 0.10427,
+          "input": 0.4022,
+          "output": 3.2772
+        },
+        "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
+        "family": "step-audio",
+        "id": "stepaudio-3-chat",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "StepAudio 3 Chat",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-18",
+        "temperature": true,
+        "tool_call": true
+      },
       "stepaudio-3-tts": {
         "attachment": false,
         "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
@@ -26060,6 +26294,38 @@
         "temperature": false,
         "tool_call": false
       },
+      "stepaudio-3-chat": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/stepaudio-3-chat",
+        "cost": {
+          "cache_read": 0.1,
+          "input": 0.5,
+          "output": 3.5
+        },
+        "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
+        "family": "step-audio",
+        "id": "stepaudio-3-chat",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "StepAudio 3 Chat",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-18",
+        "temperature": true,
+        "tool_call": true
+      },
       "stepaudio-3-tts": {
         "attachment": false,
         "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
@@ -26270,49 +26536,6 @@
           }
         ],
         "release_date": "2026-12-01",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "step-5-preview": {
-        "attachment": true,
-        "canonical_model_id": "stepfun/step-5-preview",
-        "description": "StepFun 面向下一代的旗舰基础模型，适用于编码和专业知识工作，原生支持文本、图像和视频输入，并具备 1M token 上下文窗口",
-        "family": "step",
-        "id": "step-5-preview",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-09-20",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Step 5 Preview",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2026-09-16",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -26558,49 +26781,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "step-5-preview": {
-        "attachment": true,
-        "canonical_model_id": "stepfun/step-5-preview",
-        "description": "StepFun 面向下一代的旗舰基础模型，适用于编码和专业知识工作，原生支持文本、图像和视频输入，并具备 1M token 上下文窗口",
-        "family": "step",
-        "id": "step-5-preview",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "last_updated": "2026-09-20",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Step 5 Preview",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2026-09-16",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "step-router-v1": {
         "attachment": false,
         "description": "阶跃星辰路由模型，将请求分发至合适的 Step 模型。",
@@ -26815,7 +26995,6 @@
           }
         ],
         "release_date": "2026-07-06",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -26862,7 +27041,6 @@
           }
         ],
         "release_date": "2026-07-06",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -27114,7 +27292,6 @@
           }
         ],
         "release_date": "2026-07-06",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -27988,6 +28165,55 @@
           }
         ],
         "release_date": "2026-12-14",
+        "temperature": true,
+        "tool_call": true
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving": {
+        "attachment": false,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+        "cost": {
+          "cache_read": 0.035,
+          "input": 0.35,
+          "output": 1.4
+        },
+        "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+        "family": "deepseek-flash",
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving",
+        "knowledge": "2025-05",
+        "last_updated": "2026-12-14",
+        "limit": {
+          "context": 262144,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash 1214",
+        "open_weights": true,
+        "provider": {
+          "api": "https://serving.thinkingmachines.dev/prod/anthropic/api/v1"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          },
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-14",
+        "status": "beta",
         "temperature": true,
         "tool_call": true
       },
@@ -29220,6 +29446,57 @@
     "id": "volcengine",
     "lobeIcon": "Doubao.Color",
     "models": {
+      "coze-2-2-turbo-261215": {
+        "attachment": true,
+        "canonical_model_id": "bytedance-seed/coze-2.2-turbo",
+        "cost": {
+          "cache_read": 0.02234,
+          "input": 0.44689,
+          "input_audio": 6.70339,
+          "output": 2.23446
+        },
+        "description": "First model in ByteDance's Coze series, tuned for enterprise production work with stronger coding and agent capabilities and better token efficiency",
+        "family": "coze-turbo",
+        "id": "coze-2-2-turbo-261215",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Coze 2.2 Turbo",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-16",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "doubao-embedding-vision-251215": {
         "attachment": true,
         "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
@@ -29675,7 +29952,7 @@
         "interleaved": {
           "field": "reasoning_content"
         },
-        "last_updated": "2026-12-15",
+        "last_updated": "2026-12-16",
         "limit": {
           "context": 1048576,
           "output": 262144
@@ -29706,8 +29983,51 @@
             ]
           }
         ],
-        "release_date": "2026-12-15",
+        "release_date": "2026-12-16",
         "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "doubao-seed-character-251128": {
+        "attachment": false,
+        "canonical_model_id": "bytedance-seed/seed-character-251128",
+        "cost": {
+          "cache_read": 0.02383,
+          "input": 0.11917,
+          "output": 0.29793,
+          "tiers": [
+            {
+              "cache_read": 0.02383,
+              "input": 0.17876,
+              "output": 0.89378,
+              "tier": {
+                "size": 32768,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "ByteDance Seed character model for role-play and story narration, with long narrated stories and multi-character plot interaction",
+        "family": "seed",
+        "id": "doubao-seed-character-251128",
+        "last_updated": "2026-04",
+        "limit": {
+          "context": 131072,
+          "input": 98304,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Seed Character 251128",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-04",
         "temperature": true,
         "tool_call": true
       },
@@ -29999,6 +30319,35 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-11-12",
+        "temperature": false,
+        "tool_call": false
+      },
+      "doubao-seedance-2-6-261215": {
+        "attachment": true,
+        "description": "ByteDance multimodal audio-video model with up to 30-second generation, stronger high-motion quality and instruction following, reference inputs, video editing and extension.",
+        "family": "seedance",
+        "id": "doubao-seedance-2-6-261215",
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        },
+        "name": "Seedance 2.6",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-16",
         "temperature": false,
         "tool_call": false
       }
@@ -30382,6 +30731,7 @@
           }
         ],
         "release_date": "2026-03-09",
+        "status": "beta",
         "structured_output": true,
         "temperature": true,
         "tool_call": false

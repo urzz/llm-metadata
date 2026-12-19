@@ -12281,6 +12281,46 @@
       "tags": []
     },
     {
+      "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
+      "firm": "google",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:gemini-color",
+      "id": "gemini-helium",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 65536,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemini Helium",
+      "price": {
+        "cacheRead": 0.075,
+        "cacheWrite": null,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "Production real-time conversational audio and video model with configurable background reasoning",
       "firm": "google",
       "flags": {
@@ -13679,6 +13719,44 @@
       "tags": []
     },
     {
+      "description": "Meituan's fast multimodal reasoning model preview for agentic coding, with visual understanding and a 1M-token context window",
+      "firm": "longcat",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:longcat-color",
+      "id": "LongCat-2.6-Flash-Preview",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "LongCat-2.6-Flash-Preview",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "Muse Ember 是 Meta 规模最小、效率最高的推理模型，专为代理全天重复执行的工作而打造：工具调用、编程子任务、路由、信息提取和长文档解析。它与 Muse Wonder 或 Muse Spark 搭配使用，由后者负责规划，Muse Ember 处理大量任务。",
       "firm": "meta",
       "flags": {
@@ -13785,7 +13863,7 @@
           "image"
         ]
       },
-      "name": "Muse Image",
+      "name": "Muse Image 1",
       "price": {
         "cacheRead": null,
         "cacheWrite": null,
@@ -14862,7 +14940,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -14900,7 +14978,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -15933,7 +16011,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -15971,7 +16049,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -16668,7 +16746,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -16706,7 +16784,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -16744,7 +16822,7 @@
         "image": true,
         "open_weights": false,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -17223,7 +17301,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -17261,7 +17339,7 @@
         "image": true,
         "open_weights": true,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -17299,7 +17377,7 @@
         "image": true,
         "open_weights": false,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:minimax-color",
@@ -17776,6 +17854,82 @@
         "output": 0.15
       },
       "releaseDate": "2025-12-02",
+      "tags": []
+    },
+    {
+      "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:mistral-color",
+      "id": "mistral-5-flash",
+      "knowledge": null,
+      "lastUpdated": "2026-12-17",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 256000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "price": {
+        "cacheRead": 0.025,
+        "cacheWrite": null,
+        "input": 0.21,
+        "output": 0.6
+      },
+      "releaseDate": "2026-12-17",
+      "tags": []
+    },
+    {
+      "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:mistral-color",
+      "id": "mistral-5-nano",
+      "knowledge": null,
+      "lastUpdated": "2026-12-17",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 256000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Nano",
+      "price": {
+        "cacheRead": 0.0125,
+        "cacheWrite": null,
+        "input": 0.105,
+        "output": 0.3
+      },
+      "releaseDate": "2026-12-17",
       "tags": []
     },
     {
@@ -21935,6 +22089,45 @@
       "tags": []
     },
     {
+      "description": "Full-duplex voice model that can also watch live video from the caller's camera or screen while it listens and speaks",
+      "firm": "openai",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:openai",
+      "id": "gpt-live-1.2",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "GPT-Live 1.2",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "Low-latency streaming speech-to-text model with keyword and language hints",
       "firm": "openai",
       "flags": {
@@ -22256,7 +22449,7 @@
       },
       "icon": "lb:openai",
       "id": "gpt-realtime-whisper",
-      "knowledge": null,
+      "knowledge": "2024-09-30",
       "lastUpdated": "2026-05-07",
       "maxCtxTokens": 16000,
       "maxOutputTokens": 2000,
@@ -23891,6 +24084,43 @@
       "tags": []
     },
     {
+      "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
+      "firm": "stepfun",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:stepfun",
+      "id": "stepaudio-3-chat",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 Chat",
+      "price": {
+        "cacheRead": 0.10427,
+        "cacheWrite": null,
+        "input": 0.4022,
+        "output": 3.2772
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
       "firm": "stepfun",
       "flags": {
@@ -24296,6 +24526,43 @@
       "tags": []
     },
     {
+      "description": "Speech-understanding chat model that takes spoken or written turns, reads tone and context, calls tools and replies in text",
+      "firm": "stepfun-ai",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:stepfun",
+      "id": "stepaudio-3-chat",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 Chat",
+      "price": {
+        "cacheRead": 0.1,
+        "cacheWrite": null,
+        "input": 0.5,
+        "output": 3.5
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
       "firm": "stepfun-ai",
       "flags": {
@@ -24477,44 +24744,6 @@
         "output": null
       },
       "releaseDate": "2026-12-01",
-      "tags": []
-    },
-    {
-      "description": "StepFun 面向下一代的旗舰基础模型，适用于编码和专业知识工作，原生支持文本、图像和视频输入，并具备 1M token 上下文窗口",
-      "firm": "stepfun-ai-step-plan",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:stepfun",
-      "id": "step-5-preview",
-      "knowledge": null,
-      "lastUpdated": "2026-09-20",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 65536,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Step 5 Preview",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-09-16",
       "tags": []
     },
     {
@@ -24735,44 +24964,6 @@
         "output": null
       },
       "releaseDate": "2026-12-01",
-      "tags": []
-    },
-    {
-      "description": "StepFun 面向下一代的旗舰基础模型，适用于编码和专业知识工作，原生支持文本、图像和视频输入，并具备 1M token 上下文窗口",
-      "firm": "stepfun-step-plan",
-      "flags": {
-        "attachment": true,
-        "audio": false,
-        "image": true,
-        "open_weights": true,
-        "reasoning": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "icon": "lb:stepfun",
-      "id": "step-5-preview",
-      "knowledge": null,
-      "lastUpdated": "2026-09-20",
-      "maxCtxTokens": 1000000,
-      "maxOutputTokens": 65536,
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Step 5 Preview",
-      "price": {
-        "cacheRead": null,
-        "cacheWrite": null,
-        "input": null,
-        "output": null
-      },
-      "releaseDate": "2026-09-16",
       "tags": []
     },
     {
@@ -25554,6 +25745,42 @@
       },
       "icon": "",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144",
+      "knowledge": "2025-05",
+      "lastUpdated": "2026-12-14",
+      "maxCtxTokens": 262144,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "price": {
+        "cacheRead": 0.035,
+        "cacheWrite": null,
+        "input": 0.35,
+        "output": 1.4
+      },
+      "releaseDate": "2026-12-14",
+      "tags": []
+    },
+    {
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "firm": "thinkingmachines",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving",
       "knowledge": "2025-05",
       "lastUpdated": "2026-12-14",
       "maxCtxTokens": 262144,
@@ -27097,6 +27324,46 @@
       "tags": []
     },
     {
+      "description": "First model in ByteDance's Coze series, tuned for enterprise production work with stronger coding and agent capabilities and better token efficiency",
+      "firm": "volcengine",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:doubao-color",
+      "id": "coze-2-2-turbo-261215",
+      "knowledge": null,
+      "lastUpdated": "2026-12-16",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Coze 2.2 Turbo",
+      "price": {
+        "cacheRead": 0.02234,
+        "cacheWrite": null,
+        "input": 0.44689,
+        "output": 2.23446
+      },
+      "releaseDate": "2026-12-16",
+      "tags": []
+    },
+    {
       "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
       "firm": "volcengine",
       "flags": {
@@ -27425,7 +27692,7 @@
       "icon": "lb:doubao-color",
       "id": "doubao-seed-2-2-turbo-261215",
       "knowledge": null,
-      "lastUpdated": "2026-12-15",
+      "lastUpdated": "2026-12-16",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 262144,
       "modalities": {
@@ -27447,7 +27714,43 @@
         "input": 0.44765,
         "output": 2.23823
       },
-      "releaseDate": "2026-12-15",
+      "releaseDate": "2026-12-16",
+      "tags": []
+    },
+    {
+      "description": "ByteDance Seed character model for role-play and story narration, with long narrated stories and multi-character plot interaction",
+      "firm": "volcengine",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:doubao-color",
+      "id": "doubao-seed-character-251128",
+      "knowledge": null,
+      "lastUpdated": "2026-04",
+      "maxCtxTokens": 131072,
+      "maxOutputTokens": 32768,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed Character 251128",
+      "price": {
+        "cacheRead": 0.02383,
+        "cacheWrite": null,
+        "input": 0.11917,
+        "output": 0.29793
+      },
+      "releaseDate": "2026-04",
       "tags": []
     },
     {
@@ -27762,6 +28065,46 @@
         "output": null
       },
       "releaseDate": "2026-11-12",
+      "tags": []
+    },
+    {
+      "description": "ByteDance multimodal audio-video model with up to 30-second generation, stronger high-motion quality and instruction following, reference inputs, video editing and extension.",
+      "firm": "volcengine",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:doubao-color",
+      "id": "doubao-seedance-2-6-261215",
+      "knowledge": null,
+      "lastUpdated": "2026-12-16",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video",
+          "audio"
+        ]
+      },
+      "name": "Seedance 2.6",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-16",
       "tags": []
     },
     {
