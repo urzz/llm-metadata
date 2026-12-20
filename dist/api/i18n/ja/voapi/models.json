@@ -10948,10 +10948,10 @@
       },
       "name": "Gemini 2.5 Pro",
       "price": {
-        "cacheRead": 0.075,
+        "cacheRead": 0.15,
         "cacheWrite": null,
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       },
       "releaseDate": "2025-06-17",
       "tags": []
@@ -11160,7 +11160,7 @@
         "open_weights": false,
         "reasoning": true,
         "temperature": true,
-        "tool_call": true
+        "tool_call": false
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.1-flash-lite-image",
@@ -11238,7 +11238,7 @@
         "audio": true,
         "image": false,
         "open_weights": false,
-        "reasoning": true,
+        "reasoning": false,
         "temperature": true,
         "tool_call": false
       },
@@ -11567,10 +11567,10 @@
       },
       "name": "Gemini 3.6 Flash",
       "price": {
-        "cacheRead": 0.075,
+        "cacheRead": 0.15,
         "cacheWrite": null,
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       },
       "releaseDate": "2026-07-21",
       "tags": []
@@ -11607,10 +11607,10 @@
       },
       "name": "Gemini 3.7 Flash",
       "price": {
-        "cacheRead": 0.075,
+        "cacheRead": 0.15,
         "cacheWrite": null,
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       },
       "releaseDate": "2026-08-13",
       "tags": []
@@ -11647,10 +11647,10 @@
       },
       "name": "Gemini 3.8 Flash",
       "price": {
-        "cacheRead": 0.075,
+        "cacheRead": 0.15,
         "cacheWrite": null,
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       },
       "releaseDate": "2026-09-02",
       "tags": []
@@ -12232,10 +12232,10 @@
       },
       "name": "Gemini Flash Latest",
       "price": {
-        "cacheRead": 0.075,
+        "cacheRead": 0.15,
         "cacheWrite": null,
-        "input": 0.75,
-        "output": 3.75
+        "input": 1.5,
+        "output": 7.5
       },
       "releaseDate": "2026-09-02",
       "tags": []
@@ -12796,7 +12796,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemma-4-31b-it",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-04-02",
       "maxCtxTokens": 262144,
       "maxOutputTokens": 32768,
@@ -27332,7 +27332,7 @@
         "image": true,
         "open_weights": false,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:doubao-color",
@@ -27686,7 +27686,7 @@
         "image": true,
         "open_weights": false,
         "reasoning": true,
-        "temperature": true,
+        "temperature": false,
         "tool_call": true
       },
       "icon": "lb:doubao-color",
