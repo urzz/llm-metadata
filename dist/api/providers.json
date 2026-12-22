@@ -116,7 +116,7 @@
       "iconURL": "https://models.dev/logos/anthropic.svg",
       "id": "anthropic",
       "lobeIcon": "Claude.Color",
-      "modelCount": 16,
+      "modelCount": 18,
       "name": "Anthropic"
     },
     {
@@ -188,7 +188,7 @@
       "iconURL": "https://models.dev/logos/kimi-code-plan-cn.svg",
       "id": "kimi-code-plan-cn",
       "lobeIcon": "Kimi.Color",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Kimi For Coding (kimi.com)",
       "subscription": true
     },
@@ -202,7 +202,7 @@
       "iconURL": "https://models.dev/logos/kimi-code-plan-global.svg",
       "id": "kimi-code-plan-global",
       "lobeIcon": "Kimi.Color",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Kimi For Coding (kimi.ai)",
       "subscription": true
     },
@@ -287,7 +287,7 @@
       "iconURL": "https://models.dev/logos/mistral.svg",
       "id": "mistral",
       "lobeIcon": "Mistral.Color",
-      "modelCount": 35,
+      "modelCount": 40,
       "name": "Mistral"
     },
     {
@@ -403,7 +403,7 @@
       "iconURL": "https://models.dev/logos/stepfun.svg",
       "id": "stepfun",
       "lobeIcon": "Stepfun",
-      "modelCount": 14,
+      "modelCount": 15,
       "name": "StepFun (China)"
     },
     {
@@ -533,7 +533,7 @@
       "iconURL": "https://models.dev/logos/volcengine-coding-plan.svg",
       "id": "volcengine-coding-plan",
       "lobeIcon": "Doubao.Color",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "Volcengine Ark Coding Plan",
       "subscription": true
     },

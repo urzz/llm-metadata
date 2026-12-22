@@ -432,6 +432,31 @@
       "tool_call": false,
       "type": "speech"
     },
+    "stepaudio-3-asr": {
+      "attachment": true,
+      "description": "High-accuracy, low-latency speech recognition model for incremental streaming and offline audio transcription",
+      "family": "step-asr",
+      "id": "stepaudio-3-asr",
+      "last_updated": "2026-12-18",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 ASR",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-18",
+      "temperature": false,
+      "tool_call": false
+    },
     "stepaudio-3-asr-max": {
       "attachment": true,
       "description": "StepFun's largest speech recognition model, with context-aware transcription of names, terms, dialects and singing",
@@ -494,7 +519,7 @@
       "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
       "family": "step-tts",
       "id": "stepaudio-3-tts",
-      "last_updated": "2026-09-15",
+      "last_updated": "2026-12-18",
       "limit": {
         "context": 0,
         "output": 0

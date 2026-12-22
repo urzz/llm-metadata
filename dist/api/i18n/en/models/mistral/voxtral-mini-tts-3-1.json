@@ -1,0 +1,26 @@
+{
+  "attachment": false,
+  "description": "Expressive multilingual text-to-speech model with voice cloning, voice localization, and realtime streaming",
+  "family": "voxtral-tts",
+  "id": "voxtral-mini-tts-3-1",
+  "last_updated": "2026-12-21",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "Voxtral Mini TTS 3.1",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-21",
+  "status": "beta",
+  "temperature": false,
+  "tool_call": false
+}

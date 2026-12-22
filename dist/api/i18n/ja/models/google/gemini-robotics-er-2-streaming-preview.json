@@ -3,6 +3,7 @@
   "description": "Live API robotics model for low-latency robot agents over continuous audio and video",
   "family": "gemini-robotics-er-live",
   "id": "gemini-robotics-er-2-streaming-preview",
+  "knowledge": "2025-01",
   "last_updated": "2026-07-30",
   "limit": {
     "context": 131072,

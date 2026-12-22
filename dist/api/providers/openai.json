@@ -3710,6 +3710,7 @@
       },
       "modalities": {
         "input": [
+          "text",
           "audio"
         ],
         "output": [

@@ -2548,6 +2548,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "providerId": "anthropic",
+      "updated": "2026-12-21"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "claude-sonnet-4-6",
       "name": "Claude Sonnet 4.6",
       "providerId": "anthropic",
@@ -2574,6 +2585,17 @@
       "name": "Claude Sonnet 5.5",
       "providerId": "anthropic",
       "updated": "2026-09-28"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "providerId": "anthropic",
+      "updated": "2026-12-21"
     },
     {
       "flags": {
@@ -3912,6 +3934,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "providerId": "kimi-code-plan-cn",
+      "updated": "2026-12-22"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "kimi-for-coding",
       "name": "Kimi K2.8 Preview",
       "providerId": "kimi-code-plan-cn",
@@ -3971,6 +4004,17 @@
       "name": "Kimi K3.1 Pro Highspeed",
       "providerId": "kimi-code-plan-global",
       "updated": "2026-10-23"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "providerId": "kimi-code-plan-global",
+      "updated": "2026-12-22"
     },
     {
       "flags": {
@@ -5151,6 +5195,17 @@
     },
     {
       "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "codestral-embed-2505",
+      "name": "Codestral Embed",
+      "providerId": "mistral",
+      "updated": "2025-05-28"
+    },
+    {
+      "flags": {
         "attachment": true,
         "reasoning": false,
         "tool_call": true
@@ -5441,6 +5496,17 @@
         "reasoning": false,
         "tool_call": false
       },
+      "id": "voxtral-mini-transcribe-3-1",
+      "name": "Voxtral Mini Transcribe 3.1",
+      "providerId": "mistral",
+      "updated": "2026-12-21"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
       "id": "voxtral-mini-transcribe-realtime-2602",
       "name": "Voxtral Mini Transcribe Realtime",
       "providerId": "mistral",
@@ -5459,6 +5525,17 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "voxtral-mini-transcribe-realtime-3-1",
+      "name": "Voxtral Mini Transcribe Realtime 3.1",
+      "providerId": "mistral",
+      "updated": "2026-12-21"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": false,
         "tool_call": false
@@ -5467,6 +5544,17 @@
       "name": "Voxtral TTS 3",
       "providerId": "mistral",
       "updated": "2026-10-20"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "voxtral-mini-tts-3-1",
+      "name": "Voxtral Mini TTS 3.1",
+      "providerId": "mistral",
+      "updated": "2026-12-21"
     },
     {
       "flags": {
@@ -5511,6 +5599,17 @@
       "name": "Voxtral Small Transcribe 3",
       "providerId": "mistral",
       "updated": "2026-10-20"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "voxtral-small-transcribe-3-1",
+      "name": "Voxtral Small Transcribe 3.1",
+      "providerId": "mistral",
+      "updated": "2026-12-21"
     },
     {
       "flags": {
@@ -7069,6 +7168,17 @@
         "reasoning": false,
         "tool_call": false
       },
+      "id": "stepaudio-3-asr",
+      "name": "StepAudio 3 ASR",
+      "providerId": "stepfun",
+      "updated": "2026-12-18"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
       "id": "stepaudio-3-asr-max",
       "name": "StepAudio 3 ASR Max",
       "providerId": "stepfun",
@@ -7094,7 +7204,7 @@
       "id": "stepaudio-3-tts",
       "name": "StepAudio 3 TTS",
       "providerId": "stepfun",
-      "updated": "2026-09-15"
+      "updated": "2026-12-18"
     },
     {
       "flags": {
@@ -7226,7 +7336,7 @@
       "id": "stepaudio-3-tts",
       "name": "StepAudio 3 TTS",
       "providerId": "stepfun-ai",
-      "updated": "2026-09-15"
+      "updated": "2026-12-18"
     },
     {
       "flags": {
@@ -8272,6 +8382,17 @@
       "name": "Seedance 2.6",
       "providerId": "volcengine",
       "updated": "2026-12-16"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "doubao-embedding-vision",
+      "name": "Doubao Embedding Vision",
+      "providerId": "volcengine-coding-plan",
+      "updated": "2025-12-15"
     },
     {
       "flags": {
@@ -9622,7 +9743,7 @@
       "iconURL": "https://models.dev/logos/anthropic.svg",
       "id": "anthropic",
       "lobeIcon": "Claude.Color",
-      "modelCount": 16,
+      "modelCount": 18,
       "name": "Anthropic"
     },
     {
@@ -9694,7 +9815,7 @@
       "iconURL": "https://models.dev/logos/kimi-code-plan-cn.svg",
       "id": "kimi-code-plan-cn",
       "lobeIcon": "Kimi.Color",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Kimi For Coding (kimi.com)",
       "subscription": true
     },
@@ -9708,7 +9829,7 @@
       "iconURL": "https://models.dev/logos/kimi-code-plan-global.svg",
       "id": "kimi-code-plan-global",
       "lobeIcon": "Kimi.Color",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Kimi For Coding (kimi.ai)",
       "subscription": true
     },
@@ -9793,7 +9914,7 @@
       "iconURL": "https://models.dev/logos/mistral.svg",
       "id": "mistral",
       "lobeIcon": "Mistral.Color",
-      "modelCount": 35,
+      "modelCount": 40,
       "name": "Mistral"
     },
     {
@@ -9909,7 +10030,7 @@
       "iconURL": "https://models.dev/logos/stepfun.svg",
       "id": "stepfun",
       "lobeIcon": "Stepfun",
-      "modelCount": 14,
+      "modelCount": 15,
       "name": "StepFun (China)"
     },
     {
@@ -10039,7 +10160,7 @@
       "iconURL": "https://models.dev/logos/volcengine-coding-plan.svg",
       "id": "volcengine-coding-plan",
       "lobeIcon": "Doubao.Color",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "Volcengine Ark Coding Plan",
       "subscription": true
     },

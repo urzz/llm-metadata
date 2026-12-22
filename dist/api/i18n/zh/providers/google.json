@@ -2038,6 +2038,7 @@
       "description": "Embodied reasoning model for robotics: spatial understanding, video progress, and multi-robot orchestration",
       "family": "gemini-robotics-er",
       "id": "gemini-robotics-er-2-preview",
+      "knowledge": "2025-01",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 131072,
@@ -2068,6 +2069,7 @@
       "description": "Live API robotics model for low-latency robot agents over continuous audio and video",
       "family": "gemini-robotics-er-live",
       "id": "gemini-robotics-er-2-streaming-preview",
+      "knowledge": "2025-01",
       "last_updated": "2026-07-30",
       "limit": {
         "context": 131072,
@@ -2152,6 +2154,7 @@
       "description": "开源 Gemma 指令模型，面向高效对话与自托管部署",
       "family": "gemma",
       "id": "gemma-4-26b-a4b-it",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
@@ -2240,6 +2243,7 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-11-19",
+      "structured_output": false,
       "temperature": false,
       "tool_call": false
     },

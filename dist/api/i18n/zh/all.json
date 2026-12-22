@@ -8732,6 +8732,54 @@
         "temperature": false,
         "tool_call": true
       },
+      "claude-opus-5-6": {
+        "attachment": true,
+        "canonical_model_id": "anthropic/claude-opus-5-6",
+        "cost": {
+          "cache_read": 0.2,
+          "cache_write": 5,
+          "input": 4,
+          "output": 20
+        },
+        "description": "用于长期运行的智能体式编码和知识工作的 Claude 模型",
+        "family": "claude-opus",
+        "id": "claude-opus-5-6",
+        "knowledge": "2026-10",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Claude Opus 5.6",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-21",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "claude-sonnet-4-6": {
         "attachment": true,
         "cost": {
@@ -8879,6 +8927,54 @@
           }
         ],
         "release_date": "2026-09-28",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "claude-sonnet-5-6": {
+        "attachment": true,
+        "canonical_model_id": "anthropic/claude-sonnet-5-6",
+        "cost": {
+          "cache_read": 0.1,
+          "cache_write": 2.5,
+          "input": 2,
+          "output": 10
+        },
+        "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+        "family": "claude-sonnet",
+        "id": "claude-sonnet-5-6",
+        "knowledge": "2026-10",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Claude Sonnet 5.6",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-21",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -12986,6 +13082,7 @@
         "description": "Embodied reasoning model for robotics: spatial understanding, video progress, and multi-robot orchestration",
         "family": "gemini-robotics-er",
         "id": "gemini-robotics-er-2-preview",
+        "knowledge": "2025-01",
         "last_updated": "2026-07-30",
         "limit": {
           "context": 131072,
@@ -13016,6 +13113,7 @@
         "description": "Live API robotics model for low-latency robot agents over continuous audio and video",
         "family": "gemini-robotics-er-live",
         "id": "gemini-robotics-er-2-streaming-preview",
+        "knowledge": "2025-01",
         "last_updated": "2026-07-30",
         "limit": {
           "context": 131072,
@@ -13100,6 +13198,7 @@
         "description": "开源 Gemma 指令模型，面向高效对话与自托管部署",
         "family": "gemma",
         "id": "gemma-4-26b-a4b-it",
+        "knowledge": "2025-01",
         "last_updated": "2026-04-02",
         "limit": {
           "context": 262144,
@@ -13188,6 +13287,7 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-11-19",
+        "structured_output": false,
         "temperature": false,
         "tool_call": false
       },
@@ -13720,6 +13820,54 @@
         "temperature": false,
         "tool_call": true
       },
+      "k3.2-flash": {
+        "attachment": true,
+        "canonical_model_id": "moonshotai/kimi-k3.2-flash",
+        "cost": {
+          "cache_read": 0,
+          "cache_write": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+        "family": "kimi-flash",
+        "id": "k3.2-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-22",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.2 Flash",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-22",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "kimi-for-coding": {
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k2.8-preview",
@@ -14018,6 +14166,54 @@
           }
         ],
         "release_date": "2026-10-23",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "k3.2-flash": {
+        "attachment": true,
+        "canonical_model_id": "moonshotai/kimi-k3.2-flash",
+        "cost": {
+          "cache_read": 0,
+          "cache_write": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+        "family": "kimi-flash",
+        "id": "k3.2-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-22",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.2 Flash",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-22",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -17755,6 +17951,31 @@
         "temperature": false,
         "tool_call": false
       },
+      "codestral-embed-2505": {
+        "attachment": false,
+        "description": "Embedding model for code search, retrieval, and code-aware RAG pipelines",
+        "family": "codestral-embed",
+        "id": "codestral-embed-2505",
+        "last_updated": "2025-05-28",
+        "limit": {
+          "context": 8192,
+          "output": 3072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "name": "Codestral Embed",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2025-05-28",
+        "temperature": false,
+        "tool_call": false
+      },
       "codestral-latest": {
         "attachment": true,
         "cost": {
@@ -18720,6 +18941,32 @@
         "temperature": false,
         "tool_call": false
       },
+      "voxtral-mini-transcribe-3-1": {
+        "attachment": true,
+        "description": "Fast, cost-effective speech-to-text model with diarization, speaker references, and timestamps across 54 languages",
+        "family": "voxtral-transcribe",
+        "id": "voxtral-mini-transcribe-3-1",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Voxtral Mini Transcribe 3.1",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-21",
+        "status": "beta",
+        "temperature": false,
+        "tool_call": false
+      },
       "voxtral-mini-transcribe-realtime-2602": {
         "attachment": true,
         "description": "Low-latency streaming speech-to-text model for live transcription and voice agents",
@@ -18772,6 +19019,32 @@
         "temperature": false,
         "tool_call": false
       },
+      "voxtral-mini-transcribe-realtime-3-1": {
+        "attachment": true,
+        "description": "Low-latency streaming speech-to-text model with turn detection, on-demand flush, and diarization for voice agents",
+        "family": "voxtral-transcribe",
+        "id": "voxtral-mini-transcribe-realtime-3-1",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Voxtral Mini Transcribe Realtime 3.1",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-21",
+        "status": "beta",
+        "temperature": false,
+        "tool_call": false
+      },
       "voxtral-mini-tts-3-0": {
         "attachment": false,
         "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
@@ -18794,6 +19067,32 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-10-20",
+        "status": "beta",
+        "temperature": false,
+        "tool_call": false
+      },
+      "voxtral-mini-tts-3-1": {
+        "attachment": false,
+        "description": "Expressive multilingual text-to-speech model with voice cloning, voice localization, and realtime streaming",
+        "family": "voxtral-tts",
+        "id": "voxtral-mini-tts-3-1",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "name": "Voxtral Mini TTS 3.1",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-21",
         "status": "beta",
         "temperature": false,
         "tool_call": false
@@ -18913,6 +19212,32 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-10-20",
+        "status": "beta",
+        "temperature": false,
+        "tool_call": false
+      },
+      "voxtral-small-transcribe-3-1": {
+        "attachment": true,
+        "description": "Mistral's flagship speech-to-text model for multilingual transcription, diarization, speaker references, and timestamps",
+        "family": "voxtral-transcribe",
+        "id": "voxtral-small-transcribe-3-1",
+        "last_updated": "2026-12-21",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Voxtral Small Transcribe 3.1",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-21",
         "status": "beta",
         "temperature": false,
         "tool_call": false
@@ -24082,6 +24407,7 @@
         },
         "modalities": {
           "input": [
+            "text",
             "audio"
           ],
           "output": [
@@ -25816,6 +26142,31 @@
         "tool_call": false,
         "type": "speech"
       },
+      "stepaudio-3-asr": {
+        "attachment": true,
+        "description": "High-accuracy, low-latency speech recognition model for incremental streaming and offline audio transcription",
+        "family": "step-asr",
+        "id": "stepaudio-3-asr",
+        "last_updated": "2026-12-18",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "StepAudio 3 ASR",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-18",
+        "temperature": false,
+        "tool_call": false
+      },
       "stepaudio-3-asr-max": {
         "attachment": true,
         "description": "StepFun's largest speech recognition model, with context-aware transcription of names, terms, dialects and singing",
@@ -25878,7 +26229,7 @@
         "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
         "family": "step-tts",
         "id": "stepaudio-3-tts",
-        "last_updated": "2026-09-15",
+        "last_updated": "2026-12-18",
         "limit": {
           "context": 0,
           "output": 0
@@ -26337,7 +26688,7 @@
         "description": "Low-latency streaming speech generation with human-like delivery, laughter, hesitation and self-correction",
         "family": "step-tts",
         "id": "stepaudio-3-tts",
-        "last_updated": "2026-09-15",
+        "last_updated": "2026-12-18",
         "limit": {
           "context": 0,
           "output": 0
@@ -30376,6 +30727,33 @@
     "id": "volcengine-coding-plan",
     "lobeIcon": "Doubao.Color",
     "models": {
+      "doubao-embedding-vision": {
+        "attachment": true,
+        "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
+        "family": "seed-embedding",
+        "id": "doubao-embedding-vision",
+        "last_updated": "2025-12-15",
+        "limit": {
+          "context": 131072,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "name": "Doubao Embedding Vision",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2024-12-15",
+        "temperature": false,
+        "tool_call": false
+      },
       "doubao-seed-2.0-mini": {
         "attachment": true,
         "canonical_model_id": "bytedance-seed/seed-2.0-mini",
@@ -30830,6 +31208,7 @@
         "description": "xAI 的 Grok 模型，面向对话、编程、智能体工具调用，幻觉风险更低",
         "family": "grok",
         "id": "grok-4.5",
+        "knowledge": "2026-01",
         "last_updated": "2026-07-08",
         "limit": {
           "context": 500000,
@@ -31161,8 +31540,8 @@
         "id": "grok-tts",
         "last_updated": "2026-03-16",
         "limit": {
-          "context": 15000,
-          "output": 15000
+          "context": 60000,
+          "output": 0
         },
         "modalities": {
           "input": [
@@ -32512,7 +32891,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-08-11",
         "limit": {
-          "context": 64000,
+          "context": 65536,
           "output": 16384
         },
         "modalities": {
@@ -33664,6 +34043,7 @@
           }
         ],
         "release_date": "2025-07-28",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -33759,6 +34139,7 @@
           }
         ],
         "release_date": "2025-07-28",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -33792,7 +34173,7 @@
         "knowledge": "2025-04",
         "last_updated": "2025-08-11",
         "limit": {
-          "context": 64000,
+          "context": 65536,
           "output": 16384
         },
         "modalities": {

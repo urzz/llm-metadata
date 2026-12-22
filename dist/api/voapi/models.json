@@ -8671,6 +8671,44 @@
       "tags": []
     },
     {
+      "description": "Claude model for long-running agentic coding and knowledge work",
+      "firm": "anthropic",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:claude-color",
+      "id": "claude-opus-5-6",
+      "knowledge": "2026-10",
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 5.6",
+      "price": {
+        "cacheRead": 0.2,
+        "cacheWrite": 5,
+        "input": 4,
+        "output": 20
+      },
+      "releaseDate": "2026-12-21",
+      "tags": []
+    },
+    {
       "description": "Claude workhorse for coding agents, careful analysis, and production cost control",
       "firm": "anthropic",
       "flags": {
@@ -8782,6 +8820,44 @@
         "output": 10
       },
       "releaseDate": "2026-09-28",
+      "tags": []
+    },
+    {
+      "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+      "firm": "anthropic",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:claude-color",
+      "id": "claude-sonnet-5-6",
+      "knowledge": "2026-10",
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Sonnet 5.6",
+      "price": {
+        "cacheRead": 0.1,
+        "cacheWrite": 2.5,
+        "input": 2,
+        "output": 10
+      },
+      "releaseDate": "2026-12-21",
       "tags": []
     },
     {
@@ -12609,7 +12685,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-robotics-er-2-preview",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-07-30",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -12648,7 +12724,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-robotics-er-2-streaming-preview",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-07-30",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -12759,7 +12835,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemma-4-26b-a4b-it",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-04-02",
       "maxCtxTokens": 262144,
       "maxOutputTokens": 32768,
@@ -13342,6 +13418,44 @@
       "tags": []
     },
     {
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "firm": "kimi-code-plan-cn",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:kimi-color",
+      "id": "k3.2-flash",
+      "knowledge": null,
+      "lastUpdated": "2026-12-22",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 1048576,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.2 Flash",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-22",
+      "tags": []
+    },
+    {
       "description": "Kimi coding model with more efficient thinking and up to 1M context, available through Kimi Code",
       "firm": "kimi-code-plan-cn",
       "flags": {
@@ -13566,6 +13680,44 @@
         "output": null
       },
       "releaseDate": "2026-10-23",
+      "tags": []
+    },
+    {
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "firm": "kimi-code-plan-global",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:kimi-color",
+      "id": "k3.2-flash",
+      "knowledge": null,
+      "lastUpdated": "2026-12-22",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 1048576,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.2 Flash",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-22",
       "tags": []
     },
     {
@@ -17554,6 +17706,42 @@
       "tags": []
     },
     {
+      "description": "Embedding model for code search, retrieval, and code-aware RAG pipelines",
+      "firm": "mistral",
+      "flags": {
+        "attachment": false,
+        "audio": false,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:mistral-color",
+      "id": "codestral-embed-2505",
+      "knowledge": null,
+      "lastUpdated": "2025-05-28",
+      "maxCtxTokens": 8192,
+      "maxOutputTokens": 3072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "embedding"
+        ]
+      },
+      "name": "Codestral Embed",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2025-05-28",
+      "tags": []
+    },
+    {
       "description": "Mistral code model for completions, refactors, and developer IDE workflows",
       "firm": "mistral",
       "flags": {
@@ -18535,6 +18723,42 @@
       "tags": []
     },
     {
+      "description": "Fast, cost-effective speech-to-text model with diarization, speaker references, and timestamps across 54 languages",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:mistral-color",
+      "id": "voxtral-mini-transcribe-3-1",
+      "knowledge": null,
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Mini Transcribe 3.1",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-21",
+      "tags": []
+    },
+    {
       "description": "Low-latency streaming speech-to-text model for live transcription and voice agents",
       "firm": "mistral",
       "flags": {
@@ -18607,6 +18831,42 @@
       "tags": []
     },
     {
+      "description": "Low-latency streaming speech-to-text model with turn detection, on-demand flush, and diarization for voice agents",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:mistral-color",
+      "id": "voxtral-mini-transcribe-realtime-3-1",
+      "knowledge": null,
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Mini Transcribe Realtime 3.1",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-21",
+      "tags": []
+    },
+    {
       "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
       "firm": "mistral",
       "flags": {
@@ -18640,6 +18900,42 @@
         "output": null
       },
       "releaseDate": "2026-10-20",
+      "tags": []
+    },
+    {
+      "description": "Expressive multilingual text-to-speech model with voice cloning, voice localization, and realtime streaming",
+      "firm": "mistral",
+      "flags": {
+        "attachment": false,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:mistral-color",
+      "id": "voxtral-mini-tts-3-1",
+      "knowledge": null,
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Voxtral Mini TTS 3.1",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-21",
       "tags": []
     },
     {
@@ -18788,6 +19084,42 @@
         "output": null
       },
       "releaseDate": "2026-10-20",
+      "tags": []
+    },
+    {
+      "description": "Mistral's flagship speech-to-text model for multilingual transcription, diarization, speaker references, and timestamps",
+      "firm": "mistral",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:mistral-color",
+      "id": "voxtral-small-transcribe-3-1",
+      "knowledge": null,
+      "lastUpdated": "2026-12-21",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Small Transcribe 3.1",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-21",
       "tags": []
     },
     {
@@ -22455,6 +22787,7 @@
       "maxOutputTokens": 2000,
       "modalities": {
         "input": [
+          "text",
           "audio"
         ],
         "output": [
@@ -24048,6 +24381,42 @@
       "tags": []
     },
     {
+      "description": "High-accuracy, low-latency speech recognition model for incremental streaming and offline audio transcription",
+      "firm": "stepfun",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:stepfun",
+      "id": "stepaudio-3-asr",
+      "knowledge": null,
+      "lastUpdated": "2026-12-18",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "StepAudio 3 ASR",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-18",
+      "tags": []
+    },
+    {
       "description": "StepFun's largest speech recognition model, with context-aware transcription of names, terms, dialects and singing",
       "firm": "stepfun",
       "flags": {
@@ -24135,7 +24504,7 @@
       "icon": "lb:stepfun",
       "id": "stepaudio-3-tts",
       "knowledge": null,
-      "lastUpdated": "2026-09-15",
+      "lastUpdated": "2026-12-18",
       "maxCtxTokens": 0,
       "maxOutputTokens": 0,
       "modalities": {
@@ -24577,7 +24946,7 @@
       "icon": "lb:stepfun",
       "id": "stepaudio-3-tts",
       "knowledge": null,
-      "lastUpdated": "2026-09-15",
+      "lastUpdated": "2026-12-18",
       "maxCtxTokens": 0,
       "maxOutputTokens": 0,
       "modalities": {
@@ -28108,6 +28477,44 @@
       "tags": []
     },
     {
+      "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
+      "firm": "volcengine-coding-plan",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:doubao-color",
+      "id": "doubao-embedding-vision",
+      "knowledge": null,
+      "lastUpdated": "2025-12-15",
+      "maxCtxTokens": 131072,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "embedding"
+        ]
+      },
+      "name": "Doubao Embedding Vision",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2024-12-15",
+      "tags": []
+    },
+    {
       "description": "Lightweight ByteDance Seed 2.0 model for low-latency multimodal reasoning and high-volume tasks",
       "firm": "volcengine-coding-plan",
       "flags": {
@@ -28427,7 +28834,7 @@
       },
       "icon": "lb:xai",
       "id": "grok-4.5",
-      "knowledge": null,
+      "knowledge": "2026-01",
       "lastUpdated": "2026-07-08",
       "maxCtxTokens": 500000,
       "maxOutputTokens": 500000,
@@ -28766,8 +29173,8 @@
       "id": "grok-tts",
       "knowledge": null,
       "lastUpdated": "2026-03-16",
-      "maxCtxTokens": 15000,
-      "maxOutputTokens": 15000,
+      "maxCtxTokens": 60000,
+      "maxOutputTokens": 0,
       "modalities": {
         "input": [
           "text"
@@ -30209,7 +30616,7 @@
       "id": "glm-4.5v",
       "knowledge": "2025-04",
       "lastUpdated": "2025-08-11",
-      "maxCtxTokens": 64000,
+      "maxCtxTokens": 65536,
       "maxOutputTokens": 16384,
       "modalities": {
         "input": [
@@ -31356,7 +31763,7 @@
       "id": "glm-4.5v",
       "knowledge": "2025-04",
       "lastUpdated": "2025-08-11",
-      "maxCtxTokens": 64000,
+      "maxCtxTokens": 65536,
       "maxOutputTokens": 16384,
       "modalities": {
         "input": [

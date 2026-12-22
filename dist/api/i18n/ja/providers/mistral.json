@@ -66,6 +66,31 @@
       "temperature": false,
       "tool_call": false
     },
+    "codestral-embed-2505": {
+      "attachment": false,
+      "description": "Embedding model for code search, retrieval, and code-aware RAG pipelines",
+      "family": "codestral-embed",
+      "id": "codestral-embed-2505",
+      "last_updated": "2025-05-28",
+      "limit": {
+        "context": 8192,
+        "output": 3072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "embedding"
+        ]
+      },
+      "name": "Codestral Embed",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2025-05-28",
+      "temperature": false,
+      "tool_call": false
+    },
     "codestral-latest": {
       "attachment": true,
       "cost": {
@@ -1031,6 +1056,32 @@
       "temperature": false,
       "tool_call": false
     },
+    "voxtral-mini-transcribe-3-1": {
+      "attachment": true,
+      "description": "Fast, cost-effective speech-to-text model with diarization, speaker references, and timestamps across 54 languages",
+      "family": "voxtral-transcribe",
+      "id": "voxtral-mini-transcribe-3-1",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Mini Transcribe 3.1",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-21",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
+    },
     "voxtral-mini-transcribe-realtime-2602": {
       "attachment": true,
       "description": "Low-latency streaming speech-to-text model for live transcription and voice agents",
@@ -1083,6 +1134,32 @@
       "temperature": false,
       "tool_call": false
     },
+    "voxtral-mini-transcribe-realtime-3-1": {
+      "attachment": true,
+      "description": "Low-latency streaming speech-to-text model with turn detection, on-demand flush, and diarization for voice agents",
+      "family": "voxtral-transcribe",
+      "id": "voxtral-mini-transcribe-realtime-3-1",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Mini Transcribe Realtime 3.1",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-21",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
+    },
     "voxtral-mini-tts-3-0": {
       "attachment": false,
       "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
@@ -1105,6 +1182,32 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-10-20",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
+    },
+    "voxtral-mini-tts-3-1": {
+      "attachment": false,
+      "description": "Expressive multilingual text-to-speech model with voice cloning, voice localization, and realtime streaming",
+      "family": "voxtral-tts",
+      "id": "voxtral-mini-tts-3-1",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Voxtral Mini TTS 3.1",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-21",
       "status": "beta",
       "temperature": false,
       "tool_call": false
@@ -1224,6 +1327,32 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2026-10-20",
+      "status": "beta",
+      "temperature": false,
+      "tool_call": false
+    },
+    "voxtral-small-transcribe-3-1": {
+      "attachment": true,
+      "description": "Mistral's flagship speech-to-text model for multilingual transcription, diarization, speaker references, and timestamps",
+      "family": "voxtral-transcribe",
+      "id": "voxtral-small-transcribe-3-1",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Voxtral Small Transcribe 3.1",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-21",
       "status": "beta",
       "temperature": false,
       "tool_call": false

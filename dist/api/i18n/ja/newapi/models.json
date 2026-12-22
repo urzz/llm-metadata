@@ -181,6 +181,16 @@
       "vendor_name": "Anthropic"
     },
     {
+      "description": "長時間稼働するエージェント型コーディングと知識業務向けのClaudeモデル",
+      "endpoints": null,
+      "icon": "Claude.Color",
+      "model_name": "claude-opus-5-6",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推論,ツール,ファイル,ビジョン,1M",
+      "vendor_name": "Anthropic"
+    },
+    {
       "description": "コーディングエージェント、綿密な分析、本番環境のコスト管理に適した Claude の主力モデル",
       "endpoints": null,
       "icon": "Claude.Color",
@@ -211,6 +221,16 @@
       "vendor_name": "Anthropic"
     },
     {
+      "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+      "endpoints": null,
+      "icon": "Claude.Color",
+      "model_name": "claude-sonnet-5-6",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推論,ツール,ファイル,ビジョン,1M",
+      "vendor_name": "Anthropic"
+    },
+    {
       "description": "Cloudflare's open-weight decision model that returns probabilities for typed choice, score and yes/no questions about text or images",
       "endpoints": null,
       "icon": "",
@@ -235,6 +255,16 @@
       "endpoints": null,
       "icon": "Mistral.Color",
       "model_name": "codestral-embed",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "8.2K",
+      "vendor_name": "Mistral"
+    },
+    {
+      "description": "Embedding model for code search, retrieval, and code-aware RAG pipelines",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "codestral-embed-2505",
       "name_rule": 0,
       "status": 1,
       "tags": "8.2K",
@@ -829,6 +859,16 @@
       "status": 1,
       "tags": "推論,ツール,ファイル,オープンウェイト,ビジョン,1M",
       "vendor_name": "DeepSeek"
+    },
+    {
+      "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "doubao-embedding-vision",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,ビジョン,131.1K",
+      "vendor_name": "Volcengine Ark Coding Plan"
     },
     {
       "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
@@ -1897,7 +1937,7 @@
       "model_name": "glm-4.5v",
       "name_rule": 0,
       "status": 1,
-      "tags": "推論,ツール,ファイル,オープンウェイト,ビジョン,64K",
+      "tags": "推論,ツール,ファイル,オープンウェイト,ビジョン,65.5K",
       "vendor_name": "Z.AI"
     },
     {
@@ -3047,7 +3087,7 @@
       "model_name": "grok-tts",
       "name_rule": 0,
       "status": 1,
-      "tags": "オーディオ,15K",
+      "tags": "オーディオ,60K",
       "vendor_name": "SpaceXSI"
     },
     {
@@ -3288,6 +3328,16 @@
       "name_rule": 0,
       "status": 1,
       "tags": "推論,ツール,ファイル,オープンウェイト,ビジョン,1M",
+      "vendor_name": "Kimi For Coding (kimi.ai)"
+    },
+    {
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "endpoints": null,
+      "icon": "Kimi.Color",
+      "model_name": "k3.2-flash",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推論,ツール,ファイル,ビジョン,1M",
       "vendor_name": "Kimi For Coding (kimi.ai)"
     },
     {
@@ -6561,6 +6611,16 @@
       "vendor_name": "StepFun (Global)"
     },
     {
+      "description": "High-accuracy, low-latency speech recognition model for incremental streaming and offline audio transcription",
+      "endpoints": null,
+      "icon": "Stepfun",
+      "model_name": "stepaudio-3-asr",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,オーディオ",
+      "vendor_name": "StepFun (China)"
+    },
+    {
       "description": "StepFun's largest speech recognition model, with context-aware transcription of names, terms, dialects and singing",
       "endpoints": null,
       "icon": "Stepfun",
@@ -6871,6 +6931,16 @@
       "vendor_name": "Mistral"
     },
     {
+      "description": "Fast, cost-effective speech-to-text model with diarization, speaker references, and timestamps across 54 languages",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "voxtral-mini-transcribe-3-1",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,オーディオ,ベータ",
+      "vendor_name": "Mistral"
+    },
+    {
       "description": "Low-latency streaming speech-to-text model for live transcription and voice agents",
       "endpoints": null,
       "icon": "Mistral.Color",
@@ -6891,10 +6961,30 @@
       "vendor_name": "Mistral"
     },
     {
+      "description": "Low-latency streaming speech-to-text model with turn detection, on-demand flush, and diarization for voice agents",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "voxtral-mini-transcribe-realtime-3-1",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,オーディオ,ベータ",
+      "vendor_name": "Mistral"
+    },
+    {
       "description": "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
       "endpoints": null,
       "icon": "Mistral.Color",
       "model_name": "voxtral-mini-tts-3-0",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "オーディオ,ベータ",
+      "vendor_name": "Mistral"
+    },
+    {
+      "description": "Expressive multilingual text-to-speech model with voice cloning, voice localization, and realtime streaming",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "voxtral-mini-tts-3-1",
       "name_rule": 0,
       "status": 1,
       "tags": "オーディオ,ベータ",
@@ -6935,6 +7025,16 @@
       "endpoints": null,
       "icon": "Mistral.Color",
       "model_name": "voxtral-small-transcribe-3-0",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,オーディオ,ベータ",
+      "vendor_name": "Mistral"
+    },
+    {
+      "description": "Mistral's flagship speech-to-text model for multilingual transcription, diarization, speaker references, and timestamps",
+      "endpoints": null,
+      "icon": "Mistral.Color",
+      "model_name": "voxtral-small-transcribe-3-1",
       "name_rule": 0,
       "status": 1,
       "tags": "ファイル,オーディオ,ベータ",
