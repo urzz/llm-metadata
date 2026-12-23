@@ -917,6 +917,35 @@
       "release_date": "2026-12-16",
       "temperature": false,
       "tool_call": false
+    },
+    "doubao-seedance-2-6-flash-261215": {
+      "attachment": true,
+      "description": "Faster, lower-cost Seedance 2.6 variant for high-volume 480p–1080p video generation, editing and extension up to 30 seconds from text, image, video and audio references.",
+      "family": "seedance-flash",
+      "id": "doubao-seedance-2-6-flash-261215",
+      "last_updated": "2026-12-22",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "video",
+          "audio"
+        ]
+      },
+      "name": "Seedance 2.6 Flash",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-22",
+      "temperature": false,
+      "tool_call": false
     }
   },
   "name": "Volcengine Ark",

@@ -1091,6 +1091,16 @@
       "vendor_name": "Volcengine Ark"
     },
     {
+      "description": "Faster, lower-cost Seedance 2.6 variant for high-volume 480p–1080p video generation, editing and extension up to 30 seconds from text, image, video and audio references.",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "doubao-seedance-2-6-flash-261215",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "Files,Vision,Audio",
+      "vendor_name": "Volcengine Ark"
+    },
+    {
       "description": "Smaller, faster English embedding model",
       "endpoints": null,
       "icon": "Cohere.Color",
@@ -6549,16 +6559,6 @@
       "status": 1,
       "tags": "Reasoning,Tools,Files,Open Weights,Vision,1M",
       "vendor_name": "StepFun (Global)"
-    },
-    {
-      "description": "StepFun routing model that dispatches requests to the appropriate Step model.",
-      "endpoints": null,
-      "icon": "Stepfun",
-      "model_name": "step-router-v1",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "Reasoning,Tools,256K",
-      "vendor_name": "StepFun Step Plan (China)"
     },
     {
       "description": "Speech generation model for controllable voice, narration, and audio delivery",

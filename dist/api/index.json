@@ -2119,6 +2119,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "providerId": "alibaba-token-plan",
+      "updated": "2026-12-04"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "providerId": "alibaba-token-plan",
@@ -2343,6 +2354,17 @@
       "name": "Qwen3.8 Max",
       "providerId": "alibaba-token-plan-cn",
       "updated": "2026-08-03"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "providerId": "alibaba-token-plan-cn",
+      "updated": "2026-12-04"
     },
     {
       "flags": {
@@ -7450,17 +7472,6 @@
     },
     {
       "flags": {
-        "attachment": false,
-        "reasoning": true,
-        "tool_call": true
-      },
-      "id": "step-router-v1",
-      "name": "Step Router v1",
-      "providerId": "stepfun-step-plan",
-      "updated": "2026-05-29"
-    },
-    {
-      "flags": {
         "attachment": true,
         "reasoning": false,
         "tool_call": false
@@ -8382,6 +8393,17 @@
       "name": "Seedance 2.6",
       "providerId": "volcengine",
       "updated": "2026-12-16"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "doubao-seedance-2-6-flash-261215",
+      "name": "Seedance 2.6 Flash",
+      "providerId": "volcengine",
+      "updated": "2026-12-22"
     },
     {
       "flags": {
@@ -9712,7 +9734,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan.svg",
       "id": "alibaba-token-plan",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 21,
+      "modelCount": 22,
       "name": "Alibaba Token Plan",
       "subscription": true
     },
@@ -9731,7 +9753,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan-cn.svg",
       "id": "alibaba-token-plan-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 21,
+      "modelCount": 22,
       "name": "Alibaba Token Plan (China)",
       "subscription": true
     },
@@ -10071,7 +10093,7 @@
       "iconURL": "https://models.dev/logos/stepfun-step-plan.svg",
       "id": "stepfun-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "StepFun Step Plan (China)",
       "subscription": true
     },
@@ -10146,7 +10168,7 @@
       "iconURL": "https://models.dev/logos/volcengine.svg",
       "id": "volcengine",
       "lobeIcon": "Doubao.Color",
-      "modelCount": 20,
+      "modelCount": 21,
       "name": "Volcengine Ark"
     },
     {

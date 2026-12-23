@@ -7033,6 +7033,59 @@
         "temperature": true,
         "tool_call": true
       },
+      "qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen4-35b-a3b",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1000000,
+          "input": 991808,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B-A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "xhigh"
+            ]
+          },
+          {
+            "max": 262144,
+            "min": 1,
+            "type": "budget_tokens"
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "qwen4-max": {
         "attachment": true,
         "canonical_model_id": "alibaba/qwen4-max",
@@ -7826,6 +7879,59 @@
           }
         ],
         "release_date": "2026-08-03",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen4-35b-a3b",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1000000,
+          "input": 991808,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B-A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "xhigh"
+            ]
+          },
+          {
+            "max": 262144,
+            "min": 1,
+            "type": "budget_tokens"
+          }
+        ],
+        "release_date": "2026-12-04",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -11883,7 +11989,7 @@
           "cache_read": 0.15,
           "input": 1.5,
           "input_audio": 1.5,
-          "output": 9
+          "output": 7.5
         },
         "description": "在多模态推理、工具调用与成本之间取得平衡的快速型 Gemini 模型",
         "family": "gemini-flash",
@@ -27138,36 +27244,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "step-router-v1": {
-        "attachment": false,
-        "description": "阶跃星辰路由模型，将请求分发至合适的 Step 模型。",
-        "id": "step-router-v1",
-        "interleaved": {
-          "field": "reasoning_content"
-        },
-        "knowledge": "2025-01",
-        "last_updated": "2026-05-29",
-        "limit": {
-          "context": 256000,
-          "input": 256000,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Step Router v1",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [],
-        "release_date": "2026-05-29",
-        "temperature": true,
-        "tool_call": true
-      },
       "stepaudio-2.5-asr": {
         "attachment": true,
         "description": "语音转写模型，面向精准的音频转文本与字幕工作流",
@@ -27425,7 +27501,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -27471,7 +27548,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -27676,7 +27754,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -27722,7 +27801,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -30705,6 +30785,35 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2026-12-16",
+        "temperature": false,
+        "tool_call": false
+      },
+      "doubao-seedance-2-6-flash-261215": {
+        "attachment": true,
+        "description": "Faster, lower-cost Seedance 2.6 variant for high-volume 480p–1080p video generation, editing and extension up to 30 seconds from text, image, video and audio references.",
+        "family": "seedance-flash",
+        "id": "doubao-seedance-2-6-flash-261215",
+        "last_updated": "2026-12-22",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        },
+        "name": "Seedance 2.6 Flash",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-12-22",
         "temperature": false,
         "tool_call": false
       }

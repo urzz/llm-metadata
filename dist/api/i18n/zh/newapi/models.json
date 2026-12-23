@@ -1091,6 +1091,16 @@
       "vendor_name": "Volcengine Ark"
     },
     {
+      "description": "Faster, lower-cost Seedance 2.6 variant for high-volume 480p–1080p video generation, editing and extension up to 30 seconds from text, image, video and audio references.",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "doubao-seedance-2-6-flash-261215",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "文件,多模态,音频",
+      "vendor_name": "Volcengine Ark"
+    },
+    {
       "description": "Smaller, faster English embedding model",
       "endpoints": null,
       "icon": "Cohere.Color",
@@ -6549,16 +6559,6 @@
       "status": 1,
       "tags": "推理,工具,文件,开源权重,多模态,1M",
       "vendor_name": "StepFun (Global)"
-    },
-    {
-      "description": "阶跃星辰路由模型，将请求分发至合适的 Step 模型。",
-      "endpoints": null,
-      "icon": "Stepfun",
-      "model_name": "step-router-v1",
-      "name_rule": 0,
-      "status": 1,
-      "tags": "推理,工具,256K",
-      "vendor_name": "StepFun Step Plan (China)"
     },
     {
       "description": "语音生成模型，面向可控音色、旁白解说与音频交付",
