@@ -3,6 +3,7 @@
   "description": "Production real-time conversational audio and video model with configurable background reasoning",
   "family": "gemini-live",
   "id": "gemini-live-1",
+  "knowledge": "2025-01",
   "last_updated": "2026-12-16",
   "limit": {
     "context": 131072,

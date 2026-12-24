@@ -11442,7 +11442,7 @@
         "family": "gemini-tts-flash",
         "id": "gemini-2.5-flash-preview-tts",
         "knowledge": "2025-01",
-        "last_updated": "2025-05-01",
+        "last_updated": "2025-05-20",
         "limit": {
           "context": 8192,
           "output": 16384
@@ -11458,7 +11458,7 @@
         "name": "Gemini 2.5 Flash Preview TTS",
         "open_weights": false,
         "reasoning": false,
-        "release_date": "2025-05-01",
+        "release_date": "2025-05-20",
         "status": "beta",
         "temperature": true,
         "tool_call": false,
@@ -11470,6 +11470,7 @@
         "cost": {
           "cache_read": 0.15,
           "input": 1.5,
+          "input_audio": 1.5,
           "output": 7.5
         },
         "description": "Google 成熟可靠的推理模型，面向编程、数学与多模态分析",
@@ -11519,7 +11520,7 @@
         "family": "gemini-tts-pro",
         "id": "gemini-2.5-pro-preview-tts",
         "knowledge": "2025-01",
-        "last_updated": "2025-05-01",
+        "last_updated": "2025-05-20",
         "limit": {
           "context": 8192,
           "output": 16384
@@ -11535,7 +11536,7 @@
         "name": "Gemini 2.5 Pro Preview TTS",
         "open_weights": false,
         "reasoning": false,
-        "release_date": "2025-05-01",
+        "release_date": "2025-05-20",
         "status": "beta",
         "temperature": true,
         "tool_call": false,
@@ -12122,6 +12123,7 @@
         "description": "Speech-to-text model with language detection, speaker diarization, word timestamps, and custom vocabulary",
         "family": "gemini-transcribe",
         "id": "gemini-3.5-transcribe",
+        "knowledge": "2025-01",
         "last_updated": "2026-08-26",
         "limit": {
           "context": 98304,
@@ -12147,6 +12149,7 @@
         "description": "语音转写模型，面向精准的音频转文本与字幕工作流",
         "family": "gemini-transcribe",
         "id": "gemini-3.5-transcribe-live",
+        "knowledge": "2025-01",
         "last_updated": "2026-08-26",
         "limit": {
           "context": 131072,
@@ -12277,6 +12280,7 @@
         "description": "Google 最智能的 Flash 模型，为长程软件工程、自主智能体与复杂企业工作流打造",
         "family": "gemini-flash",
         "id": "gemini-3.8-flash",
+        "knowledge": "2026-03",
         "last_updated": "2026-09-02",
         "limit": {
           "context": 1048576,
@@ -12317,6 +12321,7 @@
         "description": "Fast, cost-efficient text-to-speech model for high-volume narration and voice agent pipelines",
         "family": "gemini-tts-flash-lite",
         "id": "gemini-3.8-flash-lite-tts",
+        "knowledge": "2025-01",
         "last_updated": "2026-09-22",
         "limit": {
           "context": 8192,
@@ -12343,6 +12348,7 @@
         "description": "Flagship text-to-speech model for expressive, studio-grade voices and long-form multi-speaker audio",
         "family": "gemini-tts-flash",
         "id": "gemini-3.8-flash-tts",
+        "knowledge": "2025-01",
         "last_updated": "2026-09-22",
         "limit": {
           "context": 8192,
@@ -12369,6 +12375,7 @@
         "description": "Low-latency Live API model for real-time voice agents with interleaved reasoning and async tools",
         "family": "gemini-live",
         "id": "gemini-3.8-live",
+        "knowledge": "2025-01",
         "last_updated": "2026-09-15",
         "limit": {
           "context": 131072,
@@ -12399,6 +12406,7 @@
         "description": "Live API voice model with configurable background reasoning for multi-step real-time agents",
         "family": "gemini-live",
         "id": "gemini-3.8-live-extended-thinking",
+        "knowledge": "2025-01",
         "last_updated": "2026-09-15",
         "limit": {
           "context": 131072,
@@ -12575,6 +12583,7 @@
         "description": "Real-time Live API voice model with a fast default mode and configurable background reasoning",
         "family": "gemini-live",
         "id": "gemini-4-live",
+        "knowledge": "2025-01",
         "last_updated": "2026-12-02",
         "limit": {
           "context": 131072,
@@ -12605,6 +12614,7 @@
         "description": "Real-time speech-to-speech translation model for more than 70 languages on the Live API",
         "family": "gemini-live-translate",
         "id": "gemini-4-live-translate",
+        "knowledge": "2025-01",
         "last_updated": "2026-12-02",
         "limit": {
           "context": 16384,
@@ -12813,6 +12823,7 @@
         "description": "Google 最智能的 Flash 模型，为长程软件工程、自主智能体与复杂企业工作流打造",
         "family": "gemini-flash",
         "id": "gemini-flash-latest",
+        "knowledge": "2026-03",
         "last_updated": "2026-09-02",
         "limit": {
           "context": 1048576,
@@ -12908,6 +12919,7 @@
         "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
         "family": "gemini",
         "id": "gemini-helium",
+        "knowledge": "2026-03",
         "last_updated": "2026-12-18",
         "limit": {
           "context": 1048576,
@@ -12950,6 +12962,7 @@
         "description": "Production real-time conversational audio and video model with configurable background reasoning",
         "family": "gemini-live",
         "id": "gemini-live-1",
+        "knowledge": "2025-01",
         "last_updated": "2026-12-16",
         "limit": {
           "context": 131072,
@@ -12980,6 +12993,7 @@
         "description": "Full-duplex audio-visual model that listens, sees, thinks and speaks on one continuous timeline",
         "family": "gemini-live-duplex",
         "id": "gemini-live-duplex-1",
+        "knowledge": "2025-01",
         "last_updated": "2026-12-16",
         "limit": {
           "context": 1048576,
@@ -13010,6 +13024,7 @@
         "description": "Image model for prompt-driven generation, multi-turn editing, and visual design workflows",
         "family": "nano-banana",
         "id": "gemini-nano-banana-2.1",
+        "knowledge": "2026-03",
         "last_updated": "2026-10-06",
         "limit": {
           "context": 131072,
@@ -13040,6 +13055,7 @@
         "description": "Image model for generation and editing with native transparency, layer decomposition, object segmentation, and up to 8K output",
         "family": "nano-banana",
         "id": "gemini-nano-banana-3",
+        "knowledge": "2026-03",
         "last_updated": "2026-12-08",
         "limit": {
           "context": 131072,
@@ -13250,6 +13266,7 @@
         "description": "Speech-to-text model for recordings up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and Smart transcription",
         "family": "gemini-transcribe",
         "id": "gemini-transcribe-1",
+        "knowledge": "2025-01",
         "last_updated": "2026-12-10",
         "limit": {
           "context": 1048576,
@@ -13275,6 +13292,7 @@
         "description": "Low-latency streaming speech-to-text model for 8 kHz and 16 kHz PCM audio with custom vocabulary and Smart transcription",
         "family": "gemini-transcribe",
         "id": "gemini-transcribe-live-1",
+        "knowledge": "2025-01",
         "last_updated": "2026-12-10",
         "limit": {
           "context": 32768,
@@ -16895,7 +16913,7 @@
       "priority": 4
     },
     "currency": "CNY",
-    "doc": "https://platform.minimaxi.com/docs/m-plan/intro",
+    "doc": "https://platform.minimax.cn/docs/m-plan/intro",
     "env": [
       "MINIMAX_API_KEY"
     ],
@@ -17408,6 +17426,31 @@
         "structured_output": false,
         "temperature": false,
         "tool_call": true
+      },
+      "asr-1.0": {
+        "attachment": true,
+        "description": "Multilingual speech-to-text model with streaming, speaker diarization and subtitle export",
+        "family": "minimax-asr",
+        "id": "asr-1.0",
+        "last_updated": "2026-09-19",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "ASR 1.0",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-09-19",
+        "temperature": false,
+        "tool_call": false
       },
       "speech-2.8-hd": {
         "attachment": false,
@@ -17958,6 +18001,31 @@
         "structured_output": false,
         "temperature": false,
         "tool_call": true
+      },
+      "asr-1.0": {
+        "attachment": true,
+        "description": "Multilingual speech-to-text model with streaming, speaker diarization and subtitle export",
+        "family": "minimax-asr",
+        "id": "asr-1.0",
+        "last_updated": "2026-09-19",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "ASR 1.0",
+        "open_weights": false,
+        "reasoning": false,
+        "release_date": "2026-09-19",
+        "temperature": false,
+        "tool_call": false
       },
       "speech-2.8-hd": {
         "attachment": false,
@@ -25828,6 +25896,55 @@
     "id": "stepfun",
     "lobeIcon": "Stepfun",
     "models": {
+      "deepseek-v4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+        "cost": {
+          "cache_read": 0.0029796,
+          "input": 0.14898,
+          "output": 0.59591
+        },
+        "description": "用于推理和智能体编程的 DeepSeek V4.1 Flash 模型",
+        "family": "deepseek-flash",
+        "id": "deepseek-v4.1-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2025-05",
+        "last_updated": "2026-09-10",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-10",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-1o-turbo-vision": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-1o-turbo-vision",
@@ -27073,6 +27190,49 @@
     "id": "stepfun-step-plan",
     "lobeIcon": "Stepfun",
     "models": {
+      "deepseek-v4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+        "description": "用于推理和智能体编程的 DeepSeek V4.1 Flash 模型",
+        "family": "deepseek-flash",
+        "id": "deepseek-v4.1-flash",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "knowledge": "2025-05",
+        "last_updated": "2026-09-10",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-10",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "step-3.5-flash": {
         "attachment": false,
         "canonical_model_id": "stepfun/step-3.5-flash",
@@ -30836,6 +30996,55 @@
     "id": "volcengine-coding-plan",
     "lobeIcon": "Doubao.Color",
     "models": {
+      "coze-2.2-turbo": {
+        "attachment": true,
+        "canonical_model_id": "bytedance-seed/coze-2.2-turbo",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "First model in ByteDance's Coze series, tuned for enterprise production work with stronger coding and agent capabilities and better token efficiency",
+        "family": "coze-turbo",
+        "id": "coze-2.2-turbo",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Coze 2.2 Turbo",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-16",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "doubao-embedding-vision": {
         "attachment": true,
         "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
@@ -31005,6 +31214,55 @@
         "release_date": "2026-06-23",
         "structured_output": true,
         "temperature": true,
+        "tool_call": true
+      },
+      "doubao-seed-2.2-turbo": {
+        "attachment": true,
+        "canonical_model_id": "bytedance-seed/seed-2.2-turbo",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
+        "family": "seed-turbo",
+        "id": "doubao-seed-2.2-turbo",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-16",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Seed 2.2 Turbo",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-16",
+        "structured_output": true,
+        "temperature": false,
         "tool_call": true
       },
       "doubao-seed-evolving": {
@@ -33696,7 +33954,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -33977,7 +34235,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -35017,7 +35275,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -35336,7 +35594,7 @@
           ]
         },
         "name": "GLM-5.4",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {

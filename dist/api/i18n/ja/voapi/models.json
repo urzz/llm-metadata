@@ -11047,7 +11047,7 @@
       "icon": "lb:gemini-color",
       "id": "gemini-2.5-flash-preview-tts",
       "knowledge": "2025-01",
-      "lastUpdated": "2025-05-01",
+      "lastUpdated": "2025-05-20",
       "maxCtxTokens": 8192,
       "maxOutputTokens": 16384,
       "modalities": {
@@ -11065,7 +11065,7 @@
         "input": 0.5,
         "output": 10
       },
-      "releaseDate": "2025-05-01",
+      "releaseDate": "2025-05-20",
       "tags": []
     },
     {
@@ -11123,7 +11123,7 @@
       "icon": "lb:gemini-color",
       "id": "gemini-2.5-pro-preview-tts",
       "knowledge": "2025-01",
-      "lastUpdated": "2025-05-01",
+      "lastUpdated": "2025-05-20",
       "maxCtxTokens": 8192,
       "maxOutputTokens": 16384,
       "modalities": {
@@ -11141,7 +11141,7 @@
         "input": 1,
         "output": 20
       },
-      "releaseDate": "2025-05-01",
+      "releaseDate": "2025-05-20",
       "tags": []
     },
     {
@@ -11629,7 +11629,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.5-transcribe",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-08-26",
       "maxCtxTokens": 98304,
       "maxOutputTokens": 32768,
@@ -11665,7 +11665,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.5-transcribe-live",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-08-26",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -11781,7 +11781,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.8-flash",
-      "knowledge": null,
+      "knowledge": "2026-03",
       "lastUpdated": "2026-09-02",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 65536,
@@ -11821,7 +11821,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.8-flash-lite-tts",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-09-22",
       "maxCtxTokens": 8192,
       "maxOutputTokens": 16384,
@@ -11857,7 +11857,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.8-flash-tts",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-09-22",
       "maxCtxTokens": 8192,
       "maxOutputTokens": 16384,
@@ -11893,7 +11893,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.8-live",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-09-15",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -11933,7 +11933,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-3.8-live-extended-thinking",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-09-15",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -12093,7 +12093,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-4-live",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-12-02",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -12133,7 +12133,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-4-live-translate",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-12-02",
       "maxCtxTokens": 16384,
       "maxOutputTokens": 16384,
@@ -12366,7 +12366,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-flash-latest",
-      "knowledge": null,
+      "knowledge": "2026-03",
       "lastUpdated": "2026-09-02",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 65536,
@@ -12446,7 +12446,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-helium",
-      "knowledge": null,
+      "knowledge": "2026-03",
       "lastUpdated": "2026-12-18",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 65536,
@@ -12486,7 +12486,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-live-1",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-12-16",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -12526,7 +12526,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-live-duplex-1",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-12-16",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 65536,
@@ -12565,7 +12565,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-nano-banana-2.1",
-      "knowledge": null,
+      "knowledge": "2026-03",
       "lastUpdated": "2026-10-06",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 32768,
@@ -12605,7 +12605,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-nano-banana-3",
-      "knowledge": null,
+      "knowledge": "2026-03",
       "lastUpdated": "2026-12-08",
       "maxCtxTokens": 131072,
       "maxOutputTokens": 65536,
@@ -12839,7 +12839,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-transcribe-1",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-12-10",
       "maxCtxTokens": 1048576,
       "maxOutputTokens": 262144,
@@ -12875,7 +12875,7 @@
       },
       "icon": "lb:gemini-color",
       "id": "gemini-transcribe-live-1",
-      "knowledge": null,
+      "knowledge": "2025-01",
       "lastUpdated": "2026-12-10",
       "maxCtxTokens": 32768,
       "maxOutputTokens": 8192,
@@ -16599,6 +16599,42 @@
       "tags": []
     },
     {
+      "description": "Multilingual speech-to-text model with streaming, speaker diarization and subtitle export",
+      "firm": "minimax-cn-coding-plan",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:minimax-color",
+      "id": "asr-1.0",
+      "knowledge": null,
+      "lastUpdated": "2026-09-19",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "ASR 1.0",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-09-19",
+      "tags": []
+    },
+    {
       "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
       "firm": "minimax-cn-coding-plan",
       "flags": {
@@ -17151,6 +17187,42 @@
         "output": null
       },
       "releaseDate": "2026-01-23",
+      "tags": []
+    },
+    {
+      "description": "Multilingual speech-to-text model with streaming, speaker diarization and subtitle export",
+      "firm": "minimax-coding-plan",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:minimax-color",
+      "id": "asr-1.0",
+      "knowledge": null,
+      "lastUpdated": "2026-09-19",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "ASR 1.0",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-09-19",
       "tags": []
     },
     {
@@ -24052,6 +24124,44 @@
       "tags": []
     },
     {
+      "description": "推論とエージェント型コーディング向けのDeepSeek V4.1 Flashモデル",
+      "firm": "stepfun",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:stepfun",
+      "id": "deepseek-v4.1-flash",
+      "knowledge": "2025-05",
+      "lastUpdated": "2026-09-10",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 384000,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash",
+      "price": {
+        "cacheRead": 0.0029796,
+        "cacheWrite": null,
+        "input": 0.14898,
+        "output": 0.59591
+      },
+      "releaseDate": "2026-09-10",
+      "tags": []
+    },
+    {
       "description": "Fast StepFun vision model for image and video understanding with text output",
       "firm": "stepfun",
       "flags": {
@@ -25261,6 +25371,43 @@
         "output": null
       },
       "releaseDate": "2026-04-16",
+      "tags": []
+    },
+    {
+      "description": "推論とエージェント型コーディング向けのDeepSeek V4.1 Flashモデル",
+      "firm": "stepfun-step-plan",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": true,
+        "reasoning": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "icon": "lb:stepfun",
+      "id": "deepseek-v4.1-flash",
+      "knowledge": "2025-05",
+      "lastUpdated": "2026-09-10",
+      "maxCtxTokens": 1000000,
+      "maxOutputTokens": 384000,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-09-10",
       "tags": []
     },
     {
@@ -28561,6 +28708,45 @@
       "tags": []
     },
     {
+      "description": "First model in ByteDance's Coze series, tuned for enterprise production work with stronger coding and agent capabilities and better token efficiency",
+      "firm": "volcengine-coding-plan",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:doubao-color",
+      "id": "coze-2.2-turbo",
+      "knowledge": null,
+      "lastUpdated": "2026-12-16",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Coze 2.2 Turbo",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-16",
+      "tags": []
+    },
+    {
       "description": "ByteDance Seed1.6-Embedding multimodal embedding model for mixed text, image, and video input, with 2,048 or 1,024 dimensions and multi-vector output",
       "firm": "volcengine-coding-plan",
       "flags": {
@@ -28712,6 +28898,45 @@
         "output": null
       },
       "releaseDate": "2026-06-23",
+      "tags": []
+    },
+    {
+      "description": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
+      "firm": "volcengine-coding-plan",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": true,
+        "open_weights": false,
+        "reasoning": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "icon": "lb:doubao-color",
+      "id": "doubao-seed-2.2-turbo",
+      "knowledge": null,
+      "lastUpdated": "2026-12-16",
+      "maxCtxTokens": 1048576,
+      "maxOutputTokens": 262144,
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed 2.2 Turbo",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-16",
       "tags": []
     },
     {
@@ -31284,7 +31509,7 @@
         "attachment": true,
         "audio": false,
         "image": true,
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "temperature": true,
         "tool_call": true
@@ -31546,7 +31771,7 @@
         "attachment": true,
         "audio": false,
         "image": true,
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "temperature": true,
         "tool_call": true
@@ -32431,7 +32656,7 @@
         "attachment": true,
         "audio": false,
         "image": true,
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "temperature": true,
         "tool_call": true
@@ -32729,7 +32954,7 @@
         "attachment": true,
         "audio": false,
         "image": true,
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "temperature": true,
         "tool_call": true

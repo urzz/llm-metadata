@@ -3,6 +3,7 @@
   "description": "Image model for generation and editing with native transparency, layer decomposition, object segmentation, and up to 8K output",
   "family": "nano-banana",
   "id": "gemini-nano-banana-3",
+  "knowledge": "2026-03",
   "last_updated": "2026-12-08",
   "limit": {
     "context": 131072,

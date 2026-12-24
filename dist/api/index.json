@@ -3255,7 +3255,7 @@
       "id": "gemini-2.5-flash-preview-tts",
       "name": "Gemini 2.5 Flash Preview TTS",
       "providerId": "google",
-      "updated": "2025-05-01"
+      "updated": "2025-05-20"
     },
     {
       "flags": {
@@ -3277,7 +3277,7 @@
       "id": "gemini-2.5-pro-preview-tts",
       "name": "Gemini 2.5 Pro Preview TTS",
       "providerId": "google",
-      "updated": "2025-05-01"
+      "updated": "2025-05-20"
     },
     {
       "flags": {
@@ -4866,6 +4866,17 @@
     {
       "flags": {
         "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "asr-1.0",
+      "name": "ASR 1.0",
+      "providerId": "minimax-cn-coding-plan",
+      "updated": "2026-09-19"
+    },
+    {
+      "flags": {
+        "attachment": true,
         "reasoning": true,
         "tool_call": true
       },
@@ -5027,6 +5038,17 @@
       "name": "Speech 2.8 HD",
       "providerId": "minimax-cn-coding-plan",
       "updated": "2026-01-23"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "asr-1.0",
+      "name": "ASR 1.0",
+      "providerId": "minimax-coding-plan",
+      "updated": "2026-09-19"
     },
     {
       "flags": {
@@ -7066,6 +7088,17 @@
     {
       "flags": {
         "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "providerId": "stepfun",
+      "updated": "2026-09-10"
+    },
+    {
+      "flags": {
+        "attachment": true,
         "reasoning": false,
         "tool_call": true
       },
@@ -7425,6 +7458,17 @@
       "name": "StepAudio 2.5 TTS",
       "providerId": "stepfun-ai-step-plan",
       "updated": "2026-07-02"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "providerId": "stepfun-step-plan",
+      "updated": "2026-09-10"
     },
     {
       "flags": {
@@ -8408,6 +8452,17 @@
     {
       "flags": {
         "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "coze-2.2-turbo",
+      "name": "Coze 2.2 Turbo",
+      "providerId": "volcengine-coding-plan",
+      "updated": "2026-12-16"
+    },
+    {
+      "flags": {
+        "attachment": true,
         "reasoning": false,
         "tool_call": false
       },
@@ -8448,6 +8503,17 @@
       "name": "Seed 2.1 Pro",
       "providerId": "volcengine-coding-plan",
       "updated": "2026-06-23"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "doubao-seed-2.2-turbo",
+      "name": "Seed 2.2 Turbo",
+      "providerId": "volcengine-coding-plan",
+      "updated": "2026-12-16"
     },
     {
       "flags": {
@@ -9909,11 +9975,11 @@
         "priority": 4
       },
       "currency": "CNY",
-      "doc": "https://platform.minimaxi.com/docs/m-plan/intro",
+      "doc": "https://platform.minimax.cn/docs/m-plan/intro",
       "iconURL": "https://models.dev/logos/minimax-cn-coding-plan.svg",
       "id": "minimax-cn-coding-plan",
       "lobeIcon": "Minimax.Color",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "MiniMax Token Plan (minimax.cn)",
       "subscription": true
     },
@@ -9927,7 +9993,7 @@
       "iconURL": "https://models.dev/logos/minimax-coding-plan.svg",
       "id": "minimax-coding-plan",
       "lobeIcon": "Minimax.Color",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "MiniMax Token Plan (minimax.io)",
       "subscription": true
     },
@@ -10052,7 +10118,7 @@
       "iconURL": "https://models.dev/logos/stepfun.svg",
       "id": "stepfun",
       "lobeIcon": "Stepfun",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "StepFun (China)"
     },
     {
@@ -10093,7 +10159,7 @@
       "iconURL": "https://models.dev/logos/stepfun-step-plan.svg",
       "id": "stepfun-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 7,
+      "modelCount": 8,
       "name": "StepFun Step Plan (China)",
       "subscription": true
     },
@@ -10182,7 +10248,7 @@
       "iconURL": "https://models.dev/logos/volcengine-coding-plan.svg",
       "id": "volcengine-coding-plan",
       "lobeIcon": "Doubao.Color",
-      "modelCount": 5,
+      "modelCount": 7,
       "name": "Volcengine Ark Coding Plan",
       "subscription": true
     },

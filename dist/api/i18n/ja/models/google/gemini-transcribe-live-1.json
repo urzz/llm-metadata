@@ -3,6 +3,7 @@
   "description": "Low-latency streaming speech-to-text model for 8 kHz and 16 kHz PCM audio with custom vocabulary and Smart transcription",
   "family": "gemini-transcribe",
   "id": "gemini-transcribe-live-1",
+  "knowledge": "2025-01",
   "last_updated": "2026-12-10",
   "limit": {
     "context": 32768,

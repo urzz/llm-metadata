@@ -3,6 +3,7 @@
   "description": "Real-time Live API voice model with a fast default mode and configurable background reasoning",
   "family": "gemini-live",
   "id": "gemini-4-live",
+  "knowledge": "2025-01",
   "last_updated": "2026-12-02",
   "limit": {
     "context": 131072,

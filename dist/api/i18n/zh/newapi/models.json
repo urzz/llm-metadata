@@ -441,6 +441,16 @@
       "vendor_name": "Volcengine Ark"
     },
     {
+      "description": "First model in ByteDance's Coze series, tuned for enterprise production work with stronger coding and agent capabilities and better token efficiency",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "coze-2.2-turbo",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,多模态,音频,1M",
+      "vendor_name": "Volcengine Ark Coding Plan"
+    },
+    {
       "description": "Alibaba Model Studio decision model that returns probabilities and confidence for typed classification, yes/no and score questions about text and images",
       "endpoints": null,
       "icon": "Qwen.Color",
@@ -771,14 +781,14 @@
       "vendor_name": "DeepSeek"
     },
     {
-      "description": "deepseek-v4.1-flash 是由 deepseek 提供的人工智能模型。",
+      "description": "用于推理和智能体编程的 DeepSeek V4.1 Flash 模型",
       "endpoints": null,
-      "icon": "DeepSeek.Color",
+      "icon": "Stepfun",
       "model_name": "deepseek-v4.1-flash",
       "name_rule": 0,
       "status": 1,
       "tags": "推理,工具,文件,开源权重,多模态,1M",
-      "vendor_name": "DeepSeek"
+      "vendor_name": "StepFun (China)"
     },
     {
       "description": "DeepSeek-V4.1-Flash 是由 deepseek 提供的人工智能模型。",
@@ -988,6 +998,16 @@
       "name_rule": 0,
       "status": 1,
       "tags": "推理,工具,文件,多模态,1M",
+      "vendor_name": "Volcengine Ark Coding Plan"
+    },
+    {
+      "description": "Next-generation ByteDance Seed model with text, image, video, and audio understanding for agent, office, and knowledge work",
+      "endpoints": null,
+      "icon": "Doubao.Color",
+      "model_name": "doubao-seed-2.2-turbo",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,多模态,音频,1M",
       "vendor_name": "Volcengine Ark Coding Plan"
     },
     {
@@ -2197,7 +2217,17 @@
       "model_name": "glm-5.4",
       "name_rule": 0,
       "status": 1,
-      "tags": "推理,工具,文件,多模态,1M",
+      "tags": "推理,工具,文件,开源权重,多模态,1M",
+      "vendor_name": "Z.AI"
+    },
+    {
+      "description": "GLM-5.4 是由 zai 提供的人工智能模型。",
+      "endpoints": null,
+      "icon": "ZAI",
+      "model_name": "GLM-5.4",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,开源权重,多模态,1M",
       "vendor_name": "Z.AI"
     },
     {
@@ -3707,7 +3737,7 @@
       "model_name": "llama-4-scout",
       "name_rule": 0,
       "status": 1,
-      "tags": "工具,文件,开源权重,多模态,327.7K",
+      "tags": "工具,文件,开源权重,多模态,131.1K",
       "vendor_name": "Meta"
     },
     {

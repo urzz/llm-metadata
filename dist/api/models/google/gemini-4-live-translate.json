@@ -3,6 +3,7 @@
   "description": "Real-time speech-to-speech translation model for more than 70 languages on the Live API",
   "family": "gemini-live-translate",
   "id": "gemini-4-live-translate",
+  "knowledge": "2025-01",
   "last_updated": "2026-12-02",
   "limit": {
     "context": 16384,

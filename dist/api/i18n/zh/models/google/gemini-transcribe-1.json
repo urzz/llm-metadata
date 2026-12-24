@@ -3,6 +3,7 @@
   "description": "Speech-to-text model for recordings up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and Smart transcription",
   "family": "gemini-transcribe",
   "id": "gemini-transcribe-1",
+  "knowledge": "2025-01",
   "last_updated": "2026-12-10",
   "limit": {
     "context": 1048576,

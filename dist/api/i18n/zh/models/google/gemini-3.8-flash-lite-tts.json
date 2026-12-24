@@ -3,6 +3,7 @@
   "description": "Fast, cost-efficient text-to-speech model for high-volume narration and voice agent pipelines",
   "family": "gemini-tts-flash-lite",
   "id": "gemini-3.8-flash-lite-tts",
+  "knowledge": "2025-01",
   "last_updated": "2026-09-22",
   "limit": {
     "context": 8192,

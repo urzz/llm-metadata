@@ -3,6 +3,7 @@
   "description": "语音转写模型，面向精准的音频转文本与字幕工作流",
   "family": "gemini-transcribe",
   "id": "gemini-3.5-transcribe-live",
+  "knowledge": "2025-01",
   "last_updated": "2026-08-26",
   "limit": {
     "context": 131072,

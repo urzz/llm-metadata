@@ -292,7 +292,7 @@
       "family": "gemini-tts-flash",
       "id": "gemini-2.5-flash-preview-tts",
       "knowledge": "2025-01",
-      "last_updated": "2025-05-01",
+      "last_updated": "2025-05-20",
       "limit": {
         "context": 8192,
         "output": 16384
@@ -308,7 +308,7 @@
       "name": "Gemini 2.5 Flash Preview TTS",
       "open_weights": false,
       "reasoning": false,
-      "release_date": "2025-05-01",
+      "release_date": "2025-05-20",
       "status": "beta",
       "temperature": true,
       "tool_call": false,
@@ -320,6 +320,7 @@
       "cost": {
         "cache_read": 0.15,
         "input": 1.5,
+        "input_audio": 1.5,
         "output": 7.5
       },
       "description": "Google 成熟可靠的推理模型，面向编程、数学与多模态分析",
@@ -369,7 +370,7 @@
       "family": "gemini-tts-pro",
       "id": "gemini-2.5-pro-preview-tts",
       "knowledge": "2025-01",
-      "last_updated": "2025-05-01",
+      "last_updated": "2025-05-20",
       "limit": {
         "context": 8192,
         "output": 16384
@@ -385,7 +386,7 @@
       "name": "Gemini 2.5 Pro Preview TTS",
       "open_weights": false,
       "reasoning": false,
-      "release_date": "2025-05-01",
+      "release_date": "2025-05-20",
       "status": "beta",
       "temperature": true,
       "tool_call": false,
@@ -972,6 +973,7 @@
       "description": "Speech-to-text model with language detection, speaker diarization, word timestamps, and custom vocabulary",
       "family": "gemini-transcribe",
       "id": "gemini-3.5-transcribe",
+      "knowledge": "2025-01",
       "last_updated": "2026-08-26",
       "limit": {
         "context": 98304,
@@ -997,6 +999,7 @@
       "description": "语音转写模型，面向精准的音频转文本与字幕工作流",
       "family": "gemini-transcribe",
       "id": "gemini-3.5-transcribe-live",
+      "knowledge": "2025-01",
       "last_updated": "2026-08-26",
       "limit": {
         "context": 131072,
@@ -1127,6 +1130,7 @@
       "description": "Google 最智能的 Flash 模型，为长程软件工程、自主智能体与复杂企业工作流打造",
       "family": "gemini-flash",
       "id": "gemini-3.8-flash",
+      "knowledge": "2026-03",
       "last_updated": "2026-09-02",
       "limit": {
         "context": 1048576,
@@ -1167,6 +1171,7 @@
       "description": "Fast, cost-efficient text-to-speech model for high-volume narration and voice agent pipelines",
       "family": "gemini-tts-flash-lite",
       "id": "gemini-3.8-flash-lite-tts",
+      "knowledge": "2025-01",
       "last_updated": "2026-09-22",
       "limit": {
         "context": 8192,
@@ -1193,6 +1198,7 @@
       "description": "Flagship text-to-speech model for expressive, studio-grade voices and long-form multi-speaker audio",
       "family": "gemini-tts-flash",
       "id": "gemini-3.8-flash-tts",
+      "knowledge": "2025-01",
       "last_updated": "2026-09-22",
       "limit": {
         "context": 8192,
@@ -1219,6 +1225,7 @@
       "description": "Low-latency Live API model for real-time voice agents with interleaved reasoning and async tools",
       "family": "gemini-live",
       "id": "gemini-3.8-live",
+      "knowledge": "2025-01",
       "last_updated": "2026-09-15",
       "limit": {
         "context": 131072,
@@ -1249,6 +1256,7 @@
       "description": "Live API voice model with configurable background reasoning for multi-step real-time agents",
       "family": "gemini-live",
       "id": "gemini-3.8-live-extended-thinking",
+      "knowledge": "2025-01",
       "last_updated": "2026-09-15",
       "limit": {
         "context": 131072,
@@ -1425,6 +1433,7 @@
       "description": "Real-time Live API voice model with a fast default mode and configurable background reasoning",
       "family": "gemini-live",
       "id": "gemini-4-live",
+      "knowledge": "2025-01",
       "last_updated": "2026-12-02",
       "limit": {
         "context": 131072,
@@ -1455,6 +1464,7 @@
       "description": "Real-time speech-to-speech translation model for more than 70 languages on the Live API",
       "family": "gemini-live-translate",
       "id": "gemini-4-live-translate",
+      "knowledge": "2025-01",
       "last_updated": "2026-12-02",
       "limit": {
         "context": 16384,
@@ -1663,6 +1673,7 @@
       "description": "Google 最智能的 Flash 模型，为长程软件工程、自主智能体与复杂企业工作流打造",
       "family": "gemini-flash",
       "id": "gemini-flash-latest",
+      "knowledge": "2026-03",
       "last_updated": "2026-09-02",
       "limit": {
         "context": 1048576,
@@ -1758,6 +1769,7 @@
       "description": "Google's fast, efficient Gemini model for high-volume workloads, parallel subagents and everyday coding, with five thinking levels and a 1M-token context window",
       "family": "gemini",
       "id": "gemini-helium",
+      "knowledge": "2026-03",
       "last_updated": "2026-12-18",
       "limit": {
         "context": 1048576,
@@ -1800,6 +1812,7 @@
       "description": "Production real-time conversational audio and video model with configurable background reasoning",
       "family": "gemini-live",
       "id": "gemini-live-1",
+      "knowledge": "2025-01",
       "last_updated": "2026-12-16",
       "limit": {
         "context": 131072,
@@ -1830,6 +1843,7 @@
       "description": "Full-duplex audio-visual model that listens, sees, thinks and speaks on one continuous timeline",
       "family": "gemini-live-duplex",
       "id": "gemini-live-duplex-1",
+      "knowledge": "2025-01",
       "last_updated": "2026-12-16",
       "limit": {
         "context": 1048576,
@@ -1860,6 +1874,7 @@
       "description": "Image model for prompt-driven generation, multi-turn editing, and visual design workflows",
       "family": "nano-banana",
       "id": "gemini-nano-banana-2.1",
+      "knowledge": "2026-03",
       "last_updated": "2026-10-06",
       "limit": {
         "context": 131072,
@@ -1890,6 +1905,7 @@
       "description": "Image model for generation and editing with native transparency, layer decomposition, object segmentation, and up to 8K output",
       "family": "nano-banana",
       "id": "gemini-nano-banana-3",
+      "knowledge": "2026-03",
       "last_updated": "2026-12-08",
       "limit": {
         "context": 131072,
@@ -2100,6 +2116,7 @@
       "description": "Speech-to-text model for recordings up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and Smart transcription",
       "family": "gemini-transcribe",
       "id": "gemini-transcribe-1",
+      "knowledge": "2025-01",
       "last_updated": "2026-12-10",
       "limit": {
         "context": 1048576,
@@ -2125,6 +2142,7 @@
       "description": "Low-latency streaming speech-to-text model for 8 kHz and 16 kHz PCM audio with custom vocabulary and Smart transcription",
       "family": "gemini-transcribe",
       "id": "gemini-transcribe-live-1",
+      "knowledge": "2025-01",
       "last_updated": "2026-12-10",
       "limit": {
         "context": 32768,

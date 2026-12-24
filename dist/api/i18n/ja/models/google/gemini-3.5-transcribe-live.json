@@ -3,6 +3,7 @@
   "description": "正確な音声書き起こしと字幕ワークフロー向けの音声認識モデル",
   "family": "gemini-transcribe",
   "id": "gemini-3.5-transcribe-live",
+  "knowledge": "2025-01",
   "last_updated": "2026-08-26",
   "limit": {
     "context": 131072,

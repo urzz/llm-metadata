@@ -3,6 +3,7 @@
   "description": "Flagship text-to-speech model for expressive, studio-grade voices and long-form multi-speaker audio",
   "family": "gemini-tts-flash",
   "id": "gemini-3.8-flash-tts",
+  "knowledge": "2025-01",
   "last_updated": "2026-09-22",
   "limit": {
     "context": 8192,

@@ -193,10 +193,10 @@
     {
       "api": "https://api.minimax.cn/anthropic/v1",
       "description": "",
-      "doc": "https://platform.minimaxi.com/docs/m-plan/intro",
+      "doc": "https://platform.minimax.cn/docs/m-plan/intro",
       "icon": "lb:minimax-color",
       "id": "minimax-cn-coding-plan",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "MiniMax Token Plan (minimax.cn)",
       "status": 1
     },
@@ -206,7 +206,7 @@
       "doc": "https://platform.minimax.io/docs/m-plan/intro",
       "icon": "lb:minimax-color",
       "id": "minimax-coding-plan",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "MiniMax Token Plan (minimax.io)",
       "status": 1
     },
@@ -326,7 +326,7 @@
       "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
       "icon": "lb:stepfun",
       "id": "stepfun",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "StepFun (China)",
       "status": 1
     },
@@ -356,7 +356,7 @@
       "doc": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
       "icon": "lb:stepfun",
       "id": "stepfun-step-plan",
-      "modelCount": 7,
+      "modelCount": 8,
       "name": "StepFun Step Plan (China)",
       "status": 1
     },
@@ -426,7 +426,7 @@
       "doc": "https://www.volcengine.com/docs/82379/1928261",
       "icon": "lb:doubao-color",
       "id": "volcengine-coding-plan",
-      "modelCount": 5,
+      "modelCount": 7,
       "name": "Volcengine Ark Coding Plan",
       "status": 1
     },

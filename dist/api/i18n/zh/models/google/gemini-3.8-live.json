@@ -3,6 +3,7 @@
   "description": "Low-latency Live API model for real-time voice agents with interleaved reasoning and async tools",
   "family": "gemini-live",
   "id": "gemini-3.8-live",
+  "knowledge": "2025-01",
   "last_updated": "2026-09-15",
   "limit": {
     "context": 131072,

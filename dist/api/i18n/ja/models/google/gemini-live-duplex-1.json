@@ -3,6 +3,7 @@
   "description": "Full-duplex audio-visual model that listens, sees, thinks and speaks on one continuous timeline",
   "family": "gemini-live-duplex",
   "id": "gemini-live-duplex-1",
+  "knowledge": "2025-01",
   "last_updated": "2026-12-16",
   "limit": {
     "context": 1048576,
