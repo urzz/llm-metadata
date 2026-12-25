@@ -324,7 +324,7 @@
       "iconURL": "https://models.dev/logos/morph.svg",
       "id": "morph",
       "lobeIcon": "Morph.Color",
-      "modelCount": 19,
+      "modelCount": 20,
       "name": "Morph"
     },
     {
@@ -416,7 +416,7 @@
       "iconURL": "https://models.dev/logos/stepfun-ai.svg",
       "id": "stepfun-ai",
       "lobeIcon": "Stepfun",
-      "modelCount": 12,
+      "modelCount": 13,
       "name": "StepFun (Global)"
     },
     {
@@ -429,7 +429,7 @@
       "iconURL": "https://models.dev/logos/stepfun-ai-step-plan.svg",
       "id": "stepfun-ai-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "StepFun Step Plan (Global)",
       "subscription": true
     },
