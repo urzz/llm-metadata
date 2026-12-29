@@ -5727,6 +5727,17 @@
         "reasoning": true,
         "tool_call": true
       },
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "providerId": "moonshotai",
+      "updated": "2026-12-22"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
       "id": "kimi-k2.6",
       "name": "Kimi K2.6",
       "providerId": "moonshotai-cn",
@@ -5786,6 +5797,17 @@
       "name": "Kimi K3.1 Pro Highspeed",
       "providerId": "moonshotai-cn",
       "updated": "2026-10-23"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": true,
+        "tool_call": true
+      },
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "providerId": "moonshotai-cn",
+      "updated": "2026-12-22"
     },
     {
       "flags": {
@@ -7495,6 +7517,39 @@
     {
       "flags": {
         "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "stepaudio-3-asr-max",
+      "name": "StepAudio 3 ASR Max",
+      "providerId": "stepfun-ai-step-plan",
+      "updated": "2026-09-15"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "stepaudio-3-chat",
+      "name": "StepAudio 3 Chat",
+      "providerId": "stepfun-ai-step-plan",
+      "updated": "2026-12-18"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "stepaudio-3-tts",
+      "name": "StepAudio 3 TTS",
+      "providerId": "stepfun-ai-step-plan",
+      "updated": "2026-12-18"
+    },
+    {
+      "flags": {
+        "attachment": true,
         "reasoning": true,
         "tool_call": true
       },
@@ -7579,6 +7634,50 @@
       "name": "StepAudio 2.5 TTS",
       "providerId": "stepfun-step-plan",
       "updated": "2026-07-02"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "stepaudio-3-asr",
+      "name": "StepAudio 3 ASR",
+      "providerId": "stepfun-step-plan",
+      "updated": "2026-12-18"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "stepaudio-3-asr-max",
+      "name": "StepAudio 3 ASR Max",
+      "providerId": "stepfun-step-plan",
+      "updated": "2026-09-15"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": true
+      },
+      "id": "stepaudio-3-chat",
+      "name": "StepAudio 3 Chat",
+      "providerId": "stepfun-step-plan",
+      "updated": "2026-12-18"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "stepaudio-3-tts",
+      "name": "StepAudio 3 TTS",
+      "providerId": "stepfun-step-plan",
+      "updated": "2026-12-18"
     },
     {
       "flags": {
@@ -10048,7 +10147,7 @@
       "iconURL": "https://models.dev/logos/moonshotai.svg",
       "id": "moonshotai",
       "lobeIcon": "Moonshot",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Moonshot AI"
     },
     {
@@ -10063,7 +10162,7 @@
       "iconURL": "https://models.dev/logos/moonshotai-cn.svg",
       "id": "moonshotai-cn",
       "lobeIcon": "Moonshot",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Moonshot AI (China)"
     },
     {
@@ -10177,7 +10276,7 @@
       "iconURL": "https://models.dev/logos/stepfun-ai-step-plan.svg",
       "id": "stepfun-ai-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 7,
+      "modelCount": 10,
       "name": "StepFun Step Plan (Global)",
       "subscription": true
     },
@@ -10192,7 +10291,7 @@
       "iconURL": "https://models.dev/logos/stepfun-step-plan.svg",
       "id": "stepfun-step-plan",
       "lobeIcon": "Stepfun",
-      "modelCount": 8,
+      "modelCount": 12,
       "name": "StepFun Step Plan (China)",
       "subscription": true
     },

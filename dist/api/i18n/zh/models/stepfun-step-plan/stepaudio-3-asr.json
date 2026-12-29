@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "High-accuracy, low-latency speech recognition model for incremental streaming and offline audio transcription",
+  "family": "step-asr",
+  "id": "stepaudio-3-asr",
+  "last_updated": "2026-12-18",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "StepAudio 3 ASR",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-18",
+  "temperature": false,
+  "tool_call": false
+}

@@ -3561,6 +3561,16 @@
       "vendor_name": "Moonshot AI"
     },
     {
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "endpoints": null,
+      "icon": "Moonshot",
+      "model_name": "kimi-k3.2-flash",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "推理,工具,文件,多模态,1M",
+      "vendor_name": "Moonshot AI"
+    },
+    {
       "description": "Lightweight Tencent text embedding model producing 1,024-dimensional vectors for large-scale retrieval",
       "endpoints": null,
       "icon": "Hunyuan.Color",
@@ -5487,7 +5497,7 @@
       "model_name": "Qwen3-30B-A3B-Instruct-2507",
       "name_rule": 0,
       "status": 1,
-      "tags": "工具,开源权重,262.1K",
+      "tags": "工具,开源权重,262K",
       "vendor_name": "Alibaba"
     },
     {
