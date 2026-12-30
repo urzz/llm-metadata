@@ -386,7 +386,7 @@
       "doc": "https://cloud.tencent.com/document/product/1823/130050",
       "icon": "lb:hunyuan-color",
       "id": "tencent-tokenhub",
-      "modelCount": 10,
+      "modelCount": 11,
       "name": "Tencent TokenHub",
       "status": 1
     },

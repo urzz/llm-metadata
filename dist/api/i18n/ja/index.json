@@ -7736,6 +7736,17 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "hy-decision-v0.1-flash",
+      "name": "Hy Decision Flash",
+      "providerId": "tencent-tokenhub",
+      "updated": "2026-12-29"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": false,
         "tool_call": false
@@ -10335,7 +10346,7 @@
       "iconURL": "https://models.dev/logos/tencent-tokenhub.svg",
       "id": "tencent-tokenhub",
       "lobeIcon": "Hunyuan.Color",
-      "modelCount": 10,
+      "modelCount": 11,
       "name": "Tencent TokenHub"
     },
     {

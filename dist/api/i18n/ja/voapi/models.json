@@ -26295,6 +26295,43 @@
       "tags": []
     },
     {
+      "description": "Tencent Hunyuan decision model that returns probabilities and confidence for typed choice, yes/no, and score questions over text and images",
+      "firm": "tencent-tokenhub",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:hunyuan-color",
+      "id": "hy-decision-v0.1-flash",
+      "knowledge": null,
+      "lastUpdated": "2026-12-29",
+      "maxCtxTokens": 262144,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "decision"
+        ]
+      },
+      "name": "Hy Decision Flash",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-29",
+      "tags": []
+    },
+    {
       "description": "Tencent Hy third-generation 1.8B dense translation model covering 102 languages",
       "firm": "tencent-tokenhub",
       "flags": {

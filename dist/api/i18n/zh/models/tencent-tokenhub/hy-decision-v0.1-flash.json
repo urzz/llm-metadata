@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Tencent Hunyuan decision model that returns probabilities and confidence for typed choice, yes/no, and score questions over text and images",
+  "family": "hy-decision",
+  "id": "hy-decision-v0.1-flash",
+  "last_updated": "2026-12-29",
+  "limit": {
+    "context": 262144
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "decision"
+    ]
+  },
+  "name": "Hy Decision Flash",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-29",
+  "temperature": false,
+  "tool_call": false
+}
