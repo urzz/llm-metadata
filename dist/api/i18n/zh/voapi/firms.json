@@ -6,7 +6,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
       "icon": "lb:qwen-color",
       "id": "alibaba",
-      "modelCount": 98,
+      "modelCount": 101,
       "name": "Alibaba",
       "status": 1
     },
@@ -16,7 +16,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/models",
       "icon": "lb:qwen-color",
       "id": "alibaba-cn",
-      "modelCount": 73,
+      "modelCount": 76,
       "name": "Alibaba (China)",
       "status": 1
     },
@@ -46,7 +46,7 @@
       "doc": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
       "icon": "lb:qwen-color",
       "id": "alibaba-token-plan",
-      "modelCount": 22,
+      "modelCount": 23,
       "name": "Alibaba Token Plan",
       "status": 1
     },
@@ -56,7 +56,7 @@
       "doc": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
       "icon": "lb:qwen-color",
       "id": "alibaba-token-plan-cn",
-      "modelCount": 22,
+      "modelCount": 23,
       "name": "Alibaba Token Plan (China)",
       "status": 1
     },

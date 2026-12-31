@@ -5071,6 +5071,26 @@
       "vendor_name": "Alibaba"
     },
     {
+      "description": "Hosted speech recognition model supporting 153 languages, Chinese dialects, hotwords, and speaker diarization for audio up to 5 minutes",
+      "endpoints": null,
+      "icon": "Qwen.Color",
+      "model_name": "qwen-audio-4-asr",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,オーディオ",
+      "vendor_name": "Alibaba"
+    },
+    {
+      "description": "Multilingual hosted text-to-speech model with independent timbre and style control, voice cloning, target duration, and FineTag delivery control",
+      "endpoints": null,
+      "icon": "Qwen.Color",
+      "model_name": "qwen-audio-4-tts",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "オーディオ",
+      "vendor_name": "Alibaba"
+    },
+    {
       "description": "多言語チャット、推論、ツール利用向けの Qwen 指示追従モデル",
       "endpoints": null,
       "icon": "Qwen.Color",
@@ -5165,6 +5185,16 @@
       "endpoints": null,
       "icon": "Qwen.Color",
       "model_name": "qwen-image-3.0-pro",
+      "name_rule": 0,
+      "status": 1,
+      "tags": "ファイル,ビジョン",
+      "vendor_name": "Alibaba"
+    },
+    {
+      "description": "Unified image generation and editing model supporting up to 10 reference images, iterative editing, and transparent RGBA PNG output",
+      "endpoints": null,
+      "icon": "Qwen.Color",
+      "model_name": "qwen-image-3.5",
       "name_rule": 0,
       "status": 1,
       "tags": "ファイル,ビジョン",

@@ -211,6 +211,28 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-audio-4-asr",
+      "name": "Qwen-Audio-4-ASR",
+      "providerId": "alibaba",
+      "updated": "2026-12-30"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-audio-4-tts",
+      "name": "Qwen-Audio-4-TTS",
+      "providerId": "alibaba",
+      "updated": "2026-12-30"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": true,
         "tool_call": true
@@ -296,6 +318,17 @@
       "name": "Qwen-Image-3.0-Pro",
       "providerId": "alibaba",
       "updated": "2026-08-05"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-image-3.5",
+      "name": "Qwen-Image-3.5",
+      "providerId": "alibaba",
+      "updated": "2026-12-30"
     },
     {
       "flags": {
@@ -1180,6 +1213,28 @@
     },
     {
       "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-audio-4-asr",
+      "name": "Qwen-Audio-4-ASR",
+      "providerId": "alibaba-cn",
+      "updated": "2026-12-30"
+    },
+    {
+      "flags": {
+        "attachment": false,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-audio-4-tts",
+      "name": "Qwen-Audio-4-TTS",
+      "providerId": "alibaba-cn",
+      "updated": "2026-12-30"
+    },
+    {
+      "flags": {
         "attachment": false,
         "reasoning": false,
         "tool_call": true
@@ -1276,6 +1331,17 @@
       "name": "Qwen-Image-3.0-Pro",
       "providerId": "alibaba-cn",
       "updated": "2026-08-05"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-image-3.5",
+      "name": "Qwen-Image-3.5",
+      "providerId": "alibaba-cn",
+      "updated": "2026-12-30"
     },
     {
       "flags": {
@@ -2050,6 +2116,17 @@
     {
       "flags": {
         "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-image-3.5",
+      "name": "Qwen-Image-3.5",
+      "providerId": "alibaba-token-plan",
+      "updated": "2026-12-30"
+    },
+    {
+      "flags": {
+        "attachment": true,
         "reasoning": true,
         "tool_call": true
       },
@@ -2288,6 +2365,17 @@
       "name": "Qwen-Image-3.0-Pro",
       "providerId": "alibaba-token-plan-cn",
       "updated": "2026-08-05"
+    },
+    {
+      "flags": {
+        "attachment": true,
+        "reasoning": false,
+        "tool_call": false
+      },
+      "id": "qwen-image-3.5",
+      "name": "Qwen-Image-3.5",
+      "providerId": "alibaba-token-plan-cn",
+      "updated": "2026-12-30"
     },
     {
       "flags": {
@@ -9871,7 +9959,7 @@
       "iconURL": "https://models.dev/logos/alibaba.svg",
       "id": "alibaba",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 98,
+      "modelCount": 101,
       "name": "Alibaba"
     },
     {
@@ -9889,7 +9977,7 @@
       "iconURL": "https://models.dev/logos/alibaba-cn.svg",
       "id": "alibaba-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 73,
+      "modelCount": 76,
       "name": "Alibaba (China)"
     },
     {
@@ -9943,7 +10031,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan.svg",
       "id": "alibaba-token-plan",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 22,
+      "modelCount": 23,
       "name": "Alibaba Token Plan",
       "subscription": true
     },
@@ -9962,7 +10050,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan-cn.svg",
       "id": "alibaba-token-plan-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 22,
+      "modelCount": 23,
       "name": "Alibaba Token Plan (China)",
       "subscription": true
     },

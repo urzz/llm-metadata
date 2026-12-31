@@ -315,6 +315,32 @@
       "temperature": false,
       "tool_call": false
     },
+    "qwen-image-3.5": {
+      "attachment": true,
+      "description": "Unified image generation and editing model supporting up to 10 reference images, iterative editing, and transparent RGBA PNG output",
+      "family": "qwen-image",
+      "id": "qwen-image-3.5",
+      "last_updated": "2026-12-30",
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Qwen-Image-3.5",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-30",
+      "temperature": false,
+      "tool_call": false
+    },
     "qwen3.6-flash": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-flash",

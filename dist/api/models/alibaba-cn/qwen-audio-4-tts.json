@@ -1,0 +1,25 @@
+{
+  "attachment": false,
+  "description": "Multilingual hosted text-to-speech model with independent timbre and style control, voice cloning, target duration, and FineTag delivery control",
+  "family": "qwen-tts",
+  "id": "qwen-audio-4-tts",
+  "last_updated": "2026-12-30",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "name": "Qwen-Audio-4-TTS",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-30",
+  "temperature": false,
+  "tool_call": false
+}

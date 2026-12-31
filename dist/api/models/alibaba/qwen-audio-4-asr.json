@@ -1,0 +1,25 @@
+{
+  "attachment": true,
+  "description": "Hosted speech recognition model supporting 153 languages, Chinese dialects, hotwords, and speaker diarization for audio up to 5 minutes",
+  "family": "qwen-asr",
+  "id": "qwen-audio-4-asr",
+  "last_updated": "2026-12-30",
+  "limit": {
+    "context": 0,
+    "output": 0
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "name": "Qwen-Audio-4-ASR",
+  "open_weights": false,
+  "reasoning": false,
+  "release_date": "2026-12-30",
+  "temperature": false,
+  "tool_call": false
+}

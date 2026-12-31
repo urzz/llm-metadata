@@ -699,6 +699,78 @@
       "tags": []
     },
     {
+      "description": "Hosted speech recognition model supporting 153 languages, Chinese dialects, hotwords, and speaker diarization for audio up to 5 minutes",
+      "firm": "alibaba",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-audio-4-asr",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen-Audio-4-ASR",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
+      "tags": []
+    },
+    {
+      "description": "Multilingual hosted text-to-speech model with independent timbre and style control, voice cloning, target duration, and FineTag delivery control",
+      "firm": "alibaba",
+      "flags": {
+        "attachment": false,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-audio-4-tts",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Qwen-Audio-4-TTS",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
+      "tags": []
+    },
+    {
       "description": "Efficient Qwen model for fast chat, extraction, and high-volume workloads",
       "firm": "alibaba",
       "flags": {
@@ -990,6 +1062,43 @@
         "output": null
       },
       "releaseDate": "2026-08-05",
+      "tags": []
+    },
+    {
+      "description": "Unified image generation and editing model supporting up to 10 reference images, iterative editing, and transparent RGBA PNG output",
+      "firm": "alibaba",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-image-3.5",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Qwen-Image-3.5",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
       "tags": []
     },
     {
@@ -4015,6 +4124,78 @@
       "tags": []
     },
     {
+      "description": "Hosted speech recognition model supporting 153 languages, Chinese dialects, hotwords, and speaker diarization for audio up to 5 minutes",
+      "firm": "alibaba-cn",
+      "flags": {
+        "attachment": true,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-audio-4-asr",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen-Audio-4-ASR",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
+      "tags": []
+    },
+    {
+      "description": "Multilingual hosted text-to-speech model with independent timbre and style control, voice cloning, target duration, and FineTag delivery control",
+      "firm": "alibaba-cn",
+      "flags": {
+        "attachment": false,
+        "audio": true,
+        "image": false,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-audio-4-tts",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "audio"
+        ]
+      },
+      "name": "Qwen-Audio-4-TTS",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
+      "tags": []
+    },
+    {
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "firm": "alibaba-cn",
       "flags": {
@@ -4342,6 +4523,43 @@
         "output": null
       },
       "releaseDate": "2026-08-05",
+      "tags": []
+    },
+    {
+      "description": "Unified image generation and editing model supporting up to 10 reference images, iterative editing, and transparent RGBA PNG output",
+      "firm": "alibaba-cn",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-image-3.5",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Qwen-Image-3.5",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
       "tags": []
     },
     {
@@ -6972,6 +7190,43 @@
       "tags": []
     },
     {
+      "description": "Unified image generation and editing model supporting up to 10 reference images, iterative editing, and transparent RGBA PNG output",
+      "firm": "alibaba-token-plan",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-image-3.5",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Qwen-Image-3.5",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
+      "tags": []
+    },
+    {
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "firm": "alibaba-token-plan",
       "flags": {
@@ -7794,6 +8049,43 @@
         "output": null
       },
       "releaseDate": "2026-08-05",
+      "tags": []
+    },
+    {
+      "description": "Unified image generation and editing model supporting up to 10 reference images, iterative editing, and transparent RGBA PNG output",
+      "firm": "alibaba-token-plan-cn",
+      "flags": {
+        "attachment": true,
+        "audio": false,
+        "image": true,
+        "open_weights": false,
+        "reasoning": false,
+        "temperature": false,
+        "tool_call": false
+      },
+      "icon": "lb:qwen-color",
+      "id": "qwen-image-3.5",
+      "knowledge": null,
+      "lastUpdated": "2026-12-30",
+      "maxCtxTokens": 0,
+      "maxOutputTokens": 0,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "name": "Qwen-Image-3.5",
+      "price": {
+        "cacheRead": null,
+        "cacheWrite": null,
+        "input": null,
+        "output": null
+      },
+      "releaseDate": "2026-12-30",
       "tags": []
     },
     {

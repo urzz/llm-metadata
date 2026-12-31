@@ -13,7 +13,7 @@
       "iconURL": "https://models.dev/logos/alibaba.svg",
       "id": "alibaba",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 98,
+      "modelCount": 101,
       "name": "Alibaba"
     },
     {
@@ -31,7 +31,7 @@
       "iconURL": "https://models.dev/logos/alibaba-cn.svg",
       "id": "alibaba-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 73,
+      "modelCount": 76,
       "name": "Alibaba (China)"
     },
     {
@@ -85,7 +85,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan.svg",
       "id": "alibaba-token-plan",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 22,
+      "modelCount": 23,
       "name": "Alibaba Token Plan",
       "subscription": true
     },
@@ -104,7 +104,7 @@
       "iconURL": "https://models.dev/logos/alibaba-token-plan-cn.svg",
       "id": "alibaba-token-plan-cn",
       "lobeIcon": "Qwen.Color",
-      "modelCount": 22,
+      "modelCount": 23,
       "name": "Alibaba Token Plan (China)",
       "subscription": true
     },
